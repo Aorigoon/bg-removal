@@ -132,8 +132,17 @@ class VideoLogoRemoval(nn.Module):
         mask = F.interpolate(mask_half, size=(h, w), mode="bilinear",
                              align_corners=False)
 
+        # The decoder gets a THRESHOLDED + DETACHED mask. Why: in the v2
+        # training run the raw predicted mask was noisy (mean 0.09 vs ~1%
+        # true logo pixels) and feeding it straight into the decoder
+        # corrupted the reconstruction — PSNR fell 22.07 -> 18.4 and the
+        # output turned desaturated grey blur. Thresholding means the
+        # decoder only trusts confident detections; detaching stops the
+        # decoder's gradients from flowing back into the detection head
+        # (the head learns from its own BCE+Dice loss only).
         mask_bottleneck = F.interpolate(mask, size=f4t.shape[2:], mode="bilinear",
                                         align_corners=False)
+        mask_bottleneck = (mask_bottleneck > 0.5).float().detach()
         x = self.mask_in(torch.cat([f4t, mask_bottleneck], dim=1))
         x = self.up1(x, f3)
         x = self.up2(x, f2)
