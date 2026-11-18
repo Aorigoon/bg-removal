@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data & checkpoints (never commit these)
+data/
+*.zip
+*.tar.gz
+checkpoints/
+*.pth
+*.pt
+*.onnx
+*.safetensors
+runs/
+
+# Secrets & local config
+.env
+modal.toml
+*.toml
+!.gitignore
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
