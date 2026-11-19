@@ -1,4 +1,93 @@
-# Colab — v8 detection-head-only fine-tune from v7 (current, DRIVE-FIRST)
+# Colab — v9 rebalanced detection-head-only fine-tune from v7 (current, DRIVE-FIRST)
+
+`bg_removal_v9_colab.ipynb` fine-tunes the v7 final checkpoint
+(`checkpoint_v7.pt`, restored from Drive `MyDrive/bg-removal-v7/`)
+on Google Colab — NOT from v8 (v8's head is corrupted by over-firing).
+v7 under-fired on faint real watermarks (mask 0.1–0.5 over the wordmark
+strokes, frac>0.5 just 3.35% on the dense Dreamstime test), so only
+0–20% of the diagonal wordmark was removed. v8 (BCE pos_weight 50 +
+amplitude penalty) overshot the other way: the mask fires ~0.47 mean
+EVERYWHERE (frac>0.1 = 1.0 on every real image), synthetic IoU collapsed
+to 0.060, PSNR fell to 28.48, and the dense wordmark is still readable.
+The decoder is PROVEN good (its raw generated frame has the wordmark
+GONE), so v9 rebalances ONLY the detection head to land in the middle —
+strong on watermark strokes, silent elsewhere. DRIVE-FIRST as always:
+Drive is mounted before any training, and every checkpoint is copied to
+Drive (`MyDrive/bg-removal-v9/`) immediately after creation. The
+notebook fails fast if Drive is not mounted (cell 1 needs the phone tap
+on the OAuth prompt). Resume logic restores the latest checkpoint from
+Drive if the local copy is gone.
+
+## What v9 does
+
+1. GPU check + **Drive mount + assert** (`DRIVE_OK` line, writable-probe).
+2. Downloads DAVIS 2017 trainval 480p (794 MB). Real LogoDet-3K crops
+   from an uploaded `/content/logodet3k_crops.zip` (FULL 1500 crops).
+   Procedural fallback if the zip is absent.
+3. **Detection head ONLY trains** — encoder + ConvGRU + decoder frozen
+   (0.47M trainable / 21.86M frozen). Mask-only loss, REBALANCED: BCE
+   pos_weight 10 (down from v8's 50) + Dice x2 + amplitude penalty x1
+   (kept) + NEW false-positive penalty x2 = mean(mask^2) over
+   GT-negative pixels (punishes firing where there is no logo — the key
+   new term that fixes v8's over-firing). No reconstruction loss —
+   VGG16 is NOT loaded (saves the 528 MB download).
+4. **Mix:** 50% tiled faint watermarks (opacity 0.05–0.20, weighted to
+   the faintest, rotation −30..−45°), 20% pasted logos, 30% CLEAN
+   frames as hard negatives (mask target all zeros — up from v8's 20%).
+5. **Single-frame emphasis kept from v7/v8:** clip_len randomized per
+   batch, 70% 1-frame (still images, hidden=None) and 30% 8-frame
+   clips, half of the 8-frame batches STATIC (one frame repeated 8x,
+   logo still) so detection must work from appearance alone.
+6. Fine-tune: 2500 steps, lr 5e-5. Checkpoints every 500 steps, each
+   copied to Drive.
+7. FULL EVAL (a) on 20 held-out clips: PSNR, SSIM, mask IoU/F1 (also
+   @0.3), flicker, 5 contact sheets. Eval JSONs + sheets copied to Drive.
+   (A clean clip with no false positives scores IoU 1.0 — empty/empty
+   is perfect agreement.)
+8. FULL EVAL (b) — REAL-IMAGE acceptance test: the 3 Shutterstock comps
+   (Lake Fusine, Chicago skyline, Perth night skyline) at 256 AND 512
+   PLUS the dense Dreamstime image (Lago Antorno 103752677) at 512;
+   input/output/mask/compare saved to `output/real-test/` AND Drive
+   `bg-removal-v9/real-test/`. Acceptance bar: dense frac>0.5 >= 0.10
+   AND real mask_mean <= 0.30 (v8 was ~0.47 — the guard against
+   over-firing) AND the wordmark visually illegible in the compare image.
+9. Demo video `demo_v9.mp4` (3 clips, watermarked | cleaned), copied
+   to Drive.
+10. PASS/FAIL summary against the bar (mask IoU > 0.3 AND PSNR > 25),
+    printing the v8 baseline (PSNR 28.48, SSIM 0.951, IoU 0.060,
+    F1 0.089) and the real-image results, then zips everything into
+    `bg_removal_v9_outputs.zip` (also copied to Drive).
+
+Expected runtime: ~10 min setup + ~15–20 min fine-tune + ~10 min
+eval/demo ≈ 30–40 min on a T4.
+
+## How to run
+
+Upload the .ipynb to Colab (or open it from this repo), set
+Runtime > Change runtime type > T4 GPU. Upload `logodet3k_crops.zip`
+(29.6 MB, 1500 crops) to `/content/` via the Files panel, then
+Runtime > Run all. **Cell 1 mounts Drive — approve the OAuth prompt
+on the phone (Yes + number) or the run fails fast by design.**
+The v7 source checkpoint must be in Drive `MyDrive/bg-removal-v7/`
+(it is — 1.6 GB from the v7 run). No secrets needed — the
+notebook contains no tokens or keys.
+
+`v9_train.py` is the standalone fine-tune script (same recipe as the
+notebook, for re-runs): `%run v9_train.py` in a Colab runtime with a
+T4. It also mounts Drive first.
+
+## Rebuilding
+
+`build_notebook_v9.py` regenerates the notebook from the v8 notebook
+with asserted string replacements (fails loudly if any anchor drifts);
+the model/generator/loss cells are sliced verbatim from `v9_train.py`,
+so the two cannot drift apart. `build_v9_train.py` regenerates
+`v9_train.py` from `v8_train.py` the same way. Run, verify (nbformat +
+compile + secret scan + CPU smoke test), then re-push.
+
+---
+
+# Colab — v8 detection-head-only fine-tune from v7 (superseded by v9)
 
 `bg_removal_v8_colab.ipynb` fine-tunes the v7 final checkpoint
 (`checkpoint_v7.pt`, restored from Drive `MyDrive/bg-removal-v7/`)
