@@ -1,4 +1,86 @@
-# Colab — v6 training + full eval (current, DRIVE-FIRST)
+# Colab — v7 fine-tune from v6 (current, IMAGE-focused, DRIVE-FIRST)
+
+`bg_removal_v7_colab.ipynb` fine-tunes the v6 final checkpoint
+(`checkpoint_v6_ft.pt`, restored from Drive `MyDrive/bg-removal-v6/`)
+on Google Colab. v6 (PSNR 22.76, IoU 0.577 on synthetic eval) FAILED
+on a real Shutterstock image — the faint diagonal tiled watermark was
+essentially not detected (mask 0.53% of pixels) and the decoder blurred
+the whole frame. Diagnostic (19 Nov): v6's detector barely fires on a
+SINGLE still frame at all (even a strong opaque logo was only ~12%
+detected) because detection leans on ConvGRU temporal memory built over
+8-frame clips. v7 fixes the causes. DRIVE-FIRST as always: Drive is
+mounted before any training, and every checkpoint is copied to Drive
+(`MyDrive/bg-removal-v7/`) immediately after creation. The notebook
+fails fast if Drive is not mounted (cell 1 needs the phone tap on the
+OAuth prompt). Resume logic restores the latest checkpoint from Drive
+if the local copy is gone.
+
+## What v7 does
+
+1. GPU check + **Drive mount + assert** (`DRIVE_OK` line, writable-probe).
+2. Downloads DAVIS 2017 trainval 480p (794 MB). Real LogoDet-3K crops
+   from an uploaded `/content/logodet3k_crops.zip` (FULL 1500 crops).
+   Procedural fallback if the zip is absent.
+3. **Compositing** in `VideoLogoRemoval.forward`: the returned frame is
+   input*(1-mask_soft) + generated*mask_soft (raw sigmoid mask, NOT
+   thresholded), so untouched areas stay pixel-perfect. The decoder's
+   thresholded-mask input is unchanged.
+4. **Tiled faint watermark** augmentation (Shutterstock-style diagonal
+   repeated text, opacity 0.05–0.35, rotation −30..−45°);
+   `generate_clip` mix ~40% tiled only, ~40% pasted logos, ~20% both.
+5. **Single-frame training (the critical fix):** clip_len randomized
+   per batch, 70% 1-frame (still images, hidden=None) and 30% 8-frame
+   clips, half of the 8-frame batches STATIC (one frame repeated 8x,
+   logo still) so detection must work from appearance alone.
+6. Fine-tune: encoder + ConvGRU frozen, detection head + decoder train,
+   3000 steps, lr 1e-4, mask loss back ON (BCE pos_weight 20 + Dice,
+   weight 1.0) + L1 + 2*hole + 0.5*temp + 0.1*VGG perceptual (guarded).
+   Checkpoints every 500 steps, each copied to Drive.
+7. FULL EVAL (a) on 20 held-out clips: PSNR, SSIM, mask IoU/F1 (also
+   @0.3), flicker, 5 contact sheets. Eval JSONs + sheets copied to Drive.
+8. FULL EVAL (b) — REAL-IMAGE acceptance test: 3 genuine watermarked
+   Shutterstock comps (Lake Fusine, Chicago skyline, Perth night
+   skyline) at 256 AND 512; input/output/mask/compare saved to
+   `output/real-test/` AND Drive `bg-removal-v7/real-test/`. v6 managed
+   mask frac>0.5 = 0.53% on Fusine; the soft acceptance bar is >= 2% on
+   all 3 images at 256px, with the compare images as final judgement.
+9. Demo video `demo_v7.mp4` (3 clips, watermarked | cleaned), copied
+   to Drive.
+10. PASS/FAIL summary against the bar (mask IoU > 0.3 AND PSNR > 25),
+    printing the v6 baseline (PSNR 22.76, SSIM 0.783, IoU 0.577,
+    F1 0.679) and the real-image results, then zips everything into
+    `bg_removal_v7_outputs.zip` (also copied to Drive).
+
+Expected runtime: ~10 min setup + ~20–25 min fine-tune + ~10 min
+eval/demo ≈ 45–60 min on a T4.
+
+## How to run
+
+Upload the .ipynb to Colab (or open it from this repo), set
+Runtime > Change runtime type > T4 GPU. Upload `logodet3k_crops.zip`
+(29.6 MB, 1500 crops) to `/content/` via the Files panel, then
+Runtime > Run all. **Cell 1 mounts Drive — approve the OAuth prompt
+on the phone (Yes + number) or the run fails fast by design.**
+The v6 source checkpoint must be in Drive `MyDrive/bg-removal-v6/`
+(it is — 36 files, ~7.2 GB from the v6 run). No secrets needed — the
+notebook contains no tokens or keys.
+
+`v7_train.py` is the standalone fine-tune script (same recipe as the
+notebook, for re-runs): `%run v7_train.py` in a Colab runtime with a
+T4. It also mounts Drive first.
+
+## Rebuilding
+
+`build_notebook_v7.py` regenerates the notebook from the v6 notebook
+with asserted string replacements (fails loudly if any anchor drifts);
+the model/generator/loss cells are sliced verbatim from `v7_train.py`,
+so the two cannot drift apart. `build_v7_train.py` regenerates
+`v7_train.py` from `v6_train.py` the same way. Run, verify (nbformat +
+compile + secret scan + CPU smoke test), then re-push.
+
+---
+
+# Colab — v6 training + full eval (superseded by v7)
 
 `bg_removal_v6_colab.ipynb` runs the v6 video logo-removal run on Google
 Colab: a fresh full run (v4 recipe + improvements). v4+v5 trained fine
