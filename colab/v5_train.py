@@ -874,7 +874,7 @@ def main():
                     co = (out[0][0].detach().permute(0, 2, 3, 1).cpu().numpy() * 255).astype(np.uint8)
                     mk = out[1][0, :, 0].detach().cpu().numpy()
                 save_contact_sheet(wm, co, mk, OUT / "samples" / f"v5_step{step}.png")
-            if step % 1000 == 0:
+            if step % 500 == 0:
                 torch.save({"step": step, "model": model.state_dict(),
                             "opt": opt.state_dict(), "sched": sched.state_dict(),
                             "history": history}, OUT / f"checkpoint_v5_step{step}.pt")
