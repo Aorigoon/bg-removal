@@ -21,6 +21,9 @@ Drive if the local copy is gone.
 ## What v9 does
 
 1. GPU check + **Drive mount + assert** (`DRIVE_OK` line, writable-probe).
+   stdout/stderr are tee'd to `training_log.txt` in the Drive v9 folder
+   from the config cell on (the standalone script tees from main()), so
+   a failed run can be diagnosed from the log alone.
 2. Downloads DAVIS 2017 trainval 480p (794 MB). Real LogoDet-3K crops
    from an uploaded `/content/logodet3k_crops.zip` (FULL 1500 crops).
    Procedural fallback if the zip is absent.
@@ -84,6 +87,49 @@ the model/generator/loss cells are sliced verbatim from `v9_train.py`,
 so the two cannot drift apart. `build_v9_train.py` regenerates
 `v9_train.py` from `v8_train.py` the same way. Run, verify (nbformat +
 compile + secret scan + CPU smoke test), then re-push.
+
+## Kaggle CPU kernel (v9, overnight run)
+
+`kaggle_train_v9.py` is the same v9 recipe as a Kaggle CPU kernel —
+no Drive, no mounts, no permission taps, so it can run unattended
+overnight. Colab GPU is limited on all 3 accounts and Kaggle GPU is
+0h; Kaggle CPU needs no quota and the 12h session fits the ~3.5h run.
+
+- Outputs to `/kaggle/working/v9/` (checkpoints every 500 steps +
+  final `checkpoint_v9.pt` + eval + real-test + `training_log.txt` +
+  zip) — downloadable from the kernel's Output tab. stdout/stderr are
+  tee'd to `training_log.txt` from the start of main(), so a failed
+  run can be diagnosed from the CLI via `kaggle kernels output`.
+- v7 checkpoint from the Kaggle input dataset
+  `zainislamicstudio/checkpoint-v7`
+  (`/kaggle/input/checkpoint-v7/checkpoint_v7.pt`, 124.8 MB, verified:
+  step 3000, loads cleanly into the model with 0 missing/unexpected
+  keys). Fail-fast if missing or under 100 MB. NO Drive link, NO
+  gdown (Zain's rule: no public Drive links for Kaggle runs).
+- Crops from `zainislamicstudio/logodet3k-crops` — 1500 loose PNGs
+  (a `logodet3k_crops.zip` there is also accepted and extracted).
+- DAVIS from `lennelenne/davis2017` (extracted frames,
+  `DAVIS/JPEGImages/480p/<video>/*.jpg`; a zip is also accepted).
+- Same recipe (2500 steps, head-only, same loss/mix), same eval +
+  real-image acceptance (3 Shutterstock + dense Dreamstime at 512),
+  same acceptance bar. `DEVICE=cpu`, no GPU assert anywhere.
+
+Push (from `~/workspace/bg-removal-colab/`, after the datasets exist):
+`kaggle kernels push` — the kernel is `zainislamicstudio/bg-removal-v9-cpu`
+(see `kernel-metadata.json`). Do NOT push a kernel from a subagent.
+
+`kaggle_train_v9_tpu.py` is the same script adapted for Kaggle TPU
+(torch_xla: `xm.xla_device()`, `xm.optimizer_step`, `xm.mark_step`,
+`xm.save`, CPU-side checkpoint loads) — UNTESTED, for a later run,
+not tonight. Batches are built on the fly by `make_batch` (no torch
+DataLoader), so `parallel_loader` has nothing to wrap and is
+deliberately unused. The earlier TPU smoke test failed with
+non-finite loss — run a short 10-step TPU test first.
+
+`build_kaggle_v9.py` regenerates both Kaggle scripts + the metadata
+from `v9_train.py` with asserted replacements. `smoke_kaggle_v9.py`
+is the CPU smoke test (37 checks: paths, setup_data layouts,
+checkpoint fail-fast, tee, source hygiene, loss, metadata).
 
 ---
 

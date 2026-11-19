@@ -1,0 +1,18 @@
+{
+  "id": "zainislamicstudio/bg-removal-v9-cpu",
+  "title": "bg-removal v9 CPU",
+  "code_file": "kaggle_train_v9.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "lennelenne/davis2017",
+    "zainislamicstudio/logodet3k-crops",
+    "zainislamicstudio/checkpoint-v7"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

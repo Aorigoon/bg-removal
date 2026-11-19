@@ -113,6 +113,10 @@ real-image acceptance test — the 3 Shutterstock comps at 256 and 512
 AND the dense Dreamstime image at 512 (bar: frac>0.5 >= 0.10 AND real
 mask_mean <= 0.30). v8 baseline: PSNR 28.48, SSIM 0.951, IoU 0.060,
 F1 0.089. Estimated total ~30–40 min on a T4.
+
+All stdout/stderr is tee'd to `training_log.txt` in the Drive v9 folder
+(the config cell below installs the tee), so a failed run can be
+diagnosed from the log alone.
 """)
 
 # --- 3. Drive mount cell: v9 folder (v7 source unchanged) ----------------
@@ -132,6 +136,7 @@ slices it verbatim from the script, so the two cannot drift apart).
 set_src(cells[9], """import json
 import math
 import random
+import sys
 import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -207,6 +212,38 @@ OUT.mkdir(exist_ok=True)
 assert "DRIVE_OUT" in globals() and DRIVE_OUT.exists(), (
     "Drive is not mounted! Run the Drive-mount cell first (it needs the "
     "phone tap), then re-run from the top.")
+
+# Tee stdout/stderr to the Drive log from here on (device, data paths,
+# checkpoint restore, per-500-step progress, eval + verdict) — a failed
+# run can be diagnosed from the log alone.
+class Tee:  # writes to console + log file, flushing each write
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, data):
+        for s in self.streams:
+            s.write(data)
+            s.flush()
+
+    def flush(self):
+        for s in self.streams:
+            s.flush()
+
+    def isatty(self):
+        return False
+
+
+def setup_logging(log_path):
+    # Tee stdout AND stderr to log_path (console keeps working).
+    log_path = Path(log_path)
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    f = open(log_path, "w", encoding="utf-8", buffering=1)
+    sys.stdout = Tee(sys.stdout, f)
+    sys.stderr = Tee(sys.stderr, f)
+    return f
+
+
+setup_logging(DRIVE_OUT / "training_log.txt")
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"device: {DEVICE}")
 if DEVICE == "cuda":

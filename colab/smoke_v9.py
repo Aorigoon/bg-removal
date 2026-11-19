@@ -253,4 +253,23 @@ check("perfect mask: amp ~ 0 and fp ~ 0",
       p_perf["amp"] < 1e-6 and p_perf["fp"] < 1e-6,
       f"(amp {p_perf['amp']:.2e}, fp {p_perf['fp']:.2e})")
 
+# --- Tee: setup_logging writes stdout+stderr to the log file ---------
+print("\n== tee: setup_logging ==")
+_log_path = Path("/tmp/smoke_v9_log.txt")
+_old_out, _old_err = sys.stdout, sys.stderr
+try:
+    _fh = v9.setup_logging(_log_path)
+    print("TEE_STDOUT_MARKER")
+    print("TEE_STDERR_MARKER", file=sys.stderr)
+finally:
+    sys.stdout, sys.stderr = _old_out, _old_err
+    _fh.close()
+_log_text = _log_path.read_text()
+check("tee: stdout lands in log", "TEE_STDOUT_MARKER" in _log_text)
+check("tee: stderr lands in log", "TEE_STDERR_MARKER" in _log_text)
+check("tee: main() installs it at DRIVE_OUT/training_log.txt",
+      'setup_logging(DRIVE_OUT / "training_log.txt")' in
+      Path(__file__).resolve().parent.joinpath("v9_train.py").read_text())
+_log_path.unlink()
+
 print("\nALL SMOKE TESTS PASSED")

@@ -50,7 +50,7 @@ AND real mask_mean <= 0.30 (v8 was ~0.47) AND the wordmark visually
 illegible in the compare image.
 
 Outputs in /content AND Drive: checkpoint_v9.pt, demo_v9.mp4, output/
-(eval JSONs, contact sheets, curves, real-test/) and
+(eval JSONs, contact sheets, curves, real-test/), training_log.txt and
 bg_removal_v9_outputs.zip.
 """
 
@@ -250,6 +250,41 @@ def save_to_drive_sub(local_path, subdir):
                       f"-- local copy still in /content")
                 DRIVE_COPY_FAILED.append(f"{subdir}/{src.name}")
                 return False
+
+class Tee:
+    """Write to two streams at once (console + log file), flushing each
+    write so a crash never loses buffered output."""
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, data):
+        for s in self.streams:
+            s.write(data)
+            s.flush()
+
+    def flush(self):
+        for s in self.streams:
+            s.flush()
+
+    def isatty(self):
+        return False
+
+
+def setup_logging(log_path):
+    """Tee stdout AND stderr to log_path (console keeps working).
+
+    Install FIRST in main(), right after the Drive mount — the log then
+    holds the startup lines (device, data paths, checkpoint restore),
+    per-500-step progress and the final eval + acceptance verdict, so a
+    failed run can be diagnosed from the log alone. Returns the file
+    handle (kept open until the process exits)."""
+    log_path = Path(log_path)
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    f = open(log_path, "w", encoding="utf-8", buffering=1)
+    sys.stdout = Tee(sys.stdout, f)
+    sys.stderr = Tee(sys.stderr, f)
+    return f
+
 
 # ------------------------------------------------------------------- ffc
 
@@ -1140,8 +1175,11 @@ def real_image_eval(model):
 
 
 def main():
-    print("device:", DEVICE)
     mount_drive()  # DRIVE-FIRST: fail fast if Drive is not mounted.
+    # Tee all output to the Drive log from here on (device, data paths,
+    # checkpoint restore, per-500-step progress, eval + verdict).
+    setup_logging(DRIVE_OUT / "training_log.txt")
+    print("device:", DEVICE)
 
     # --- 1. Data (reuse /content/data from an earlier run if present) ---
     CROPS_OK, CROPS_DIR = setup_data()
