@@ -30,6 +30,15 @@ Loss weights are UNCHANGED (v12's: BCE pos_weight 25 + Dice x2 +
 amplitude x1 + FP penalty x1 + recon L1 + 2x hole + 0.5x temporal) —
 the loss is proven sensitive; no loss sweep. Mix, eval, real
 acceptance and the bar are v14's exactly.
+
+DRIVE-SPACE PATCH (20 Nov, boyzain340 launch): boyzain340's Drive has
+only 3.14 GB free and v15 as built needs ~4.5-5 GB (12 x ~256 MB
+checkpoints + ~1.4 GB outputs zip). This builder ALSO applies: (a)
+checkpoint interval 500 -> 1500 steps (CKPT_EVERY = 1500: checkpoints
+at 1500/3000/4500/6000 + final = 5 x ~256 MB); (b) the outputs zip is
+SKIPPED entirely (zip_outputs() removed, call site removed, import
+zipfile dropped) — every deliverable is already saved to Drive
+individually, so nothing is lost. Recipe UNCHANGED.
 """
 import re
 from pathlib import Path
@@ -98,8 +107,10 @@ Acceptance bar: dense frac>0.5 >= 0.10 AND real mask_mean <= 0.30
 compare image.
 
 Outputs in /content AND Drive: checkpoint_v15.pt, demo_v15.mp4, output/
-(eval JSONs, contact sheets, curves, real-test/) and
-bg_removal_v15_outputs.zip.
+(eval JSONs, contact sheets, curves, real-test/). NO outputs zip —
+skipped by the Drive-space patch (boyzain340's Drive has only 3.14 GB
+free; the ~1.4 GB zip would not fit next to the checkpoints).
+Checkpoints every 1500 steps (1500/3000/4500/6000) plus the final.
 """'''
 
 
@@ -371,12 +382,71 @@ def build(text):
         '         "v14_dense_frac": V14_DENSE_FRAC,',
         "summary json dense frac")
 
+    # --- DRIVE-SPACE PATCH (boyzain340: 3.14 GB free; v15 as built
+    # needs ~4.5-5 GB): checkpoint every 1500 steps instead of 500,
+    # and skip the outputs zip. Recipe UNCHANGED. ---
+    t = rep_once(t,
+        "LOG_EVERY = 50\n"
+        "SAMPLE_EVERY = 250",
+        "LOG_EVERY = 50\n"
+        "SAMPLE_EVERY = 250\n"
+        "CKPT_EVERY = 1500        # v15 Drive-space patch: 500 -> 1500 (boyzain340 Drive 3.14 GB free; 12 checkpoints + zip would not fit)",
+        "CKPT_EVERY = 1500")
+    t = rep_once(t,
+        "            if step % 500 == 0:",
+        "            if step % CKPT_EVERY == 0:",
+        "checkpoint interval 500 -> CKPT_EVERY")
+    t = rep_once(t,
+        "import xml.etree.ElementTree as ET\n"
+        "import zipfile\n"
+        "from pathlib import Path",
+        "import xml.etree.ElementTree as ET\n"
+        "from pathlib import Path",
+        "drop unused import zipfile")
+    t = rep_once(t,
+        'def zip_outputs():\n'
+        '    """Zip the v15 deliverables for download + Drive (skips missing files)."""\n'
+        '    zip_path = Path("/content/bg_removal_v15_outputs.zip")\n'
+        '    if zip_path.exists():\n'
+        '        zip_path.unlink()\n'
+        '    files = [V15_CKPT, Path("/content/demo_v15.mp4")]\n'
+        '    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:\n'
+        '        for f in files:\n'
+        '            if f.exists():\n'
+        '                zf.write(f, arcname=f.name)\n'
+        '        for f in sorted(OUT.rglob("*")):\n'
+        '            if f.is_file():\n'
+        '                zf.write(f, arcname=str(f.relative_to("/content")))\n'
+        '    print(f"zip saved: {zip_path} ({zip_path.stat().st_size / 1e6:.0f} MB)")\n'
+        '    save_to_drive(zip_path)',
+        '# NOTE (Drive-space patch): the outputs zip is SKIPPED —\n'
+        '# boyzain340\'s Drive has only 3.14 GB free and the ~1.4 GB zip\n'
+        '# would not fit next to the checkpoints. Every deliverable is\n'
+        '# already saved to Drive individually (checkpoints, eval JSONs,\n'
+        '# real-test/, demo), so nothing is lost; the zip was only a\n'
+        '# convenience bundle.',
+        "remove zip_outputs()")
+    t = rep_once(t,
+        '    # --- Zip everything (also copied to Drive) ---\n'
+        '    save_to_drive(OUT / "results_summary_v15.json")\n'
+        '    zip_outputs()\n'
+        '    print("Done. bg_removal_v15_outputs.zip is in /content AND in Drive "\n'
+        '          "(MyDrive/bg-removal-v15/).")',
+        '    # --- No outputs zip (Drive-space patch): every deliverable is\n'
+        '    # already in /content AND Drive individually; the ~1.4 GB zip\n'
+        '    # would not fit on boyzain340\'s Drive (3.14 GB free). ---\n'
+        '    save_to_drive(OUT / "results_summary_v15.json")\n'
+        '    print("Done. All v15 outputs are in /content AND in Drive "\n'
+        '          "(MyDrive/bg-removal-v15/) — no outputs zip (Drive space).")',
+        "remove zip call site")
+
     # --- sanity ---
     for stale in ("demo_v14", "bg_removal_v14", "training_curves_v14",
                   "eval_results_v14", "results_summary_v14", "v14_step",
                   "def v14_losses", "v14_losses(", "V14_CKPT", "ck14",
                   "0.15 + 0.30 * rng.random()", "STEPS = 2500",
-                  "LR_BACKBONE = 1e-5", "v14_train.py"):
+                  "LR_BACKBONE = 1e-5", "v14_train.py",
+                  "zip_outputs", "bg_removal_v15_outputs", "step % 500"):
         assert stale not in t, f"stale v14 identifier left: {stale}"
     # base-checkpoint v14 references must survive exactly 4x
     assert t.count("checkpoint_v14.pt") == 4, \
@@ -388,7 +458,8 @@ def build(text):
                  "V14_BASELINE", "V14_DENSE_FRAC", "mask_iou_all",
                  "eval_pos_clips", "restore_v14", "DRIVE_V14", "BASE_CKPT",
                  "V14_SRC_CKPT", "STEPS = 6000", "LR_BACKBONE = 5e-5",
-                 "checkpoint_v15.pt", "bg-removal-v15"):
+                 "checkpoint_v15.pt", "bg-removal-v15",
+                 "CKPT_EVERY = 1500", "step % CKPT_EVERY"):
         assert want in t, f"v15 marker missing: {want}"
     assert "mode < 0.5" in t and "mode < 0.7" in t, "v12 mix missing"
     assert "FP_WEIGHT" in t, "FP_WEIGHT missing"

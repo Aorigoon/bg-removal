@@ -47,8 +47,10 @@ Acceptance bar: dense frac>0.5 >= 0.10 AND real mask_mean <= 0.30
 compare image.
 
 Outputs in /content AND Drive: checkpoint_v15.pt, demo_v15.mp4, output/
-(eval JSONs, contact sheets, curves, real-test/) and
-bg_removal_v15_outputs.zip.
+(eval JSONs, contact sheets, curves, real-test/). NO outputs zip —
+skipped by the Drive-space patch (boyzain340's Drive has only 3.14 GB
+free; the ~1.4 GB zip would not fit next to the checkpoints).
+Checkpoints every 1500 steps (1500/3000/4500/6000) plus the final.
 """
 
 import json
@@ -60,7 +62,6 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-import zipfile
 from pathlib import Path
 
 import numpy as np
@@ -81,6 +82,7 @@ BASE = 64               # same as v4 (must match the v4 checkpoint)
 TEMP_CHANNELS = 256     # same as v4 (must match the v4 checkpoint)
 LOG_EVERY = 50
 SAMPLE_EVERY = 250
+CKPT_EVERY = 1500        # v15 Drive-space patch: 500 -> 1500 (boyzain340 Drive 3.14 GB free; 12 checkpoints + zip would not fit)
 EVAL_CLIPS = 20
 N_LOGODET_CROPS = 1500
 N_SYNTH_LOGOS = 300
@@ -1152,21 +1154,12 @@ def setup_data():
     return crops_ok, crops_dir
 
 
-def zip_outputs():
-    """Zip the v15 deliverables for download + Drive (skips missing files)."""
-    zip_path = Path("/content/bg_removal_v15_outputs.zip")
-    if zip_path.exists():
-        zip_path.unlink()
-    files = [V15_CKPT, Path("/content/demo_v15.mp4")]
-    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
-        for f in files:
-            if f.exists():
-                zf.write(f, arcname=f.name)
-        for f in sorted(OUT.rglob("*")):
-            if f.is_file():
-                zf.write(f, arcname=str(f.relative_to("/content")))
-    print(f"zip saved: {zip_path} ({zip_path.stat().st_size / 1e6:.0f} MB)")
-    save_to_drive(zip_path)
+# NOTE (Drive-space patch): the outputs zip is SKIPPED —
+# boyzain340's Drive has only 3.14 GB free and the ~1.4 GB zip
+# would not fit next to the checkpoints. Every deliverable is
+# already saved to Drive individually (checkpoints, eval JSONs,
+# real-test/, demo), so nothing is lost; the zip was only a
+# convenience bundle.
 
 
 def real_image_eval(model):
@@ -1396,7 +1389,7 @@ def main():
                     co = (out[0][0].detach().permute(0, 2, 3, 1).cpu().numpy() * 255).astype(np.uint8)
                     mk = out[1][0, :, 0].detach().cpu().numpy()
                 save_contact_sheet(wm, co, mk, OUT / "samples" / f"v15_step{step}.png")
-            if step % 500 == 0:
+            if step % CKPT_EVERY == 0:
                 torch.save({"step": step, "model": model.state_dict(),
                             "opt": opt.state_dict(), "sched": sched.state_dict(),
                             "history": history}, OUT / f"checkpoint_v15_step{step}.pt")
@@ -1597,11 +1590,12 @@ def main():
                   "train_videos": len(train_folders), "eval_videos": len(eval_folders)}},
         indent=1))
 
-    # --- Zip everything (also copied to Drive) ---
+    # --- No outputs zip (Drive-space patch): every deliverable is
+    # already in /content AND Drive individually; the ~1.4 GB zip
+    # would not fit on boyzain340's Drive (3.14 GB free). ---
     save_to_drive(OUT / "results_summary_v15.json")
-    zip_outputs()
-    print("Done. bg_removal_v15_outputs.zip is in /content AND in Drive "
-          "(MyDrive/bg-removal-v15/).")
+    print("Done. All v15 outputs are in /content AND in Drive "
+          "(MyDrive/bg-removal-v15/) — no outputs zip (Drive space).")
 
 
 if __name__ == "__main__":

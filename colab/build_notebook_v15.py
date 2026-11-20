@@ -15,6 +15,13 @@ real acceptance + same bar. DRIVE-FIRST: MyDrive/bg-removal-v15/.
 
 The model/generator/loss cells are sliced VERBATIM from v15_train.py,
 so the notebook and the standalone script cannot drift apart.
+
+DRIVE-SPACE PATCH (20 Nov, boyzain340 launch): boyzain340's Drive has
+only 3.14 GB free and v15 as built needs ~4.5-5 GB. This builder ALSO
+applies: (a) checkpoint interval 500 -> 1500 steps (CKPT_EVERY = 1500,
+checkpoints at 1500/3000/4500/6000 + final); (b) the outputs-zip cell
+is replaced by a Drive-contents verification cell — no zip is created.
+Recipe UNCHANGED.
 """
 import json
 from pathlib import Path
@@ -220,6 +227,7 @@ BASE = 64
 TEMP_CHANNELS = 256
 LOG_EVERY = 50
 SAMPLE_EVERY = 250
+CKPT_EVERY = 1500        # v15 Drive-space patch: 500 -> 1500 (boyzain340 Drive 3.14 GB free; 12 checkpoints + zip would not fit)
 EVAL_CLIPS = 20
 N_LOGODET_CROPS = 1500
 N_SYNTH_LOGOS = 300
@@ -310,7 +318,7 @@ watermarks (opacity 0.08–0.45, 1px-dilated GT mask), 20% pasted logos,
 1-frame batches, 30% 8-frame clips (half STATIC). The v14 source
 checkpoint is restored from Drive `MyDrive/bg-removal-v14/` if it is
 not in `/content` (fallback: v7 from `MyDrive/bg-removal-v7/`).
-Checkpoints every 500 steps, each copied to Drive
+Checkpoints every 1500 steps (1500/3000/4500/6000 + final), each copied to Drive
 (`MyDrive/bg-removal-v15/`) immediately. The run STOPS on a non-finite
 loss instead of training on NaN. The training log shows dice_pos /
 iou_pos — Dice/IoU over POSITIVE clips only (the batch "dice" is
@@ -384,6 +392,13 @@ replace(c16,
 replace(c16,
         '"0.5x temporal, mix 50% tiled (0.15-0.45, 1px-dilated GT) / 20% "',
         '"0.5x temporal, mix 50% tiled (0.08-0.45, 1px-dilated GT) / 20% "')
+# Drive-space patch: checkpoint interval 500 -> 1500 (CKPT_EVERY is
+# defined in the cell 9 config). Resume-from-latest-Drive-checkpoint
+# is unchanged (it globs checkpoint_v15_step*.pt). NOTE: the notebook
+# training loop is indented 8 spaces here (the script's is 12).
+replace(c16,
+        "        if step % 500 == 0:",
+        "        if step % CKPT_EVERY == 0:")
 
 # --- 17. Eval markdown: v15 mix -------------------------------------------
 set_src(cells[17], """## 6. FULL EVAL (a) — synthetic held-out clips
@@ -474,22 +489,26 @@ replace(c24, '     "v12_dense_frac": V12_DENSE_FRAC,\n'
         '     "v13_dense_frac": V13_DENSE_FRAC,\n'
         '     "v14_dense_frac": V14_DENSE_FRAC,')
 
-# --- 25/26. Zip: v15 names -------------------------------------------------
-set_src(cells[26], """%%bash
-cd /content
-rm -f bg_removal_v15_outputs.zip
-zip -r -q bg_removal_v15_outputs.zip checkpoint_v15.pt demo_v15.mp4 output/
-ls -la bg_removal_v15_outputs.zip
-cp bg_removal_v15_outputs.zip /content/drive/MyDrive/bg-removal-v15/
-ls -la /content/drive/MyDrive/bg-removal-v15/bg_removal_v15_outputs.zip
-unzip -l bg_removal_v15_outputs.zip | head -40
+# --- 25/26. No zip (Drive-space patch): verify Drive contents instead --
+# The outputs zip is SKIPPED: boyzain340's Drive has only 3.14 GB free
+# and the ~1.4 GB zip would not fit next to the checkpoints. Every
+# deliverable is already in Drive individually — this cell just verifies
+# the folder contents landed.
+set_src(cells[26], """# No outputs zip (Drive-space patch): the ~1.4 GB zip would not fit on
+# boyzain340's Drive (3.14 GB free). Every deliverable is already in
+# Drive individually — verify the folder contents instead.
+import subprocess
+subprocess.run(["ls", "-la", "/content/drive/MyDrive/bg-removal-v15/"])
+subprocess.run(["ls", "-la", "/content/drive/MyDrive/bg-removal-v15/real-test/"])
+print("All v15 outputs are in Drive individually — no outputs zip.")
 """)
 
 # --- 27. Done --------------------------------------------------------------
-set_src(cells[27], """**Done.** `bg_removal_v15_outputs.zip` is in `/content` AND in Drive
+set_src(cells[27], """**Done.** All v15 outputs are in `/content` AND in Drive
 (`MyDrive/bg-removal-v15/`) — the checkpoint, eval JSONs, contact sheets,
-real-image test files (`real-test/`) and the demo video are in that Drive
-folder too, so a runtime recycle can no longer lose the run.
+real-image test files (`real-test/`) and the demo video. No outputs zip
+this run (Drive-space patch: boyzain340's Drive has only 3.14 GB free),
+so a runtime recycle can no longer lose the run.
 """)
 
 # --- sanity ----------------------------------------------------------------
@@ -501,13 +520,15 @@ full = "\n".join(src_of(c) for c in cells)
 for stale in ("demo_v14", "bg_removal_v14_outputs",
               "training_curves_v14", "eval_results_v14", "results_summary_v14",
               "checkpoint_v14_step", "v14_step", "def v14_losses", "v14_losses(",
-              "v14_train.py", "V14_CKPT"):
+              "v14_train.py", "V14_CKPT",
+              "bg_removal_v15_outputs", "zip_outputs", "step % 500"):
     assert stale not in full, f"stale v14 identifier left: {stale}"
 for want in ("def v15_losses", "_dilate_1px", "dice_pos", "iou_pos",
              "0.08 + 0.37 * rng.random()", "rng.randint(18, 40)",
              "V14_BASELINE", "V14_DENSE_FRAC", "mask_iou_all", "eval_pos_clips",
              "restore_v14", "V14_SRC_CKPT", "BASE_CKPT", "checkpoint_v15.pt",
-             "bg-removal-v15", "STEPS = 6000", "LR_BACKBONE = 5e-5"):
+             "bg-removal-v15", "STEPS = 6000", "LR_BACKBONE = 5e-5",
+             "CKPT_EVERY = 1500", "step % CKPT_EVERY"):
     assert want in full, f"v15 marker missing: {want}"
 # slices must match the script exactly
 assert src_of(cells[10]) == MODEL_SRC, "cell 10 != model slice"

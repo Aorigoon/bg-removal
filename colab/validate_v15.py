@@ -17,6 +17,11 @@ Checks (same bar as the v14 validation, plus the v15-specific ones):
   8. notebook: 28 cells; model/generator/loss cells match v15_train.py
      verbatim; all Python code cells compile; no stale v14 OUTPUT
      identifiers (base-checkpoint v14 references are intentional).
+  9. Drive-space patch: CKPT_EVERY == 1500 (checkpoints at
+     1500/3000/4500/6000 + final); the outputs zip is gone from the
+     script AND the notebook (no zip_outputs, no bg_removal_v15_outputs
+     filename, no stale 500-step interval); the training loop uses
+     CKPT_EVERY in both.
 """
 import json
 import sys
@@ -182,10 +187,12 @@ full = "\n".join(src_of(c) for c in cells)
 for stale in ("demo_v14", "bg_removal_v14_outputs", "training_curves_v14",
               "eval_results_v14", "results_summary_v14", "checkpoint_v14_step",
               "v14_step", "def v14_losses", "v14_losses(", "v14_train.py",
-              "V14_CKPT"):
+              "V14_CKPT",
+              "bg_removal_v15_outputs", "zip_outputs", "step % 500"):
     check(stale not in full, f"no stale v14 output identifier: {stale}")
 for want in ("def v15_losses", "0.08 + 0.37 * rng.random()", "restore_v14",
-             "V14_SRC_CKPT", "BASE_CKPT", "V14_BASELINE", "STEPS = 6000"):
+             "V14_SRC_CKPT", "BASE_CKPT", "V14_BASELINE", "STEPS = 6000",
+             "CKPT_EVERY = 1500", "step % CKPT_EVERY"):
     check(want in full, f"v15 marker present in notebook: {want}")
 for i, cell in enumerate(cells):
     if cell["cell_type"] == "code":
@@ -199,5 +206,23 @@ for i, cell in enumerate(cells):
             break
 else:
     check(True, "all Python code cells compile")
+
+# --- 9. Drive-space patch: checkpoint interval + no outputs zip ---
+check(V.CKPT_EVERY == 1500, f"CKPT_EVERY == 1500 ({V.CKPT_EVERY})")
+check(V.STEPS % V.CKPT_EVERY == 0,
+      "6000 steps divisible by 1500 (intermediates at 1500/3000/4500/6000 + final)")
+check([s for s in range(V.CKPT_EVERY, V.STEPS + 1, V.CKPT_EVERY)]
+      == [1500, 3000, 4500, 6000],
+      "intermediate checkpoints land at 1500/3000/4500/6000")
+check(not hasattr(V, "zip_outputs"), "zip_outputs() removed from the script")
+check("zip_outputs" not in script, "no zip_outputs reference in v15_train.py")
+check("bg_removal_v15_outputs" not in script,
+      "no outputs-zip filename in v15_train.py")
+check("step % 500" not in script, "no stale 500-step interval in v15_train.py")
+check("step % CKPT_EVERY" in script, "training loop uses CKPT_EVERY (script)")
+check("step % CKPT_EVERY" in full, "training loop uses CKPT_EVERY (notebook)")
+check("bg_removal_v15_outputs" not in full,
+      "no outputs-zip filename in notebook")
+check("zip -r" not in full, "no shell zip command left in notebook")
 
 print(f"\nALL v15 VALIDATION CHECKS PASSED ({len(CHECKS)}/{len(CHECKS)})")
