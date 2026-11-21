@@ -1,0 +1,6488 @@
+[
+ {
+  "id": "shutterstock_1236491137",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-illustration/3d-wallpaper-design-vintage-florals-260nw-1236491137.jpg",
+  "width": 423,
+  "height": 280,
+  "mask_frac": 0.285,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.285,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1247246716",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-illustration/empty-old-vintage-room-background-260nw-1247246716.jpg",
+  "width": 416,
+  "height": 280,
+  "mask_frac": 0.4066,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.4066,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1553672882",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-illustration/wallpaper-pattern-background-bottom-design-260nw-1553672882.jpg",
+  "width": 520,
+  "height": 280,
+  "mask_frac": 0.3902,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3902,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1494577907",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/beautiful-landscape-4k-wallpaper-mountains-260nw-1494577907.jpg",
+  "width": 436,
+  "height": 280,
+  "mask_frac": 0.2301,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2301,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_174210896",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/close-detail-wallpaper-texture-blue-260nw-174210896.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.1965,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.1965,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_684610630",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/dark-concrete-textured-wall-backgroundblack-260nw-684610630.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.1954,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.1954,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_601832621",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/ice-cream-cone-white-smoke-260nw-601832621.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.1461,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.1461,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1522119095",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/modern-architecture-minimal-aesthetics-abstract-260nw-1522119095.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.2032,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.2032,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_102493976",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/old-vintage-wallpaper-grunge-background-260nw-102493976.jpg",
+  "width": 398,
+  "height": 280,
+  "mask_frac": 0.3681,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3681,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_728316514",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/pisces-zodiac-sign-abstract-night-260nw-728316514.jpg",
+  "width": 389,
+  "height": 280,
+  "mask_frac": 0.3682,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3682,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1631668552",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/purpleblue-dark-clouds-aesthetic-wallpaper-260nw-1631668552.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.2561,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2561,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1403039642",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/raw-chicken-wings-isolated-on-260nw-1403039642.jpg",
+  "width": 367,
+  "height": 280,
+  "mask_frac": 0.2917,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2917,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_777955996",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/velvet-texture-background-banner-blue-260nw-777955996.jpg",
+  "width": 645,
+  "height": 280,
+  "mask_frac": 0.2854,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2854,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1507050815",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/cute-anime-devil-girl-portrait-260nw-1507050815.jpg",
+  "width": 575,
+  "height": 280,
+  "mask_frac": 0.3165,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3165,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1112272235",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/love-only-you-260nw-1112272235.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.3869,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3869,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1348553789",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/neon-retrowave-style-seamless-pattern-260nw-1348553789.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.3017,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3017,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1121457065",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/vector-pisces-horoscope-sign-twelve-260nw-1121457065.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.2018,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2018,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1104830495",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/yoga-icon-ganesha-abstract-vector-260nw-1104830495.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.2429,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.2429,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_104677487",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/adam121/adam1211807/adam121180709719/104677487-panoramic-view-of-dark-cloudy-skyscape-at-night-with-new-month-wallpaper-or-backdrop-with-copyspace-.jpg",
+  "width": 1300,
+  "height": 910,
+  "mask_frac": 0.2948,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2948,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_108910147",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/adam121/adam1211809/adam121180902784/108910147-panoramic-view-of-dark-cloudy-skyscape-at-night-with-new-month-wallpaper-or-backdrop-with-copyspace-.jpg",
+  "width": 1300,
+  "height": 910,
+  "mask_frac": 0.3049,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3049,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_116427175",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/anolkil/anolkil1901/anolkil190100001/116427175-blue-and-orange-hexagons-modern-background-modern-wallpaper-3d-illustration-.jpg",
+  "width": 1300,
+  "height": 731,
+  "mask_frac": 0.3262,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3262,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_120250038",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/banphote/banphote1904/banphote190400472/120250038-background-of-black-and-white-textures-abstract-grunge-wallpaper-pattern-of-monochrome-elements.jpg",
+  "width": 1300,
+  "height": 866,
+  "mask_frac": 0.2622,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.2622,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_52255497",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/cougarsan/cougarsan1602/cougarsan160200047/52255497-a3-and-a4-size-beige-classic-flower-pattern-wallpaper-background.jpg",
+  "width": 919,
+  "height": 1300,
+  "mask_frac": 0.2928,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=8"
+  ],
+  "mask_frac_v1": 0.2928,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_57234039",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/dazdraperma/dazdraperma1605/dazdraperma160500012/57234039-coloring-page-of-mother-hen-with-its-baby-chicks.jpg",
+  "width": 1300,
+  "height": 1264,
+  "mask_frac": 0.2603,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2603,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_27823156",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/iloveotto/iloveotto1404/iloveotto140400734/27823156-creative-background-grunge-wallpaper-with-space.jpg",
+  "width": 1300,
+  "height": 869,
+  "mask_frac": 0.2905,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.2905,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_5753316",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/kgtoh/kgtoh0910/kgtoh091001772/5753316-colorful-retro-patterns-geometric-design-vintage-wallpaper-seamless-background.jpg",
+  "width": 1300,
+  "height": 1300,
+  "mask_frac": 0.2856,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=9"
+  ],
+  "mask_frac_v1": 0.2856,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "depositphotos_518769180",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51876/i/1600/depositphotos_518769180-stock-photo-green-leaves-forest.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3368,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 7.86,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518777268",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51877/i/1600/depositphotos_518777268-stock-photo-water-drops-river.jpg",
+  "width": 1600,
+  "height": 1000,
+  "mask_frac": 0.1171,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3472,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   9,
+   0
+  ],
+  "prominence": 11.03,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518778958",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51877/i/1600/depositphotos_518778958-stock-photo-coal-stone-texture-background.jpg",
+  "width": 1200,
+  "height": 1700,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2917,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   494,
+   237
+  ],
+  "prominence": 4.5,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518788252",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51878/i/1600/depositphotos_518788252-stock-photo-tree-branches-flora-nature.jpg",
+  "width": 1600,
+  "height": 1700,
+  "mask_frac": 0.1118,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2872,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -797,
+   28
+  ],
+  "prominence": 2.33,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518794120",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51879/i/1600/depositphotos_518794120-stock-photo-beautiful-sunset-sea.jpg",
+  "width": 1200,
+  "height": 1700,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2932,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   501,
+   229
+  ],
+  "prominence": 4.01,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518795306",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51879/i/1600/depositphotos_518795306-stock-photo-beautiful-sea-landscape-blue-sky.jpg",
+  "width": 873,
+  "height": 1700,
+  "mask_frac": 0.1172,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.2831,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -844,
+   196
+  ],
+  "prominence": 4.64,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518796090",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51879/i/1600/depositphotos_518796090-stock-photo-beautiful-landscape-lake-background.jpg",
+  "width": 1600,
+  "height": 902,
+  "mask_frac": 0.1184,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.2577,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   8,
+   6
+  ],
+  "prominence": 6.78,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518800508",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51880/i/1600/depositphotos_518800508-stock-photo-yellow-flowers-garden.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3059,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 12.64,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518805176",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51880/i/1600/depositphotos_518805176-stock-photo-interior-modern-hospital.jpg",
+  "width": 1200,
+  "height": 1700,
+  "mask_frac": 0.1132,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2542,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   9,
+   -71
+  ],
+  "prominence": 3.86,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518805216",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51880/i/1600/depositphotos_518805216-stock-photo-beautiful-landscape-mountain-mountains.jpg",
+  "width": 1600,
+  "height": 820,
+  "mask_frac": 0.1204,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2547,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -38,
+   764
+  ],
+  "prominence": 10.29,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518806864",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51880/i/1600/depositphotos_518806864-stock-photo-white-tiger-zoo.jpg",
+  "width": 1067,
+  "height": 1700,
+  "mask_frac": 0.1147,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2972,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   495,
+   -119
+  ],
+  "prominence": 4.01,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518809826",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51880/i/1600/depositphotos_518809826-stock-photo-beautiful-landscape-river-lake.jpg",
+  "width": 1600,
+  "height": 859,
+  "mask_frac": 0.1193,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3021,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -42,
+   768
+  ],
+  "prominence": 6.36,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_518811552",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/50897046/51881/i/1600/depositphotos_518811552-stock-photo-beautiful-landscape-snow-covered-trees.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3243,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 3.88,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523910940",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523910940-stock-photo-beautiful-landscape-tree-field-grass.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2902,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 23.92,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523911150",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523911150-stock-photo-beautiful-view-mountain-landscape.jpg",
+  "width": 1600,
+  "height": 1000,
+  "mask_frac": 0.1171,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3496,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   9,
+   0
+  ],
+  "prominence": 7.31,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523911596",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523911596-stock-photo-close-fish-water.jpg",
+  "width": 1200,
+  "height": 1700,
+  "mask_frac": 0.1132,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=7"
+  ],
+  "mask_frac_v1": 0.3094,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   570,
+   284
+  ],
+  "prominence": 4.14,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523911770",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523911770-stock-photo-ice-fish-water.jpg",
+  "width": 986,
+  "height": 1700,
+  "mask_frac": 0.1162,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=7"
+  ],
+  "mask_frac_v1": 0.2907,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -425,
+   104
+  ],
+  "prominence": 3.85,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523911894",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523911894-stock-photo-beautiful-landscape-lake-mountains.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.333,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.77,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523912908",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523912908-stock-photo-freshly-baked-bread-white-background.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3487,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 13.4,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523913434",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523913434-stock-photo-beautiful-landscape-mountains.jpg",
+  "width": 1600,
+  "height": 454,
+  "mask_frac": 0.1321,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.31,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -2,
+   751
+  ],
+  "prominence": 6.59,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523913598",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523913598-stock-photo-beautiful-bouquet-flowers-wooden-background.jpg",
+  "width": 1067,
+  "height": 1700,
+  "mask_frac": 0.1143,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.32,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -557,
+   -338
+  ],
+  "prominence": 3.79,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523914440",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523914440-stock-photo-view-city-new-york.jpg",
+  "width": 830,
+  "height": 1700,
+  "mask_frac": 0.118,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2362,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   152,
+   -57
+  ],
+  "prominence": 3.98,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523914452",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523914452-stock-photo-beautiful-autumn-forest-pine-cones.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.363,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 21.86,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523916608",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52391/i/1600/depositphotos_523916608-stock-photo-beautiful-landscape-lake-mountains.jpg",
+  "width": 1600,
+  "height": 900,
+  "mask_frac": 0.1182,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.243,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -43,
+   789
+  ],
+  "prominence": 6.07,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_523920492",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52392/i/1600/depositphotos_523920492-stock-photo-beautiful-view-nature.jpg",
+  "width": 1600,
+  "height": 1070,
+  "mask_frac": 0.1157,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.2444,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   5,
+   0
+  ],
+  "prominence": 5.57,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525768128",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52576/i/1600/depositphotos_525768128-stock-photo-beautiful-landscape-mountain-lake.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=7"
+  ],
+  "mask_frac_v1": 0.3547,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 11.8,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525768258",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52576/i/1600/depositphotos_525768258-stock-photo-beautiful-landscape-lake-mountains.jpg",
+  "width": 1600,
+  "height": 1700,
+  "mask_frac": 0.1118,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3147,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   777,
+   781
+  ],
+  "prominence": 3.31,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525768594",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52576/i/1600/depositphotos_525768594-stock-photo-beautiful-landscape-lake-morning.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3552,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 16.04,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525768680",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52576/i/1600/depositphotos_525768680-stock-photo-beautiful-pink-orchid-flowers-white.jpg",
+  "width": 1200,
+  "height": 1700,
+  "mask_frac": 0.1133,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3248,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -77,
+   -275
+  ],
+  "prominence": 6.22,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525768962",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52576/i/1600/depositphotos_525768962-stock-photo-little-girl-winter-park.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3438,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 11.62,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525769560",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52576/i/1600/depositphotos_525769560-stock-photo-beautiful-view-nature-scene.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3515,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 17.43,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525771206",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52577/i/1600/depositphotos_525771206-stock-photo-beautiful-sunset-forest.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3353,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 12.64,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525772296",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52577/i/1600/depositphotos_525772296-stock-photo-beautiful-view-sea-city.jpg",
+  "width": 1600,
+  "height": 1700,
+  "mask_frac": 0.1118,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.1932,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   344,
+   -453
+  ],
+  "prominence": 4.17,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525772328",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52577/i/1600/depositphotos_525772328-stock-photo-beautiful-landscape-valley-negev-desert.jpg",
+  "width": 1067,
+  "height": 1700,
+  "mask_frac": 0.114,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2928,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -598,
+   403
+  ],
+  "prominence": 3.3,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525773078",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52577/i/1600/depositphotos_525773078-stock-photo-beautiful-sky-clouds-sun.jpg",
+  "width": 1600,
+  "height": 612,
+  "mask_frac": 0.1239,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3142,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -18,
+   712
+  ],
+  "prominence": 7.74,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525773270",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52577/i/1600/depositphotos_525773270-stock-photo-old-railway-station-city.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3497,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 18.93,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_525773316",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59445726/52577/i/1600/depositphotos_525773316-stock-photo-beautiful-sunset-city.jpg",
+  "width": 1600,
+  "height": 1167,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3126,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 45.26,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533379880",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53337/i/1600/depositphotos_533379880-stock-photo-beautiful-landscape-trees-snow.jpg",
+  "width": 1600,
+  "height": 1160,
+  "mask_frac": 0.115,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3377,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   1,
+   0
+  ],
+  "prominence": 10.44,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533380686",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533380686-stock-photo-beautiful-autumn-landscape-trees-leaves.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3423,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 10.37,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533380706",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533380706-stock-photo-old-abandoned-house-village.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1131,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3258,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 9.86,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533382444",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533382444-stock-photo-cat-grass.jpg",
+  "width": 1200,
+  "height": 1700,
+  "mask_frac": 0.1125,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2983,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -762,
+   588
+  ],
+  "prominence": 3.34,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533382692",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533382692-stock-photo-beautiful-landscape-valley-negev-desert.jpg",
+  "width": 1600,
+  "height": 1700,
+  "mask_frac": 0.1119,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3119,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   804,
+   -790
+  ],
+  "prominence": 4.72,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533382786",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533382786-stock-photo-closeup-shot-bee-flower.jpg",
+  "width": 1231,
+  "height": 1700,
+  "mask_frac": 0.1137,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3096,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -529,
+   247
+  ],
+  "prominence": 4.52,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533383128",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533383128-stock-photo-white-cat-street.jpg",
+  "width": 1067,
+  "height": 1700,
+  "mask_frac": 0.1146,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.295,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -544,
+   184
+  ],
+  "prominence": 4.86,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533387582",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533387582-stock-photo-beautiful-view-forest.jpg",
+  "width": 1600,
+  "height": 1300,
+  "mask_frac": 0.1142,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=7"
+  ],
+  "mask_frac_v1": 0.3365,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -407,
+   475
+  ],
+  "prominence": 3.5,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533388596",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533388596-stock-photo-beautiful-landscape-mountains-stars.jpg",
+  "width": 1600,
+  "height": 1078,
+  "mask_frac": 0.1152,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3528,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   5,
+   0
+  ],
+  "prominence": 15.33,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533388714",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53338/i/1600/depositphotos_533388714-stock-photo-close-grasshopper.jpg",
+  "width": 1200,
+  "height": 1700,
+  "mask_frac": 0.1132,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3043,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   413,
+   -333
+  ],
+  "prominence": 3.85,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_533399564",
+  "source": "depositphotos",
+  "url": "https://st.depositphotos.com/59446222/53339/i/1600/depositphotos_533399564-stock-photo-view-city-china.jpg",
+  "width": 1600,
+  "height": 1160,
+  "mask_frac": 0.1146,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=7"
+  ],
+  "mask_frac_v1": 0.3296,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.62,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_42481682",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/fern-life-cycle-ferns-different-other-land-plants-as-both-gametophyte-sporophyte-phases-free-living-42481682.jpg",
+  "width": 800,
+  "height": 708,
+  "mask_frac": 0.0709,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1866,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 382,
+   "cy": 435,
+   "scale": 0.8
+  }
+ },
+ {
+  "id": "dreamstime_45727033",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/happy-safari-animal-cartoon-illustration-45727033.jpg",
+  "width": 800,
+  "height": 740,
+  "mask_frac": 0.0686,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1842,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 400,
+   "cy": 400,
+   "scale": 0.68
+  }
+ },
+ {
+  "id": "dreamstime_154498899",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/head-tilt-exercise-neck-stretch-warm-up-exercise-head-tilt-exercise-neck-stretch-warm-up-exercise-neck-twist-break-154498899.jpg",
+  "width": 800,
+  "height": 585,
+  "mask_frac": 0.0725,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1987,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 391,
+   "cy": 311,
+   "scale": 0.74
+  }
+ },
+ {
+  "id": "dreamstime_173468415",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/hijra-indian-transgender-mumbai-india-aug-portrait-august-hijras-officially-recognized-as-third-gender-173468415.jpg",
+  "width": 574,
+  "height": 900,
+  "mask_frac": 0.0693,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1658,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 274,
+   "cy": 446,
+   "scale": 0.66
+  }
+ },
+ {
+  "id": "dreamstime_94139303",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/mtn-mobile-operator-logo-telecom-company-samsung-tablet-hands-94139303.jpg",
+  "width": 800,
+  "height": 534,
+  "mask_frac": 0.0783,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2032,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 400,
+   "cy": 275,
+   "scale": 0.92
+  }
+ },
+ {
+  "id": "dreamstime_213662897",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/rajasthani-women-celebrate-gangaur-festival-india-beawar-rajasthan-april-marwari-community-perform-prayers-to-lord-shankar-213662897.jpg",
+  "width": 800,
+  "height": 520,
+  "mask_frac": 0.0726,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2038,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 400,
+   "cy": 275,
+   "scale": 0.68
+  }
+ },
+ {
+  "id": "dreamstime_37647636",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/tokio-hotel-37647636.jpg",
+  "width": 600,
+  "height": 900,
+  "mask_frac": 0.0687,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1669,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 293,
+   "cy": 506,
+   "scale": 0.645
+  }
+ },
+ {
+  "id": "dreamstime_229867419",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/tracing-pattern-curve-lines-worksheet-kindergarten-preschool-montessori-school-kids-to-improve-handwriting-practice-229867419.jpg",
+  "width": 636,
+  "height": 900,
+  "mask_frac": 0.0683,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1685,
+  "style": "b",
+  "method": "hand_placed_estimated",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 318,
+   "cy": 482,
+   "scale": 0.644
+  }
+ },
+ {
+  "id": "dreamstime_171550052",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/young-girl-muay-thai-fighter-working-heavy-bag-muay-thai-girl-practicing-heavy-bag-171550052.jpg",
+  "width": 800,
+  "height": 534,
+  "mask_frac": 0.0799,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2032,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 409,
+   "cy": 302,
+   "scale": 0.98
+  }
+ },
+ {
+  "id": "dreamstime_140474070",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/bird-show-taronga-zoo-scenic-view-sydney-cbd-skyline-background-nsw-australia-th-january-140474070.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2398,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   352,
+   235
+  ],
+  "prominence": 1.89,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_254619279",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/kids-craft-paper-house-cut-glue-cartoon-d-toy-doll-building-model-printable-template-254619279.jpg",
+  "width": 1600,
+  "height": 942,
+  "mask_frac": 0.2457,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2047,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   398,
+   167
+  ],
+  "prominence": 2.98,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "123rf_8635476",
+  "source": "123rf",
+  "url": "https://us.123rf.com/450wm/kgtoh/kgtoh1101/kgtoh110100540/8635476-colorful-retro-patterns-geometric-design-vintage-wallpaper-seamless-background.jpg?ver=6",
+  "width": 450,
+  "height": 450,
+  "mask_frac": 0.307,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.307,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1512326516",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-illustration/illustration-young-bear-sitting-on-260nw-1512326516.jpg",
+  "width": 233,
+  "height": 280,
+  "mask_frac": 0.3763,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3763,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1026707179",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-illustration/sea-animals-ocean-sharks-coloring-260nw-1026707179.jpg",
+  "width": 358,
+  "height": 280,
+  "mask_frac": 0.3335,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3335,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1385636237",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/3d-wallpaper-beautiful-flower-background-260nw-1385636237.jpg",
+  "width": 416,
+  "height": 280,
+  "mask_frac": 0.4019,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.4019,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_579798703",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/background-many-delicate-little-pink-260nw-579798703.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.3163,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3163,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1050737969",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/black-roses-isolated-on-background-260nw-1050737969.jpg",
+  "width": 448,
+  "height": 280,
+  "mask_frac": 0.1964,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.1964,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_595331996",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/blue-eyed-wolf-portrait-260nw-595331996.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.3529,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3529,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_575179978",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/pink-rose-backgrounds-260nw-575179978.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.3543,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3543,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1588835818",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-photo/wolf-wallpaper-decay-effect-260nw-1588835818.jpg",
+  "width": 493,
+  "height": 280,
+  "mask_frac": 0.3696,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3696,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1518006278",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/black-monstera-leaves-seamless-pattern-260nw-1518006278.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.385,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.385,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_103824812",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/cartoon-illustration-farm-animals-group-260nw-103824812.jpg",
+  "width": 444,
+  "height": 280,
+  "mask_frac": 0.377,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.377,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_708789472",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/coloring-book-page-deer-forest-260nw-708789472.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.3362,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3362,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1040170774",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/rose-neon-logo-glow-dark-260nw-1040170774.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.2739,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.2739,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_352075154",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/seahorse-adult-antistress-coloring-page-260nw-352075154.jpg",
+  "width": 260,
+  "height": 280,
+  "mask_frac": 0.3525,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3525,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1048854851",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/tropical-paper-palm-leaves-frame-260nw-1048854851.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.3218,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=7"
+  ],
+  "mask_frac_v1": 0.3218,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_291337892",
+  "source": "shutterstock",
+  "url": "https://image.shutterstock.com/image-vector/tropical-wild-life-flowers-butterflies-260nw-291337892.jpg",
+  "width": 378,
+  "height": 280,
+  "mask_frac": 0.4031,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.4031,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_100486488",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/ainesy/ainesy1805/ainesy180500716/100486488-colorful-cute-blue-green-pink-blue-gray-random-grunge-polka-dot-seamless-pattern-sketch-circle-on-wh.jpg",
+  "width": 1300,
+  "height": 1300,
+  "mask_frac": 0.2946,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.2946,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_68245440",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/beholdereye/beholdereye1612/beholdereye161200987/68245440-beautiful-pink-cherry-blossom-isolated-on-white-background-stylish-floral-spring-wallpaper-greeting-.jpg",
+  "width": 1300,
+  "height": 1300,
+  "mask_frac": 0.2711,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=7"
+  ],
+  "mask_frac_v1": 0.2711,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_36328240",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/clairev/clairev1502/clairev150200016/36328240-coloring-book-with-flower-theme-6-eps10-vector-illustration-.jpg",
+  "width": 1267,
+  "height": 1300,
+  "mask_frac": 0.3034,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3034,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_28076092",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/ingalinder/ingalinder1405/ingalinder140500008/28076092-seamless-vector-dark-floral-pattern-with-classic-white-and-pink-roses-on-black-background-beautiful-.jpg",
+  "width": 1300,
+  "height": 1300,
+  "mask_frac": 0.2655,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.2655,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_110124027",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/krissikunterbunt/krissikunterbunt1810/krissikunterbunt181000210/110124027-balloons-simple-drawing-outline-for-coloring-book-vector-illustration.jpg",
+  "width": 1300,
+  "height": 1300,
+  "mask_frac": 0.274,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.274,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_116532879",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/kuenlin/kuenlin1901/kuenlin190100768/116532879-beautiful-pink-and-white-cherry-blossom-flowers-wallpaper-background.jpg",
+  "width": 1300,
+  "height": 867,
+  "mask_frac": 0.252,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=2"
+  ],
+  "mask_frac_v1": 0.252,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_70978434",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/ljubovb/ljubovb1702/ljubovb170200018/70978434-cute-seamless-floral-pattern-with-pink-flowers-on-dark-blue-background-vector-illustration-print-for.jpg",
+  "width": 1300,
+  "height": 1300,
+  "mask_frac": 0.3083,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3083,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_78453308",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/masalskaya/masalskaya1705/masalskaya170500664/78453308-white-paper-flowers-wallpaper-on-white-background-spring-summer-background-floral-design-elements.jpg",
+  "width": 1300,
+  "height": 866,
+  "mask_frac": 0.2795,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.2795,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_91478833",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/metrue/metrue1712/metrue171200012/91478833-diagonal-thin-lines-over-white-background-vector-minimalist-abstract-arrows-wallpaper-template-trian.jpg",
+  "width": 1300,
+  "height": 731,
+  "mask_frac": 0.3216,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3216,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "123rf_93125106",
+  "source": "123rf",
+  "url": "https://previews.123rf.com/images/xeniadesign/xeniadesign1801/xeniadesign180100032/93125106-abstract-tech-design-background-engineering-technology-wallpaper-made-with-lines-dots-circles-futuri.jpg",
+  "width": 1300,
+  "height": 731,
+  "mask_frac": 0.2672,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.2672,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "dreamstime_99982602",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/comic-speech-bubble-red-comic-speech-bubble-red-99982602.jpg",
+  "width": 1600,
+  "height": 1146,
+  "mask_frac": 0.24,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1993,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -5,
+   5
+  ],
+  "prominence": 6.44,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981847",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/hand-eye-ink-illustration-99981847.jpg",
+  "width": 906,
+  "height": 1690,
+  "mask_frac": 0.251,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1621,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -829,
+   -41
+  ],
+  "prominence": 2.77,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99983483",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/closeup-medicine-capsule-pharmaceutical-99983483.jpg",
+  "width": 1600,
+  "height": 1223,
+  "mask_frac": 0.2386,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1967,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -11,
+   2
+  ],
+  "prominence": 9.1,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987249",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/single-blue-chrysanthemum-flower-isolated-white-background-c-single-blue-chrysanthemum-flower-isolated-white-background-99987249.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 10.82,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987832",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/beautiful-casual-young-woman-standing-isolated-against-white-background-99987832.jpg",
+  "width": 1600,
+  "height": 1246,
+  "mask_frac": 0.236,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1944,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   613,
+   0
+  ],
+  "prominence": 7.99,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987672",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/circle-form-orange-sun-going-down-evening-great-desert-dubai-circle-form-orange-sun-going-down-evening-99987672.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 12.63,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981832",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/growing-mint-leaves-close-up-background-99981832.jpg",
+  "width": 1361,
+  "height": 1690,
+  "mask_frac": 0.2359,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.173,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   208,
+   -248
+  ],
+  "prominence": 2.54,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994372",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/woman-beach-sexy-walking-99994372.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.08,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99986943",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/golden-glitter-isolated-hand-writing-word-congrats-99986943.jpg",
+  "width": 1600,
+  "height": 1363,
+  "mask_frac": 0.2344,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1895,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   493,
+   -174
+  ],
+  "prominence": 5.03,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99977103",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/side-profile-impala-ram-chobe-national-park-botswana-side-profile-impala-ram-99977103.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 10.59,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99982156",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/hacker-working-computer-cyber-crime-hacker-working-computer-cyber-crime-99982156.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 8.69,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99976038",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/aerial-view-construction-reconstruction-football-stadium-reconstruction-stadium-to-host-matches-world-football-99976038.jpg",
+  "width": 1600,
+  "height": 990,
+  "mask_frac": 0.2446,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2057,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   440,
+   -8
+  ],
+  "prominence": 3.08,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998378",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/six-hundred-thousand-followers-purple-color-purple-alphabet-balloons-k-six-hundred-thousand-followers-purple-number-letter-99998378.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2395,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   311,
+   -306
+  ],
+  "prominence": 2.12,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99992662",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/night-dreamy-world-stars-silhouette-tree-99992662.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2208,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   62,
+   -1
+  ],
+  "prominence": 5.62,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980423",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/journey-giraffes-walking-away-chobe-national-park-botswana-journey-giraffes-walking-away-99980423.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.32,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99985285",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/eggs-duck-eggs-raw-materials-to-cook-menu-eggs-99985285.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.2377,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -300,
+   300
+  ],
+  "prominence": 3.62,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980238",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/closeup-keloid-scar-elbow-asian-man-skin-motorcycle-accident-white-background-closeup-keloid-scar-elbow-asian-99980238.jpg",
+  "width": 1600,
+  "height": 1315,
+  "mask_frac": 0.2353,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1909,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -19,
+   -1
+  ],
+  "prominence": 7.94,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998627",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/chrome-grey-alphabet-balloons-top-chrome-grey-number-letter-balloon-top-chrome-grey-color-99998627.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   -12
+  ],
+  "prominence": 7.92,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984177",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/close-up-female-lion-chobe-national-park-botswana-close-up-female-lion-chobe-99984177.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 5.57,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984329",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/party-happy-halloween-background-flags-balloons-party-happy-halloween-background-flags-balloons-vector-99984329.jpg",
+  "width": 1600,
+  "height": 1221,
+  "mask_frac": 0.2375,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.197,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   610,
+   0
+  ],
+  "prominence": 8.89,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988465",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/oil-splash-gold-bokeh-background-d-rendering-oil-splash-gold-bokeh-background-99988465.jpg",
+  "width": 1600,
+  "height": 963,
+  "mask_frac": 0.2452,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2055,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   14,
+   612
+  ],
+  "prominence": 4.05,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996166",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/top-green-number-letter-balloon-top-green-color-99996166.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 5.81,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99979465",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/poster-honey-jar-dipper-spreading-apple-behind-greeting-label-good-wishes-jewish-new-year-shanah-tovah-written-99979465.jpg",
+  "width": 1600,
+  "height": 1394,
+  "mask_frac": 0.2345,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1884,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -25,
+   -7
+  ],
+  "prominence": 6.04,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99993278",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/cartoon-house-apartment-cleaning-service-icon-modern-plastic-blue-snonge-squeeze-mop-cartoon-house-apartment-cleaning-99993278.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2295,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -46,
+   -788
+  ],
+  "prominence": 6.67,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99986957",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/girl-enjoying-ski-holiday-standing-snowy-mountain-raised-her-hands-up-woman-ski-resort-wearing-helmet-blue-ski-suit-99986957.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.2387,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 5.25,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99989076",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/big-red-ripe-apples-apple-tree-ready-to-harvest-big-red-braeburn-apples-apple-tree-ready-to-harvest-autumn-brabant-99989076.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 18.69,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99977651",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/lemurs-madagascar-lemurs-madagascar-ring-tailed-lemurs-99977651.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 17.72,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99978040",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/cartoon-illustration-businessman-salesman-offering-agreement-cartoon-vector-illustration-stick-man-businessman-salesman-99978040.jpg",
+  "width": 1210,
+  "height": 1690,
+  "mask_frac": 0.2397,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1694,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   776,
+   147
+  ],
+  "prominence": 3.46,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984451",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/closeup-fowler-s-toad-bufo-fowleri-moss-mount-kearsarge-winslow-state-park-wilmot-new-hampshire-standing-woods-99984451.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 5.75,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984621",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/pride-lions-walking-away-chobe-national-park-botswana-99984621.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2392,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   557,
+   0
+  ],
+  "prominence": 5.16,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980465",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/journey-giraffes-walking-away-chobe-national-park-botswana-journey-giraffes-walking-away-99980465.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 5.19,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99976737",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/photo-shoot-black-handsome-guy-rocky-shore-ocean-black-man-tree-99976737.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.244,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -246,
+   364
+  ],
+  "prominence": 3.65,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99976746",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/exotic-caramel-cheesecake-kumquat-tasty-cake-kumquat-exotic-caramel-cheesecake-kumquat-tasty-cake-kumquat-99976746.jpg",
+  "width": 1600,
+  "height": 990,
+  "mask_frac": 0.245,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2057,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -415,
+   0
+  ],
+  "prominence": 4.49,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998377",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/piz-bernina-sunset-engadin-garubunden-switzerland-piz-bernina-sunset-engadin-switzerland-99998377.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 10.4,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99993615",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/green-leaves-palm-tree-isolated-white-background-99993615.jpg",
+  "width": 1600,
+  "height": 1465,
+  "mask_frac": 0.233,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1855,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -30,
+   -560
+  ],
+  "prominence": 3.18,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999649",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/flat-concept-business-process-payment-infographics-modern-color-web-design-illustration-99999649.jpg",
+  "width": 1600,
+  "height": 1423,
+  "mask_frac": 0.2341,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1873,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -402,
+   -315
+  ],
+  "prominence": 4.55,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99976512",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/eye-shadows-makeup-concept-cosmetics-99976512.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 4.79,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996734",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/townhall-square-manchester-manchester-greater-manchester-england-99996734.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.24,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   164,
+   143
+  ],
+  "prominence": 2.92,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988313",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/grungy-scribbled-vector-heart-white-background-shape-love-symbols-99988313.jpg",
+  "width": 1579,
+  "height": 1690,
+  "mask_frac": 0.2311,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1782,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -85,
+   -1
+  ],
+  "prominence": 4.44,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99989765",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/medicine-medicine-pharmaceutical-tablets-colorful-heart-shape-99989765.jpg",
+  "width": 1600,
+  "height": 1199,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1974,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -9,
+   9
+  ],
+  "prominence": 5.25,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997399",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/blue-alphabet-balloons-acronym-abbreviation-yes-blue-number-letter-balloon-acronym-abbreviation-yes-blue-color-99997399.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.241,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   605
+  ],
+  "prominence": 3.47,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998694",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/beautiful-jagged-mountain-okshornan-senja-island-beautiful-jagged-mountain-okshornan-senja-island-summer-99998694.jpg",
+  "width": 1600,
+  "height": 1150,
+  "mask_frac": 0.2419,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2006,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.57,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975797",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/manicure-gel-cat-lacquer-eye-beautiful-manicure-gel-cat-lacquer-eye-99975797.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 20.1,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99977951",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/manicure-design-black-gold-color-evening-manicure-design-black-gold-color-99977951.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 10.34,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99979780",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/red-yellow-flower-river-beautiful-seen-san-antonio-99979780.jpg",
+  "width": 1600,
+  "height": 1608,
+  "mask_frac": 0.2301,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1808,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   540,
+   0
+  ],
+  "prominence": 4.52,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998866",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/diavolezza-switzerland-august-st-mountain-hotel-alps-engadin-switzerland-diavolezza-switzerland-august-st-mountain-hotel-99998866.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.02,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999316",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/hello-winter-purple-color-alphabet-balloons-number-letter-balloon-99999316.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2393,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -351,
+   24
+  ],
+  "prominence": 1.95,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99982569",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/sound-engineer-team-check-sound-mixer-sound-engineer-team-check-sound-mixer-99982569.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 16.6,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994696",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/people-performing-garba-dance-poster-banner-design-dandiya-night-vector-illustration-99994696.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2289,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -551,
+   3
+  ],
+  "prominence": 4.79,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99989897",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/grungy-brush-strokes-set-grungy-brush-strokes-set-over-white-background-elements-your-work-design-eps-99989897.jpg",
+  "width": 1600,
+  "height": 1290,
+  "mask_frac": 0.2368,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1933,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -17,
+   336
+  ],
+  "prominence": 3.33,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988939",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/watercolor-polka-dot-background-mint-brown-beige-pattern-dots-scrapbooks-wedding-party-baby-shower-invitations-99988939.jpg",
+  "width": 1600,
+  "height": 1235,
+  "mask_frac": 0.2377,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1955,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -12,
+   -372
+  ],
+  "prominence": 5.58,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994450",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/colorful-snow-skin-mooncake-black-plate-close-up-colorful-snow-skin-mooncake-black-plate-put-black-background-99994450.jpg",
+  "width": 1600,
+  "height": 1153,
+  "mask_frac": 0.2418,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2004,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 18.24,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998892",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/purple-alphabet-balloons-ruble-sign-purple-number-letter-balloon-ruble-sign-purple-color-99998892.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2293,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -111,
+   749
+  ],
+  "prominence": 3.85,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99995547",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/puerto-banus-spain-june-blue-ferrari-harbour-99995547.jpg",
+  "width": 1600,
+  "height": 1282,
+  "mask_frac": 0.2349,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1925,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -284,
+   -306
+  ],
+  "prominence": 3.62,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981428",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/two-birds-pied-fantail-flycatcher-rhipidura-javanica-black-color-nature-wild-couple-friends-brethren-two-birds-pied-99981428.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 14.99,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994866",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/concept-summer-green-palm-leaf-tropical-frond-floral-leaves-branches-tree-isolated-white-pattern-background-flat-lay-99994866.jpg",
+  "width": 1600,
+  "height": 1192,
+  "mask_frac": 0.2391,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1982,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -584,
+   -27
+  ],
+  "prominence": 1.82,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99977472",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/common-jay-perched-old-tree-branch-looking-alert-staring-to-right-natural-green-background-99977472.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 10.4,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984940",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/lion-walking-high-grass-chobe-national-park-botswana-99984940.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.94,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975062",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/elephant-standing-grass-chobe-national-park-botswana-elephant-standing-grass-99975062.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   301,
+   -299
+  ],
+  "prominence": 2.16,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99983199",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/white-powder-explosion-black-background-graphic-white-powder-explosion-black-background-graphic-resources-99983199.jpg",
+  "width": 1600,
+  "height": 1520,
+  "mask_frac": 0.2322,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1838,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   634,
+   6
+  ],
+  "prominence": 2.88,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99992228",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/log-house-wooden-window-log-house-log-house-99992228.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2436,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -533,
+   -105
+  ],
+  "prominence": 3.78,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99986717",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/golden-glitter-isolated-hand-writing-word-thank-you-99986717.jpg",
+  "width": 1600,
+  "height": 1363,
+  "mask_frac": 0.2351,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1895,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   553,
+   -207
+  ],
+  "prominence": 5.37,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987735",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/europe-spain-travel-vacation-happy-woman-sun-hat-enjoying-view-village-tramuntana-mountains-amazing-view-europe-99987735.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.33,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981295",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/abstract-background-silk-like-shape-abstract-silk-flow-background-99981295.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2293,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -245,
+   -299
+  ],
+  "prominence": 3.98,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980702",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/audience-galaxy-night-sky-background-silhouette-party-99980702.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2289,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -549,
+   0
+  ],
+  "prominence": 5.13,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988795",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/common-wood-sorrel-oxalis-acetosella-leaf-macro-selective-focus-shallow-dof-common-wood-sorrel-oxalis-acetosella-leaf-macro-99988795.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2289,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -549,
+   0
+  ],
+  "prominence": 4.63,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996292",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/percent-green-color-percent-seventy-percent-off-green-number-letter-balloon-99996292.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.241,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   591
+  ],
+  "prominence": 2.92,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997597",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/blue-alphabet-balloons-top-number-letter-balloon-color-99997597.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 5.98,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99983150",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/hands-smartphone-laptop-table-99983150.jpg",
+  "width": 1600,
+  "height": 1141,
+  "mask_frac": 0.2407,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1999,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -4,
+   1
+  ],
+  "prominence": 7.97,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99993573",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/cartoon-house-apartment-cleaning-service-icon-modern-plastic-blue-dry-mop-handle-green-bucket-washing-liquid-99993573.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2292,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   226,
+   -35
+  ],
+  "prominence": 5.22,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988428",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/chiang-mai-thailand-september-boeing-hs-tkf-tg-thai-airway-take-off-chiangmai-airport-to-bangkok-suvarnabhumi-thailand-99988428.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 22.97,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99985703",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/building-crane-icon-vector-sign-symbol-isolated-white-background-building-crane-icon-vector-sign-symbol-99985703.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2295,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -709,
+   -6
+  ],
+  "prominence": 4.16,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99979002",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/crypts-details-family-tombs-lisbon-portugal-september-old-city-cemetery-cemiterio-dos-prazeres-99979002.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 4.97,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999634",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/sketch-herbal-banner-eucalyptus-isolated-white-background-ideal-invitations-promotion-sketch-herbal-banner-99999634.jpg",
+  "width": 1600,
+  "height": 1233,
+  "mask_frac": 0.2375,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1958,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   170,
+   417
+  ],
+  "prominence": 3.12,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99993081",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/green-leaves-palm-tree-isolated-white-background-green-leaf-palm-tree-isolated-white-summer-background-99993081.jpg",
+  "width": 1600,
+  "height": 1353,
+  "mask_frac": 0.2355,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1906,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   210,
+   -256
+  ],
+  "prominence": 2.72,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99989237",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/gravel-brick-walkway-castle-silves-gravel-brick-walkway-castle-silves-algarve-portugal-europe-99989237.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2443,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -814,
+   362
+  ],
+  "prominence": 3.93,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994856",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/man-black-suit-holds-mobile-phone-his-hand-man-black-suit-white-shirt-holds-modern-mobile-phone-touch-screen-99994856.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2412,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -1,
+   0
+  ],
+  "prominence": 11.11,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975253",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/stork-nest-high-still-laid-stone-fireplace-stork-nest-high-brick-fireplace-99975253.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2442,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   196,
+   467
+  ],
+  "prominence": 3.23,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99976491",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/chocolate-pouring-piece-delicious-freshly-baked-cakes-chocolate-pouring-piece-delicious-freshly-baked-cakes-99976491.jpg",
+  "width": 1600,
+  "height": 990,
+  "mask_frac": 0.244,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2057,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -433,
+   -303
+  ],
+  "prominence": 2.85,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997024",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/seamless-pattern-autumn-leaves-black-background-vector-seamless-pattern-autumn-leaves-black-background-vector-99997024.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2289,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -551,
+   3
+  ],
+  "prominence": 4.04,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998605",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/impressions-fan-mile-fanmeile-football-world-cup-berlin-semi-final-germany-italy-july-99998605.jpg",
+  "width": 1064,
+  "height": 1690,
+  "mask_frac": 0.2433,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1659,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -558,
+   -138
+  ],
+  "prominence": 3.5,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981244",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/puppy-cage-dog-sadness-puppy-cute-sleeping-alone-cage-dog-sadness-lonely-99981244.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 9.77,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99995009",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/museum-plein-amsterdam-museum-plein-square-amsterdam-background-van-gogh-stedelijk-museum-99995009.jpg",
+  "width": 1600,
+  "height": 1148,
+  "mask_frac": 0.2401,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1991,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   3,
+   0
+  ],
+  "prominence": 4.08,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987937",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/blackberry-bush-garden-blackberry-bush-garden-99987937.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 16.95,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987108",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/desert-main-road-electricity-posts-silhouette-buildings-background-dubai-desert-main-99987108.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 2.83,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99979862",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/nightfall-lonely-street-light-99979862.jpg",
+  "width": 1600,
+  "height": 1290,
+  "mask_frac": 0.2364,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1933,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -637,
+   0
+  ],
+  "prominence": 8.97,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99992594",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/naked-model-sitting-floor-naked-model-sitting-floor-photostudio-young-sexy-woman-looking-camera-99992594.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 7.63,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987462",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/farm-activity-harvest-period-agricolture-worker-99987462.jpg",
+  "width": 1600,
+  "height": 1291,
+  "mask_frac": 0.2379,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1931,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   17,
+   0
+  ],
+  "prominence": 2.38,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99991920",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/chopsticks-pinch-squid-sushi-japanese-food-style-99991920.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 12.58,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975458",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/aerial-view-construction-reconstruction-football-stadium-to-host-matches-world-championship-russia-company-builds-99975458.jpg",
+  "width": 1600,
+  "height": 990,
+  "mask_frac": 0.2466,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2057,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   9,
+   13
+  ],
+  "prominence": 4.04,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997447",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/map-parana-detailed-accurate-illustration-99997447.jpg",
+  "width": 1600,
+  "height": 1370,
+  "mask_frac": 0.2346,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.189,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -24,
+   0
+  ],
+  "prominence": 5.05,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99983071",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/closeup-tin-soldering-electronics-circuit-board-closeup-tin-soldering-electronics-circuit-board-99983071.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 12.83,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980035",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/big-elephant-bull-standing-high-grass-chobe-national-park-botswana-big-elephant-bull-standing-high-grass-99980035.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 8.51,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99991899",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/cute-happy-girl-riding-bike-autumn-street-baby-99991899.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 11.08,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999647",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/unrecognizable-man-wearing-hoody-against-dark-background-d-rendering-big-city-fall-asleep-mixed-media-99999647.jpg",
+  "width": 1600,
+  "height": 1050,
+  "mask_frac": 0.2412,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.203,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -467,
+   5
+  ],
+  "prominence": 4.39,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997317",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/map-norway-detailed-accurate-illustration-99997317.jpg",
+  "width": 1280,
+  "height": 1690,
+  "mask_frac": 0.2369,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1711,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   391,
+   408
+  ],
+  "prominence": 3.34,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998404",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/american-staffordshire-terrier-jumping-american-staffordshire-terrier-jumping-water-99998404.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 10.85,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99990406",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/round-floral-pattern-butterfly-black-white-online-art-geometric-ornament-99990406.jpg",
+  "width": 1600,
+  "height": 1682,
+  "mask_frac": 0.2297,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1786,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   642,
+   187
+  ],
+  "prominence": 4.76,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99976800",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/young-bulls-pasture-male-brown-cattle-99976800.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.39,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99992962",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/stranavy-slovakia-september-woman-runs-dog-afghan-hound-local-show-99992962.jpg",
+  "width": 1600,
+  "height": 1150,
+  "mask_frac": 0.2419,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2006,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 7.73,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99991827",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/cctv-camera-icon-wooden-table-over-light-gradient-blue-background-business-security-concept-business-security-concept-99991827.jpg",
+  "width": 1600,
+  "height": 1285,
+  "mask_frac": 0.2362,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1939,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   634,
+   0
+  ],
+  "prominence": 6.34,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984151",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/water-drops-over-glass-background-texture-water-drops-background-99984151.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.229,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -393,
+   289
+  ],
+  "prominence": 3.38,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981333",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/nd-annual-hot-air-balloon-festival-harvard-il-balloons-glowing-night-sky-99981333.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 19.85,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975438",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/nice-views-ibiza-saint-antoni-nice-views-ibiza-saint-antoni-summer-time-99975438.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 8.95,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984285",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/red-sphagnum-moss-over-moist-rocks-mount-kearsarge-winslow-state-park-wilmot-new-hampshire-red-peat-moss-moist-rock-99984285.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 9.92,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988165",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/tourist-photo-backdrop-third-thai\u00e2\u20ac\u201clao-friendship-bridge-mekong-river-photo-backdrop-tourists-third-99988165.jpg",
+  "width": 1600,
+  "height": 1155,
+  "mask_frac": 0.2397,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2001,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   111,
+   35
+  ],
+  "prominence": 3.38,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996786",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/red-alphabet-balloons-ten-dollars-red-number-letter-balloon-ten-dollars-red-color-99996786.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 6.98,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99986679",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/new-york-august-american-fashion-designer-vera-wang-blue-carpet-us-open-opening-night-ceremony-usta-billie-jean-99986679.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.244,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -243,
+   426
+  ],
+  "prominence": 3.57,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99995146",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/amsterdam-netherlands-april-small-quiet-canal-bikes-bridge-front-center-99995146.jpg",
+  "width": 1600,
+  "height": 1111,
+  "mask_frac": 0.2404,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2009,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -453,
+   93
+  ],
+  "prominence": 2.61,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99986139",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/sea-coast-bulgaria-texture-black-sand-concept-seaside-holiday-background-natural-background-sea-coast-bulgaria-99986139.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.76,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99995807",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/woman-beach-sexy-walking-99995807.jpg",
+  "width": 1600,
+  "height": 1044,
+  "mask_frac": 0.2406,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2035,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   258,
+   306
+  ],
+  "prominence": 4.66,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99979835",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/bmw-i-display-popular-local-southern-california-car-show-many-makes-models-san-diego-ca-usa-october-san-diego-99979835.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 8.93,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997974",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/forty-thousand-followers-purple-color-purple-alphabet-balloons-k-forty-thousand-followers-purple-number-letter-balloon-99997974.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2391,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   305,
+   254
+  ],
+  "prominence": 1.82,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99985264",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/swedish-general-paarliament-elections-sunday-sept-posters-compaingers-catching-last-mintue-voter-their-side-various-99985264.jpg",
+  "width": 1600,
+  "height": 1161,
+  "mask_frac": 0.2411,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1996,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 10.23,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988667",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/trendy-pattern-abstract-seamless-print-trendy-pattern-99988667.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2294,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   235,
+   295
+  ],
+  "prominence": 4.77,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980223",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/big-elephant-bull-taking-dust-bath-chobe-national-park-botswana-big-elephant-bull-taking-dust-bath-99980223.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.58,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997660",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/delivery-air-train-car-icon-delivery-air-train-car-icon-sketch-vector-illustration-eps-99997660.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2293,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   765,
+   204
+  ],
+  "prominence": 2.63,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99982444",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/total-solar-eclipse-oregon-usa-color-image-total-solar-eclipse-oregon-usa-99982444.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.229,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -547,
+   0
+  ],
+  "prominence": 5.15,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988277",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/autumn-sunrinse-valley-sun-rise-behind-peak-colorful-morning-99988277.jpg",
+  "width": 1600,
+  "height": 990,
+  "mask_frac": 0.2466,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2057,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   8,
+   -23
+  ],
+  "prominence": 4.04,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988820",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/illustration-vector-realistic-tooth-d-teeth-inner-part-template-vector-realistic-tooth-d-teeth-inner-part-template-99988820.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2289,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -549,
+   0
+  ],
+  "prominence": 5.36,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99995525",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/padoga-buddhist-monastery-inle-lake-shan-state-myanmar-b-padoga-buddhist-monastery-inle-lake-shan-state-myanmar-burma-99995525.jpg",
+  "width": 1600,
+  "height": 1150,
+  "mask_frac": 0.2419,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2006,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 5.13,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99993077",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/stranavy-slovakia-september-judge-check-bodily-structure-to-afghan-hound-local-dog-show-99993077.jpg",
+  "width": 1600,
+  "height": 1150,
+  "mask_frac": 0.2406,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2006,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -551,
+   -600
+  ],
+  "prominence": 4.32,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99979259",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/slices-lemon-two-glasses-water-slices-lemon-two-glasses-water-wooden-stump-green-background-99979259.jpg",
+  "width": 1600,
+  "height": 1156,
+  "mask_frac": 0.2414,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 8.05,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99988908",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/abstract-autumn-background-wooden-board-vector-illustration-warm-colors-99988908.jpg",
+  "width": 1131,
+  "height": 1690,
+  "mask_frac": 0.2421,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1675,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   247,
+   39
+  ],
+  "prominence": 3.52,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994663",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/colorful-snow-skin-mooncake-black-plate-cup-tea-background-colorful-snow-skin-mooncake-cup-tea-background-99994663.jpg",
+  "width": 1063,
+  "height": 1690,
+  "mask_frac": 0.2443,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1659,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   241,
+   -362
+  ],
+  "prominence": 3.92,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996843",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/boy-black-yellow-ninja-suit-hood-mask-his-face-bowed-head-knife-one-hand-portrait-full-growth-isolated-seven-99996843.jpg",
+  "width": 1065,
+  "height": 1690,
+  "mask_frac": 0.2442,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1659,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -46,
+   -140
+  ],
+  "prominence": 3.76,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998479",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/christmas-background-snowflakes-winter-vector-illustration-christmas-background-snowflakes-99998479.jpg",
+  "width": 1600,
+  "height": 1648,
+  "mask_frac": 0.2298,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1795,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -43,
+   -233
+  ],
+  "prominence": 5.05,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99991651",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/central-park-new-york-99991651.jpg",
+  "width": 1600,
+  "height": 1290,
+  "mask_frac": 0.2357,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1933,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   640,
+   0
+  ],
+  "prominence": 2.3,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99978695",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/cartoon-witch-hats-cartoon-witch-hats-isolated-white-background-elements-wizard-costume-vector-illustration-99978695.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2289,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -550,
+   -387
+  ],
+  "prominence": 3.8,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975349",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/watch-scrambled-eggs-breakfast-time-vector-illustration-calligraphic-inscription-99975349.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2289,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -551,
+   5
+  ],
+  "prominence": 5.77,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99991573",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/gift-symbol-as-technical-blueprint-drawing-drafting-box-crumpled-paper-best-vector-illustration-holiday-packaging-99991573.jpg",
+  "width": 1212,
+  "height": 1690,
+  "mask_frac": 0.2389,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1695,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   810,
+   137
+  ],
+  "prominence": 3.79,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99993201",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/blooming-black-common-sedge-carex-nigra-close-up-bokeh-background-selective-focus-shallow-dof-99993201.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2438,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -73,
+   -433
+  ],
+  "prominence": 4.17,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984160",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/iceland-volcano-beautiful-winter-season-iceland-volcano-beautiful-winter-season-natural-landscape-background-99984160.jpg",
+  "width": 1600,
+  "height": 1156,
+  "mask_frac": 0.2395,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   557,
+   0
+  ],
+  "prominence": 5.54,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99977617",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/handmade-knitted-vase-carrot-isolated-white-handmade-knitting-wool-texture-background-closeup-needlework-99977617.jpg",
+  "width": 1600,
+  "height": 1155,
+  "mask_frac": 0.2415,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2001,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -5,
+   5
+  ],
+  "prominence": 10.7,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999239",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/italian-pasta-butter-cheese-original-italian-pasta-butter-cheese-99999239.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.27,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997227",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/green-grass-grows-brick-wall-form-pattern-contrast-green-red-nature-progress-99997227.jpg",
+  "width": 1600,
+  "height": 1290,
+  "mask_frac": 0.2356,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1933,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   336,
+   -299
+  ],
+  "prominence": 4.86,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99985923",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/woman-saying-bad-things-her-over-confient-female-friend-pointing-forehead-stupidity-gesture-mocking-confident-99985923.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.99,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99992975",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/green-leaves-palm-tree-isolated-white-background-green-leaf-palm-tree-isolated-white-summer-background-99992975.jpg",
+  "width": 1429,
+  "height": 1690,
+  "mask_frac": 0.234,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1746,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -46,
+   574
+  ],
+  "prominence": 3.3,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99995919",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/mushrooms-stuffed-vegetable-mince-cheese-mushrooms-stuffed-vegetable-mince-cheese-grunge-plate-dark-99995919.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2399,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -301,
+   299
+  ],
+  "prominence": 6.24,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975122",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/field-green-corn-hordeum-cloudy-sky-99975122.jpg",
+  "width": 1600,
+  "height": 1150,
+  "mask_frac": 0.242,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2006,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   1,
+   0
+  ],
+  "prominence": 4.34,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99976695",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/chocolate-pouring-piece-delicious-freshly-baked-cakes-99976695.jpg",
+  "width": 1600,
+  "height": 990,
+  "mask_frac": 0.2438,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2057,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -368,
+   -796
+  ],
+  "prominence": 2.39,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981117",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/d-render-surreal-landscape-moon-sun-d-surreal-landscape-99981117.jpg",
+  "width": 1600,
+  "height": 1290,
+  "mask_frac": 0.2364,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1933,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -637,
+   1
+  ],
+  "prominence": 8.2,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980557",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/two-zebras-starring-camera-two-zebras-starring-camera-chobe-national-park-botswana-99980557.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 5.62,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994650",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/concept-summer-green-palm-leaf-tropical-frond-floral-concept-summer-green-palm-leaf-tropical-frond-floral-99994650.jpg",
+  "width": 1600,
+  "height": 1460,
+  "mask_frac": 0.2333,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1858,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   565,
+   -106
+  ],
+  "prominence": 2.25,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99985725",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/seafood-sauce-seafood-sauce-ingredients-placed-wooden-floor-99985725.jpg",
+  "width": 1600,
+  "height": 1158,
+  "mask_frac": 0.239,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1998,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 11.66,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981540",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/juvenile-southern-ground-hornbill-tree-juvenile-southern-ground-hornbill-sitting-tree-chobe-national-park-99981540.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.74,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99982356",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/women-sleeping-roadside-99982356.jpg",
+  "width": 1600,
+  "height": 1170,
+  "mask_frac": 0.24,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1987,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -5,
+   5
+  ],
+  "prominence": 6.09,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994805",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/people-performing-garba-dance-poster-banner-design-dandiya-night-vector-illustration-99994805.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2208,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   58,
+   -5
+  ],
+  "prominence": 6.18,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99982065",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/ferment-clams-street-food-yaowarat-thailand-ferment-crab-street-food-yaowarat-thailand-99982065.jpg",
+  "width": 1600,
+  "height": 1164,
+  "mask_frac": 0.2388,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1993,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   562,
+   0
+  ],
+  "prominence": 6.0,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99992342",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/colourful-doodle-style-dessert-vector-set-menu-cafe-99992342.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2297,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   203,
+   -221
+  ],
+  "prominence": 3.9,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99978273",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/handmade-knitting-baby-booties-white-wool-texture-background-closeup-needlework-99978273.jpg",
+  "width": 1600,
+  "height": 1155,
+  "mask_frac": 0.2414,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2001,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   5
+  ],
+  "prominence": 3.37,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99984977",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/book-wood-table-black-background-concept-as-opening-paper-will-see-knowledge-world-learning-yourself-improve-99984977.jpg",
+  "width": 1600,
+  "height": 1109,
+  "mask_frac": 0.2415,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2012,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   2,
+   0
+  ],
+  "prominence": 8.63,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99993549",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/armored-vehicle-mobile-armored-vehicle-cayman-heavy-caliber-machine-gun-isolated-white-background-99993549.jpg",
+  "width": 1600,
+  "height": 1222,
+  "mask_frac": 0.2388,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1968,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -11,
+   -600
+  ],
+  "prominence": 3.74,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999267",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/lastra-signa-italy-august-upside-down-scarecrow-field-lastra-signa-tuscany-upside-down-scarecrow-99999267.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2442,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -46,
+   -483
+  ],
+  "prominence": 3.27,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998108",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/hiking-trail-swiss-alps-grisons-switzerland-graubunden-99998108.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2438,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   226,
+   -433
+  ],
+  "prominence": 3.61,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975537",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/vector-black-white-illustration-two-books-butterflies-two-books-lots-butterflies-black-white-vector-art-99975537.jpg",
+  "width": 1600,
+  "height": 1653,
+  "mask_frac": 0.2298,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1792,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   197,
+   -238
+  ],
+  "prominence": 2.88,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99980316",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/us-capital-police-officers-dc-usa-nov-polices-duty-working-to-protect-life-property-investigate-criminal-acts-enforce-99980316.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 8.19,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99983107",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/closeup-hands-cuffed-forced-to-sign-paper-closeup-hands-cuffed-forced-to-sign-paper-99983107.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 18.95,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996377",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/seven-hundred-thousand-dollars-green-color-seven-hundred-thousand-dollars-green-number-letter-balloon-99996377.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2398,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   483,
+   178
+  ],
+  "prominence": 4.94,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99981625",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/close-up-cluster-amaryllis-flowers-cluster-amaryllis-flowers-99981625.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.58,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99990092",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/blue-cargo-freight-shipping-container-isolated-white-background-blue-cargo-freight-shipping-container-isolated-white-99990092.jpg",
+  "width": 1600,
+  "height": 1127,
+  "mask_frac": 0.2396,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2011,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -376,
+   227
+  ],
+  "prominence": 2.06,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99985153",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/purpleorchid-purpleorchid-beautiful-flowers-popular-decoration-garden-99985153.jpg",
+  "width": 1200,
+  "height": 1690,
+  "mask_frac": 0.2404,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1692,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -267,
+   111
+  ],
+  "prominence": 3.55,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99983197",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/white-powder-explosion-black-background-graphic-white-powder-explosion-black-background-graphic-resources-99983197.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 9.65,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997548",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/valencia-spain-july-golden-streaks-city-valencian-sciences-golden-streaks-city-valencian-sciences-99997548.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 11.68,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99989212",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/big-red-braeburn-apples-apple-tree-ready-to-harvest-autumn-brabant-netherlands-big-red-ripe-apples-apple-tree-ready-99989212.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 19.06,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99982926",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/tropical-floral-alphabet-numbers-palm-numbers-alphabet-numbers-99982926.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2298,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   265,
+   -124
+  ],
+  "prominence": 2.55,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998093",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/colorful-dream-catcher-selling-market-99998093.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.22,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996387",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/hotel-beautiful-old-99996387.jpg",
+  "width": 1200,
+  "height": 1690,
+  "mask_frac": 0.2403,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1692,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -218,
+   -203
+  ],
+  "prominence": 3.26,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99978584",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/cartoon-illustration-businessman-as-soccer-football-goal-keep-conceptual-vector-stick-man-keeper-goalie-ready-to-catch-ball-99978584.jpg",
+  "width": 1600,
+  "height": 1396,
+  "mask_frac": 0.2346,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1882,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   282,
+   119
+  ],
+  "prominence": 3.24,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99990325",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/wet-asphalt-sidewalk-rainy-day-water-puddles-street-road-surface-wet-sidewalk-rainy-day-water-puddles-street-road-99990325.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2443,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   777,
+   -140
+  ],
+  "prominence": 2.3,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997269",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/map-menorca-detailed-accurate-illustration-99997269.jpg",
+  "width": 1600,
+  "height": 1370,
+  "mask_frac": 0.2333,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.189,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -479,
+   -109
+  ],
+  "prominence": 2.23,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997119",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/ding-total-light-ding-total-light-morning-exercise-china-yangzhou-slender-west-park-99997119.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2355,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   68,
+   157
+  ],
+  "prominence": 2.78,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99996301",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/five-dollars-green-color-five-dollars-green-number-letter-balloon-99996301.jpg",
+  "width": 1600,
+  "height": 1147,
+  "mask_frac": 0.2398,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1992,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -5,
+   8
+  ],
+  "prominence": 5.48,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999957",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/top-buttons-asymmetrical-skirt-icon-women-cloth-top-buttons-asymmetrical-skirt-icon-women-cloth-isolated-flat-99999957.jpg",
+  "width": 1599,
+  "height": 1690,
+  "mask_frac": 0.2311,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -87,
+   -5
+  ],
+  "prominence": 5.52,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99998868",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/london-united-kingdom-august-notting-hill-carnival-one-largest-street-parties-europe-now-its-st-year-year-was-99998868.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 6.96,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99991292",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/tool-box-isolated-white-background-tool-box-99991292.jpg",
+  "width": 1600,
+  "height": 1256,
+  "mask_frac": 0.238,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.195,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -14,
+   7
+  ],
+  "prominence": 4.06,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975964",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/black-man-looks-ocean-photo-shoot-handsome-guy-rocky-shore-99975964.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 8.18,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997043",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/paris-blue-color-alphabet-balloons-number-letter-balloon-99997043.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2409,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -6,
+   6
+  ],
+  "prominence": 2.67,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99997550",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/beautiful-pink-red-heart-bergenia-flower-summer-sunshine-macro-photo-beautiful-pink-red-heart-bergenia-flower-summer-99997550.jpg",
+  "width": 1600,
+  "height": 1150,
+  "mask_frac": 0.2419,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2006,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 12.0,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99999919",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/top-skirt-icon-women-clothes-icon-top-skirt-icon-women-clothes-icon-woman-dress-icon-99999919.jpg",
+  "width": 1599,
+  "height": 1690,
+  "mask_frac": 0.2311,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -85,
+   -2
+  ],
+  "prominence": 5.57,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99986767",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/open-window-autumn-landscape-view-falling-leaves-99986767.jpg",
+  "width": 1600,
+  "height": 1690,
+  "mask_frac": 0.2284,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1787,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -607,
+   -26
+  ],
+  "prominence": 4.68,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99989871",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/grungy-brush-strokes-set-over-white-background-elements-your-work-design-eps-grungy-brush-strokes-set-99989871.jpg",
+  "width": 1600,
+  "height": 1290,
+  "mask_frac": 0.2361,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1933,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   134,
+   -234
+  ],
+  "prominence": 5.08,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99975884",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/passion-flower-garden-passion-flower-99975884.jpg",
+  "width": 1600,
+  "height": 1243,
+  "mask_frac": 0.2362,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1947,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   611,
+   0
+  ],
+  "prominence": 8.39,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99987776",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/hedge-sparrow-prunella-modularis-hiding-undergrowth-pretty-hedge-sparrow-prunella-modularis-hiding-undergrowth-99987776.jpg",
+  "width": 1600,
+  "height": 1130,
+  "mask_frac": 0.2415,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2009,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -2,
+   0
+  ],
+  "prominence": 10.94,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99983183",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/white-powder-explosion-black-background-graphic-resources-white-powder-explosion-black-background-graphic-99983183.jpg",
+  "width": 1600,
+  "height": 1157,
+  "mask_frac": 0.2413,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   0,
+   0
+  ],
+  "prominence": 4.24,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_99994802",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/z/beautiful-woman-model-long-blond-hair-lies-hammock-rel-beautiful-woman-model-long-blond-hair-lies-hammock-99994802.jpg",
+  "width": 1067,
+  "height": 1690,
+  "mask_frac": 0.2439,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.166,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -81,
+   387
+  ],
+  "prominence": 3.67,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_141973629",
+  "source": "dreamstime",
+  "url": "https://thumbs.dreamstime.com/b/beautiful-rays-sunlight-green-forest-panoramic-landscape-shining-foliage-clearing-141973629.jpg",
+  "width": 800,
+  "height": 357,
+  "mask_frac": 0.0796,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1931,
+  "style": "b",
+  "method": "template_hand_placed",
+  "template": "dreamstime_b",
+  "placement": {
+   "cx": 409,
+   "cy": 173,
+   "scale": 0.74
+  }
+ },
+ {
+  "id": "shutterstock_92169874",
+  "source": "shutterstock",
+  "url": "https://www.shutterstock.com/image-photo/chicago-skyline-skyscrapers-viewed-lincoln-park-260nw-92169874.jpg",
+  "width": 493,
+  "height": 280,
+  "mask_frac": 0.3457,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3457,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1156868212",
+  "source": "shutterstock",
+  "url": "https://www.shutterstock.com/image-photo/perth-city-skyline-night-water-reflection-260nw-1156868212.jpg",
+  "width": 390,
+  "height": 280,
+  "mask_frac": 0.3444,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3444,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1499306735",
+  "source": "shutterstock",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/1499306735.jpg",
+  "width": 1500,
+  "height": 724,
+  "mask_frac": 0.3453,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.3453,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1799966587",
+  "source": "shutterstock",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/1799966587.jpg",
+  "width": 1500,
+  "height": 780,
+  "mask_frac": 0.2983,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.2983,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_1683977887",
+  "source": "shutterstock",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/es1t917fcl4cktmi.jpg",
+  "width": 260,
+  "height": 260,
+  "mask_frac": 0.2774,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-30.0 peaks=3"
+  ],
+  "mask_frac_v1": 0.2774,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "shutterstock_324893020",
+  "source": "shutterstock",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/wce1ielfl4iz7tmz.jpg",
+  "width": 260,
+  "height": 260,
+  "mask_frac": 0.3342,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=4"
+  ],
+  "mask_frac_v1": 0.3342,
+  "style": "all",
+  "method": "no_template_loose",
+  "template": null
+ },
+ {
+  "id": "depositphotos_28998953",
+  "source": "depositphotos",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/depositphotos_28998953.jpg",
+  "width": 1023,
+  "height": 682,
+  "mask_frac": 0.1245,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-25.0 peaks=6"
+  ],
+  "mask_frac_v1": 0.344,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -56,
+   -504
+  ],
+  "prominence": 3.95,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "depositphotos_88565868",
+  "source": "depositphotos",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/depositphotos_88565868.jpg",
+  "width": 1023,
+  "height": 689,
+  "mask_frac": 0.1233,
+  "split": "train",
+  "proposal_confidence": "medium",
+  "notes": [
+   "angle=-35.0 peaks=5"
+  ],
+  "mask_frac_v1": 0.3435,
+  "style": "all",
+  "template": "depositphotos",
+  "phase_shift": [
+   -22,
+   1
+  ],
+  "prominence": 6.35,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_209062337",
+  "source": "dreamstime",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/dreamstime_209062337.jpg",
+  "width": 1600,
+  "height": 1156,
+  "mask_frac": 0.2401,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.2,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   -67,
+   200
+  ],
+  "prominence": 6.74,
+  "method": "template_phase_aligned"
+ },
+ {
+  "id": "dreamstime_boomb_tree",
+  "source": "dreamstime",
+  "url": "https://huggingface.co/datasets/boomb0om/watermarks-validation/resolve/main/watermark/dreamstime.png",
+  "width": 600,
+  "height": 900,
+  "mask_frac": 0.2894,
+  "split": "train",
+  "proposal_confidence": "high",
+  "notes": [
+   "geometric: centred diagonal stripe + footer strip"
+  ],
+  "mask_frac_v1": 0.1669,
+  "style": "z",
+  "template": "dreamstime_z",
+  "phase_shift": [
+   234,
+   -73
+  ],
+  "prominence": 2.69,
+  "method": "template_phase_aligned"
+ }
+]
