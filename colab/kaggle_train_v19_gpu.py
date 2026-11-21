@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kaggle GPU kernel: bg-removal v19 — FULL-UNFREEZE fine-tune from
+"""Kaggle GPU kernel: bg-removal v19.1 — FULL-UNFREEZE fine-tune from
 checkpoint_v17.pt (fallback: checkpoint_v7.pt), with REAL
 watermark-template synthetic data (v19's fix):
 hand-labeled REAL watermarks + realistic-blending synthetic
@@ -65,14 +65,19 @@ zainislamicstudio/real-watermark-dataset,
 zainislamicstudio/watermark-templates. (The script tries
 find_input_file("checkpoint_v17.pt") first and falls back
 to v7 if it is missing. The template PNGs + JSONs come from
-watermark-templates; template_synth.py MUST be in the push dir —
-the script fails fast without it.)
+watermark-templates. v19.1: the template generator
+(data-fix/template_synth.py) is INLINED in this script — Kaggle
+kernels push uploads ONLY the code file, so the helper .py file
+never arrived (v19 failed at 10s with ModuleNotFoundError).
+No push-dir helper file is needed for the templates.)
 DEVICE = torch.device("cuda") (Kaggle GPU — CUDA).
 
 Kernel metadata: kernel-metadata-v19-gpu.json in this directory.
 Push with: kaggle kernels push -p <push dir containing
-kaggle_train_v19_gpu.py + template_synth.py + realistic_blend.py +
-dense_gt_mask.png + the metadata>.
+kaggle_train_v19_gpu.py + the metadata>. (v19.1: the push dir also
+holds template_synth.py + realistic_blend.py + dense_gt_mask.png as
+REFERENCE copies only — Kaggle uploads just the code file, so they
+never reach the kernel; the script is self-contained.)
 
 v17 checkpoint: ~256 MB (with optimizer state), step 6000, from the
 Kaggle v17 GPU run (PSNR 39.95, IoU 0.433, dense frac 0.0152,
@@ -124,36 +129,324 @@ except ImportError:
     apply_realistic_watermark = None
     REALISTIC_BLEND = False
 
-# v19: REAL watermark templates (data-fix module, REQUIRED).
-# template_synth.py MUST be in the push dir; the 3 template PNGs +
-# JSONs come from the Kaggle dataset
-# zainislamicstudio/watermark-templates (resolved via find_input_dir
-# in setup_templates). Fail fast if the import or any template file
-# is missing — v19's whole point is the real watermark appearance;
-# generic-only training would silently repeat the v17/v18 failure.
-# Interface (see data-fix/template_synth.py):
-#   load_template(path_or_name) -> Template (alpha, rgb, meta)
-#   generate_clip(frames, template, rng, ...) -> (watermarked uint8
-#     [n, h, w, 3], mask float32 [n, h, w] 1.0 where alpha > 0.02,
-#     1px-dilated) — the same contract as the v16 overlay functions.
-# The realistic_blend import above is KEPT for compatibility: the
-# 50% generic half of the tiled/diagonal branches still uses it
-# when present (else the v16 generators). The template branches do
-# NOT depend on it.
-try:
-    import template_synth
-    from template_synth import load_template
-except ImportError as e:
-    raise AssertionError(
-        "FAIL FAST: template_synth.py is missing from the push dir — "
-        "v19 REQUIRES the real-watermark template generator. "
-        f"ImportError: {e}")
+# ---------------------------------------------------------------------------
+# v19.1: INLINED template_synth (data-fix/template_synth.py, verbatim
+# except the two renames noted below) — DO NOT re-add an import.
+# WHY: Kaggle `kernels push` uploads ONLY the code file (+ metadata);
+# helper .py files in the push dir NEVER reach the kernel. v19 FAILED
+# at 10 seconds with ModuleNotFoundError: No module named
+# 'template_synth' — the file was in the push dir but never arrived.
+# PROOF: the v17 log says "synthetic renderer: v16 generators
+# (realistic_blend.py not in push dir)" and the v18 log says the same
+# — realistic_blend.py was in both push dirs but never reached the
+# kernels; both runs silently used the v16 generators. The generator
+# MUST live inside this script. The push dir keeps template_synth.py
+# only as a REFERENCE copy — it does not upload.
+# Renames (behaviour identical — the validator compares generate() /
+# ts_generate_clip() output against the original module exactly):
+#   * generate_clip -> ts_generate_clip: this script already defines
+#     its own training generate_clip(clean, bank, rng) later, which
+#     would rebind the name. Call sites updated below.
+#   * _dilate_1px OMITTED: this script already defines _dilate_1px
+#     with logic identical to the module's (pad + 3x3 max-filter);
+#     the inlined code uses the script's version.
+# Imports dropped (already imported above): io, math, random, Path,
+# numpy, PIL.Image. ImageFilter was imported by the module but never
+# used. HERE / TEMPLATES_DIR kept verbatim (load_template is only
+# ever called with explicit paths by setup_templates()).
+# ---------------------------------------------------------------------------
+
+
+HERE = Path(__file__).resolve().parent
+TEMPLATES_DIR = HERE / "templates"
+
+# Opacity range for the pasted watermark: MEAN alpha over the
+# watermark's positive pixels (not the peak — the peak is one bright
+# pixel and scaling by it underdoses thin text). The mean is what the
+# eye sees; 0.12-0.22 gives mean|Δ| ~10-20/255 over the dilated mask
+# on typical photos (the real range from the blend validation).
+OPACITY_RANGE = (0.12, 0.22)
+# JPEG quality range for the recompression step.
+JPEG_RANGE = (75, 90)
+
+
+class Template:
+    """One extracted watermark template."""
+
+    def __init__(self, name, alpha, meta):
+        self.name = name
+        self.alpha = alpha  # float32 [h, w] in [0, 1], real opacity
+        self.meta = meta
+        self.is_sprite = meta.get("style", "").startswith("/b/")
+        self.footer = meta.get("footer")  # None or {color, height_frac}
+        self.peak = float(alpha.max()) if alpha.size else 0.0
+
+    @property
+    def size(self):
+        h, w = self.alpha.shape
+        return (w, h)
+
+
+def load_template(name):
+    """Load a template by name (e.g. 'dreamstime_b') or by path."""
+    import json
+    p = Path(name)
+    if p.suffix == ".png" and p.exists():
+        png = p
+        meta_p = p.with_suffix(".json")
+    else:
+        png = TEMPLATES_DIR / f"{name}_template.png"
+        meta_p = TEMPLATES_DIR / f"{name}_template.json"
+    if not png.exists():
+        raise FileNotFoundError(f"template not found: {png}")
+    rgba = np.array(Image.open(png).convert("RGBA"))
+    alpha = rgba[..., 3].astype(np.float32) / 255.0
+    meta = json.loads(meta_p.read_text()) if meta_p.exists() else {}
+    return Template(png.stem.replace("_template", ""), alpha, meta)
+
+
+# NOTE (v19.1): the module's _dilate_1px is OMITTED here — this
+# script already defines _dilate_1px with identical logic
+# (pad + 3x3 max-filter); the inlined code uses that one.
+
+
+def _randint(rng, low, high):
+    if hasattr(rng, "integers"):
+        return int(rng.integers(low, high))
+    return int(rng.randint(low, high))
+
+
+def _uniform(rng, low, high):
+    if hasattr(rng, "uniform"):
+        return float(rng.uniform(low, high))
+    return float(rng.uniform(low, high))
+
+
+def jpeg_recompress(frame, quality):
+    """JPEG-recompress one uint8 [h, w, 3] frame (same as realistic_blend)."""
+    buf = io.BytesIO()
+    Image.fromarray(frame, "RGB").save(buf, format="JPEG",
+                                       quality=int(quality))
+    buf.seek(0)
+    with Image.open(buf) as im:
+        return np.array(im.convert("RGB"))
+
+
+def _place_sprite(alpha, rgb, frame_w, frame_h, rng):
+    """Place a sprite template (dreamstime_b) on a frame-sized layer.
+
+    The real /b/ wordmark is centred, spans ~40-60% of the frame
+    width, and sits at ~-14 deg. Randomize: scale (0.8-1.3x of the
+    natural size), rotation (±8 deg), centre jitter (±10% of frame).
+    Returns (layer_alpha [h, w], layer_rgb [h, w, 3]).
+    """
+    sh, sw = alpha.shape
+    # Natural scale: the sprite was built at 800px frame width.
+    natural = frame_w / 800.0
+    scale = natural * _uniform(rng, 0.8, 1.3)
+    nw, nh = max(8, int(round(sw * scale))), max(8, int(round(sh * scale)))
+    sprite = Image.fromarray(np.clip(alpha * 255, 0, 255).astype(np.uint8))
+    sprite = sprite.resize((nw, nh), Image.LANCZOS)
+    angle = _uniform(rng, -8.0, 8.0)
+    if abs(angle) > 0.5:
+        sprite = sprite.rotate(angle, expand=True, resample=Image.BICUBIC,
+                               fillcolor=0)
+    sa = np.asarray(sprite, dtype=np.float32) / 255.0
+    # Renormalize the peak (rotation + resize soften it).
+    if sa.max() > 0:
+        sa = sa / sa.max() * alpha.max()
+    sh2, sw2 = sa.shape
+    # Centre + jitter.
+    cx = frame_w // 2 + _randint(rng, -frame_w // 10, frame_w // 10)
+    cy = frame_h // 2 + _randint(rng, -frame_h // 10, frame_h // 10)
+    x0, y0 = cx - sw2 // 2, cy - sh2 // 2
+    layer = np.zeros((frame_h, frame_w), dtype=np.float32)
+    # Paste with clipping.
+    sx0, sy0 = max(0, -x0), max(0, -y0)
+    sx1, sy1 = min(sw2, frame_w - x0), min(sh2, frame_h - y0)
+    dx0, dy0 = max(0, x0), max(0, y0)
+    if sx1 > sx0 and sy1 > sy0:
+        layer[dy0:dy0 + (sy1 - sy0), dx0:dx0 + (sx1 - sx0)] = np.maximum(
+            layer[dy0:dy0 + (sy1 - sy0), dx0:dx0 + (sx1 - sx0)],
+            sa[sy0:sy1, sx0:sx1])
+    return layer
+
+
+def _place_full_frame(alpha, frame_w, frame_h, rng, footer_frac):
+    """Place a full-frame tiled template on a frame-sized layer.
+
+    Resize to the frame; roll the tiled body by a random offset (tile
+    phase varies per comp) while keeping the footer fixed at the
+    bottom. Returns (layer_alpha [h, w], footer_mask [h, w]).
+    """
+    im = Image.fromarray(np.clip(alpha * 255, 0, 255).astype(np.uint8))
+    im = im.resize((frame_w, frame_h), Image.LANCZOS)
+    layer = np.asarray(im, dtype=np.float32) / 255.0
+    if layer.max() > 0:
+        layer = layer / layer.max() * alpha.max()
+    footer_h = int(round(frame_h * footer_frac)) if footer_frac else 0
+    footer_mask = np.zeros((frame_h, frame_w), dtype=np.float32)
+    if footer_h > 0:
+        footer_mask[frame_h - footer_h:, :] = 1.0
+        # Roll only the body (above the footer); the footer stays put.
+        body = layer[:frame_h - footer_h, :]
+        dx = _randint(rng, 0, frame_w)
+        dy = _randint(rng, 0, max(1, frame_h - footer_h))
+        body = np.roll(body, shift=(dy, dx), axis=(0, 1))
+        layer[:frame_h - footer_h, :] = body
+    else:
+        dx = _randint(rng, 0, frame_w)
+        dy = _randint(rng, 0, frame_h)
+        layer = np.roll(layer, shift=(dy, dx), axis=(0, 1))
+    return layer, footer_mask
+
+
+def _composite(clean, layer_alpha, opacity_scale, footer_mask=None,
+               footer_color=None):
+    """Alpha-composite the (white) watermark layer on the clean image.
+
+    clean: uint8 [h, w, 3]. layer_alpha: float32 [h, w] (template
+    alpha, already at real opacity). opacity_scale: multiply the
+    alpha to hit the sampled target peak. footer_mask/color: if set,
+    paint the solid footer bar first (opaque, it replaces the photo).
+    Returns uint8 [h, w, 3].
+    """
+    img = clean.astype(np.float32)
+    if footer_mask is not None and footer_color is not None:
+        fm = footer_mask[..., None]
+        fc = np.asarray(footer_color, dtype=np.float32)
+        img = img * (1 - fm) + fc * fm
+    a = np.clip(layer_alpha * opacity_scale, 0.0, 0.6)[..., None]
+    # Watermark colour is white (all templates are white text).
+    out = img * (1 - a) + 255.0 * a
+    return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def generate(clean_image, template, rng, opacity=None, jpeg=True,
+             jpeg_quality=None):
+    """Paste a real watermark template on one clean image.
+
+    Args:
+        clean_image: uint8 [h, w, 3] clean photo.
+        template: Template (from load_template) or a template name.
+        rng: random.Random (or numpy RandomState / Generator).
+        opacity: target peak alpha; None samples U(0.10, 0.35).
+        jpeg: JPEG-recompress after compositing (default True).
+        jpeg_quality: fixed quality; None samples 75-90.
+
+    Returns:
+        (watermarked uint8 [h, w, 3], mask float32 [h, w]) where mask
+        is 1.0 on the (1px-dilated) watermark pixels (alpha > 0.02,
+        including the footer bar region), else 0.0.
+    """
+    if isinstance(template, str):
+        template = load_template(template)
+    clean = np.asarray(clean_image)
+    fh, fw = clean.shape[:2]
+    if opacity is None:
+        opacity = _uniform(rng, *OPACITY_RANGE)
+    footer_frac = 0.0
+    footer_color = None
+    if template.footer:
+        footer_frac = float(template.footer.get("height_frac", 0.0))
+        footer_color = template.footer.get("color")
+    if template.is_sprite:
+        layer = _place_sprite(template.alpha, None, fw, fh, rng)
+        footer_mask = None
+        body = layer
+    else:
+        layer, footer_mask = _place_full_frame(
+            template.alpha, fw, fh, rng, footer_frac)
+        footer_h = int(round(fh * footer_frac)) if footer_frac else 0
+        body = layer[:fh - footer_h, :] if footer_h else layer
+    # Scale the BODY (tiled text / wordmark) so its mean alpha over
+    # positive pixels hits the sampled target. The FOOTER TEXT is left
+    # at its template alpha (it is opaque white text on a solid bar in
+    # the real comps — it must not be dimmed with the body).
+    pos = body > 0.02
+    body_mean = float(body[pos].mean()) if pos.any() else 0.0
+    scale = opacity / max(body_mean, 1e-6)
+    layer = layer.copy()
+    if template.is_sprite:
+        layer = np.clip(layer * scale, 0, 0.6)
+    else:
+        footer_h = int(round(fh * footer_frac)) if footer_frac else 0
+        if footer_h:
+            layer[:fh - footer_h, :] = np.clip(
+                layer[:fh - footer_h, :] * scale, 0, 0.6)
+        else:
+            layer = np.clip(layer * scale, 0, 0.6)
+    wm = _composite(clean, layer, 1.0, footer_mask, footer_color)
+    if jpeg:
+        q = jpeg_quality if jpeg_quality is not None else _randint(rng, *JPEG_RANGE)
+        wm = jpeg_recompress(wm, q)
+    mask = _dilate_1px((layer > 0.02).astype(np.float32))
+    if footer_mask is not None:
+        mask = np.maximum(mask, footer_mask)
+    return wm, mask.astype(np.float32)
+
+
+def ts_generate_clip(frames, template, rng, opacity=None, jpeg=True,
+                  jpeg_quality=None):
+    """Paste ONE static template watermark on every frame of a clip.
+
+    Same watermark (same placement/opacity) for all frames — real
+    watermarks do not move. Returns (watermarked uint8 [n, h, w, 3],
+    mask float32 [n, h, w]).
+    """
+    if isinstance(template, str):
+        template = load_template(template)
+    frames = np.asarray(frames)
+    n, fh, fw, _ = frames.shape
+    if opacity is None:
+        opacity = _uniform(rng, *OPACITY_RANGE)
+    footer_frac = 0.0
+    footer_color = None
+    if template.footer:
+        footer_frac = float(template.footer.get("height_frac", 0.0))
+        footer_color = template.footer.get("color")
+    if template.is_sprite:
+        layer = _place_sprite(template.alpha, None, fw, fh, rng)
+        footer_mask = None
+        body = layer
+    else:
+        layer, footer_mask = _place_full_frame(
+            template.alpha, fw, fh, rng, footer_frac)
+        footer_h = int(round(fh * footer_frac)) if footer_frac else 0
+        body = layer[:fh - footer_h, :] if footer_h else layer
+    pos = body > 0.02
+    body_mean = float(body[pos].mean()) if pos.any() else 0.0
+    scale = opacity / max(body_mean, 1e-6)
+    layer = layer.copy()
+    if template.is_sprite:
+        layer = np.clip(layer * scale, 0, 0.6)
+    else:
+        footer_h = int(round(fh * footer_frac)) if footer_frac else 0
+        if footer_h:
+            layer[:fh - footer_h, :] = np.clip(
+                layer[:fh - footer_h, :] * scale, 0, 0.6)
+        else:
+            layer = np.clip(layer * scale, 0, 0.6)
+    mask = _dilate_1px((layer > 0.02).astype(np.float32))
+    if footer_mask is not None:
+        mask = np.maximum(mask, footer_mask)
+    q = jpeg_quality if jpeg_quality is not None else _randint(rng, *JPEG_RANGE)
+    out = []
+    for t in range(n):
+        wm = _composite(frames[t], layer, 1.0, footer_mask, footer_color)
+        if jpeg:
+            wm = jpeg_recompress(wm, q)
+        out.append(wm)
+    masks = np.repeat(mask[None], n, axis=0)
+    return np.stack(out), masks.astype(np.float32)
+
+# --- end of inlined template_synth (v19.1) ---
 
 # v19: REAL watermark templates — filled by setup_templates() at
 # startup from the mounted Kaggle dataset
 # zainislamicstudio/watermark-templates. Keys: "dreamstime_b" (big
 # diagonal wordmark), "dreamstime_z" (tiled), "depositphotos"
-# (tiled). Values are template_synth.Template objects.
+# (tiled). Values are Template objects (inlined template_synth, v19.1).
 TEMPLATES = {}
 TEMPLATE_FILES = {"dreamstime_b": "dreamstime_b_template.png",
                   "dreamstime_z": "dreamstime_z_template.png",
@@ -1125,10 +1418,10 @@ def overlay_watermark_synth(frames, rng, style):
     if style == "tiled":
         if rng.random() < 0.5:
             tpl = TEMPLATES[rng.choice(("dreamstime_z", "depositphotos"))]
-            return template_synth.generate_clip(frames, tpl, rng)
+            return ts_generate_clip(frames, tpl, rng)
     else:  # diagonal
         if rng.random() < 0.5:
-            return template_synth.generate_clip(frames, TEMPLATES["dreamstime_b"], rng)
+            return ts_generate_clip(frames, TEMPLATES["dreamstime_b"], rng)
     if REALISTIC_BLEND:
         return apply_realistic_watermark(frames, rng, style=style)
     if style == "tiled":
@@ -1617,45 +1910,61 @@ def setup_templates():
     return TEMPLATES
 
 
-# v19: letter-coverage GT for the dense test — the v2 TIGHT mask for
+# v19.1: letter-coverage GT for the dense test — the v2 TIGHT mask for
 # the dense image (dreamstime_103752677, method dog_tight_hand_box,
 # frac 0.0722 vs v1 loose 0.2034). It covers ~50-60% of the letters
 # (verified from the overlay) — the metric is coverage on the KNOWN
 # letter pixels, which is still a valid signal (a model that fires
 # on all the letters scores 1.0 on them). Routes, most robust first:
-#   1. dense_gt_mask.png in the push dir (next to this script) —
-#      zero network/auth dependency; Kaggle uploads all push-dir
-#      files with the kernel.
-#   2. GitHub raw download — only works if the repo is public.
+#   1. Template placement (PRIMARY): the dreamstime_b template alpha
+#      pasted on an 800x533 canvas at the wordmark's position (the v1
+#      loose stripe's centroid when available, else the frame centre).
+#      Uses the MOUNTED watermark-templates dataset (TEMPLATES, filled
+#      by setup_templates() before this call) — datasets DO mount, so
+#      this route works on Kaggle with no file and no network.
+#      Approximate, but NOT the loose band itself (that would reward
+#      broad firing, the exact error v19 fixes).
+#   2. dense_gt_mask.png in the push dir (next to this script) — a
+#      LOCAL fallback only. Kaggle `kernels push` uploads ONLY the
+#      code file, so this file NEVER reaches the kernel (the same
+#      failure as template_synth.py in v19); on Kaggle this route
+#      is dead.
+#   3. GitHub raw download — only works if the repo is public.
 #      Aorigoon/bg-removal is PRIVATE, so this is expected to fail;
-#      kept for completeness.
-#   3. Template placement: the dreamstime_b template alpha pasted
-#      on an 800x533 canvas at the wordmark's position (the v1 loose
-#      stripe's centroid when available, else the frame centre).
-#      Approximate, but a real fallback — NOT the loose band itself
-#      (that would reward broad firing, the exact error v19 fixes).
+#      kept as a last fallback.
 DENSE_GT_FILE = Path(__file__).resolve().parent / "dense_gt_mask.png"
 DENSE_GT_URL = ("https://raw.githubusercontent.com/Aorigoon/bg-removal/main/"
                 "data/real-watermark-dataset-v2/masks/dreamstime_103752677.png")
 DENSE_GT = None  # float32 [533, 800] 0/1 at the ORIGINAL size
-DENSE_GT_SOURCE = None  # "push_dir" | "github_raw" | "template_placement"
+DENSE_GT_SOURCE = None  # "template_placement" | "push_dir" | "github_raw"
 
 
 def load_dense_gt(real_dir=None):
     """Load the dense-test letter-coverage GT mask at its native
-    800x533 size (see DENSE_GT_FILE routes above). Called from
-    main() BEFORE training — fail fast if all routes fail (cheap
-    at startup, expensive after a 55-min run). Sets the module
+    800x533 size (see the routes above). Called from main() BEFORE
+    training — fail fast if all routes fail (cheap at startup,
+    expensive after a 55-min run). Route order (v19.1): template
+    placement FIRST (mounted dataset, works on Kaggle), then the
+    push-dir file (local fallback only — it never uploads), then
+    GitHub raw (expected to fail — private repo). Sets the module
     globals DENSE_GT / DENSE_GT_SOURCE. Returns the mask."""
     global DENSE_GT, DENSE_GT_SOURCE
     mask = None
-    # Route 1: push-dir file.
-    if DENSE_GT_FILE.is_file():
+    # Route 1 (PRIMARY): template placement — mounted dataset only.
+    try:
+        mask = _dense_gt_from_template(real_dir)
+        DENSE_GT_SOURCE = "template_placement"
+    except Exception as e:
+        print(f"dense GT: template placement failed ({e}) — "
+              "trying the push-dir file", flush=True)
+        mask = None
+    # Route 2 (local fallback): push-dir file.
+    if mask is None and DENSE_GT_FILE.is_file():
         mask = np.asarray(Image.open(DENSE_GT_FILE).convert("L"),
                           dtype=np.float32) / 255.0
         DENSE_GT_SOURCE = "push_dir"
-    else:
-        # Route 2: GitHub raw (expected to fail — private repo).
+    # Route 3 (last): GitHub raw (expected to fail — private repo).
+    if mask is None:
         try:
             req = urllib.request.Request(DENSE_GT_URL, headers=REAL_UA)
             with urllib.request.urlopen(req, timeout=30) as resp:
@@ -1665,21 +1974,16 @@ def load_dense_gt(real_dir=None):
             DENSE_GT_SOURCE = "github_raw"
         except Exception as e:
             print(f"dense GT: GitHub download failed ({e}) — "
-                  "trying template placement", flush=True)
+                  "no route left", flush=True)
             mask = None
-    # Route 3: template placement.
-    if mask is None:
-        mask = _dense_gt_from_template(real_dir)
-        DENSE_GT_SOURCE = "template_placement"
     assert mask is not None and mask.size > 0 and float((mask > 0.5).sum()) > 0, (
         "FAIL FAST: could not obtain the dense-test GT letter mask "
-        "by any route (push-dir file, GitHub, template placement).")
+        "by any route (template placement, push-dir file, GitHub).")
     DENSE_GT = (mask > 0.5).astype(np.float32)
     print(f"dense GT letter mask: {DENSE_GT.shape}, "
           f"frac {float(DENSE_GT.mean()):.4f}, source {DENSE_GT_SOURCE}",
           flush=True)
     return DENSE_GT
-
 
 def _dense_gt_from_template(real_dir=None):
     """Fallback dense GT: the dreamstime_b template alpha pasted on
@@ -1689,8 +1993,8 @@ def _dense_gt_from_template(real_dir=None):
     (footer rows excluded — the v1 Dreamstime mask is stripe +
     footer, and the footer would drag the centroid down) when the
     v1 dataset is available, else the frame centre. Returns float32
-    [533, 800] 0/1 (alpha > 0.02). Approximate — the push-dir mask
-    is the primary route."""
+    [533, 800] 0/1 (alpha > 0.02). Approximate — in v19.1 this IS the
+    primary route (the push-dir file never uploads to Kaggle)."""
     tpl = TEMPLATES["dreamstime_b"]
     alpha = tpl.alpha  # float32 [166, 324], real opacity
     canvas = np.zeros((533, 800), dtype=np.float32)

@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
-"""validate_v19_gpu.py — CPU checks for kaggle_train_v19_gpu.py +
-kernel-metadata-v19-gpu.json.
+"""validate_v19_gpu.py — CPU checks for kaggle_train_v19_gpu.py
+(v19.1) + kernel-metadata-v19-gpu.json.
 
 Runs WITHOUT CUDA (is_available patched to True) and WITHOUT Kaggle
-(fixtures under a temp dir). Differences from the v17 validator:
-  * template_synth is REQUIRED — the module FAILS FAST without it.
-    In-process import puts the PUSH dir (which ships template_synth.py
-    + realistic_blend.py) on sys.path first.
+(fixtures under a temp dir). Differences from the v19 validator:
+  * v19.1: template_synth is INLINED in the script — there is NO
+    import of it any more. The in-process import needs NO helper
+    file on the path; a new section proves the inlined generate() /
+    ts_generate_clip() output is IDENTICAL to the original module's
+    on the same seeded inputs, and a new import-audit section lists
+    every local-module import and confirms each is inlined or a
+    graceful fallback. The old "import fails fast without
+    template_synth" subprocess test is REPLACED by a self-contained
+    import test (import succeeds with no helper file on the path).
+  * Dense-GT loader routes reordered (v19.1): template placement is
+    now PRIMARY (it wins even when the push-dir file exists); the
+    push-dir file is only a fallback (TEMPLATES empty); all routes
+    failing raises AssertionError.
   * REAL_BATCH_FRAC is 0.0 — the real-batch mix test expects ZERO
     real batches; the template-branch mix test wraps
-    template_synth.generate_clip + apply_realistic_watermark.
-  * NEW: setup_templates fixtures (3 templates + fail-fast on a
-    missing PNG / missing JSON / missing dir), letter_coverage
-    fabricated cases, dense-GT loader routes (push-dir file +
-    template placement), and a subprocess test that the import
-    fails fast without template_synth on the path.
-  * Blend fallback subprocess checks BOTH ways, as before — but the
-    probe must populate TEMPLATES first (the v19 import requires
-    template_synth; the probe loads the 3 local templates).
+    ts_generate_clip + apply_realistic_watermark.
+  * setup_templates fixtures (3 templates + fail-fast on a missing
+    PNG / missing JSON / missing dir), letter_coverage fabricated
+    cases, and blend fallback subprocess checks BOTH ways — but the
+    probe populates TEMPLATES first (it loads the 3 local templates).
 
 Usage: python validate_v19_gpu.py
 """
@@ -117,11 +123,13 @@ def main():
                "LR_BACKBONE = 5e-5", "CKPT_EVERY = 1500",
                "REAL_BATCH_FRAC = 0.0",
                "from realistic_blend import apply_realistic_watermark",
-               "import template_synth",
-               "from template_synth import load_template",
+               "# v19.1: INLINED template_synth",
+               "def ts_generate_clip", "def generate(",
+               "def load_template(", "class Template",
+               "ts_generate_clip(frames, tpl, rng)",
                "def setup_templates", "def load_dense_gt",
                "def letter_coverage", "def _dense_gt_from_template",
-               "TEMPLATE_FILES", "template_synth.generate_clip",
+               "TEMPLATE_FILES",
                'TEMPLATES["dreamstime_b"]',
                "zainislamicstudio/watermark-templates",
                "dense_gt_mask.png", "letter_coverage_512",
@@ -151,17 +159,40 @@ def main():
         check(f"marker {mk!r}", mk in src)
     check("compiles", compile(src, str(SCRIPT), "exec") is not None)
 
+    print("== v19.1: no template_synth import (check a) ==")
+    # Code-level import statements only (the string "template_synth"
+    # still appears in comments/log strings — those are not imports).
+    check("no code-level import template_synth",
+          re.search(r"^[ \t]*(import|from)[ \t]+template_synth\b", src, re.M) is None)
+    check("no from-template_synth import anywhere",
+          "from template_synth import" not in src)
+    check("inlined section marker present",
+          "# v19.1: INLINED template_synth" in src)
+    check("old fail-fast import block gone",
+          "FAIL FAST: template_synth.py is missing" not in src)
+
     print("== import + recipe constants ==")
     patch_cuda()
-    # The push dir ships template_synth.py + realistic_blend.py — the
-    # module REQUIRES template_synth at import time.
-    sys.path.insert(0, str(PUSH))
+    # v19.1: the module is SELF-CONTAINED — the template generator is
+    # inlined, so the import must succeed with NO helper file on the
+    # path (no sys.path manipulation here). realistic_blend.py is NOT
+    # in this dir, so REALISTIC_BLEND is False here (the graceful
+    # fallback); the subprocess section below verifies it turns True
+    # when the file IS present.
     m = load_module(SCRIPT)
     check("DEVICE is cuda", str(m.DEVICE) == "cuda", f"got {m.DEVICE}")
-    check("template_synth imported (REQUIRED)",
-          m.template_synth is not None)
-    check("REALISTIC_BLEND True with push dir on the path",
-          m.REALISTIC_BLEND is True)
+    check("no template_synth module attribute",
+          not hasattr(m, "template_synth"))
+    check("inlined ts_generate_clip present",
+          callable(getattr(m, "ts_generate_clip", None)))
+    check("inlined generate present",
+          callable(getattr(m, "generate", None)))
+    check("inlined load_template present",
+          callable(getattr(m, "load_template", None)))
+    check("inlined Template class present",
+          hasattr(m, "Template"))
+    check("REALISTIC_BLEND False without any helper file on the path",
+          m.REALISTIC_BLEND is False)
     check("TEMPLATE_FILES has the 3 templates",
           sorted(m.TEMPLATE_FILES) == ["depositphotos", "dreamstime_b",
                                        "dreamstime_z"],
@@ -396,11 +427,45 @@ def main():
           all(t.peak > 0 for t in m.TEMPLATES.values()),
           f"peaks={{k: round(v.peak, 3) for k, v in m.TEMPLATES.items()}}")
 
-    print("== template-synth generate_clip contract ==")
+    print("== inlined generate()/ts_generate_clip() == original module (check b) ==")
+    # The inlined code must behave IDENTICALLY to data-fix/template_synth.py:
+    # same seeded inputs -> exactly equal watermarked images + masks.
+    # (This also proves the script's _dilate_1px — used by the inlined
+    # code in place of the module's omitted copy — is identical in effect.)
+    orig_spec = importlib.util.spec_from_file_location(
+        "template_synth_orig", HERE / "data-fix" / "template_synth.py")
+    orig = importlib.util.module_from_spec(orig_spec)
+    orig_spec.loader.exec_module(orig)
+    for tname in ("dreamstime_b", "dreamstime_z", "depositphotos"):
+        tpl_orig = orig.load_template(str(TEMPLATES_LOCAL / f"{tname}_template.png"))
+        tpl_inl = m.load_template(str(TEMPLATES_LOCAL / f"{tname}_template.png"))
+        check(f"equivalence {tname}: template alpha identical",
+              np.array_equal(tpl_orig.alpha, tpl_inl.alpha))
+        check(f"equivalence {tname}: template peak identical",
+              tpl_orig.peak == tpl_inl.peak)
+        check(f"equivalence {tname}: template is_sprite identical",
+              tpl_orig.is_sprite == tpl_inl.is_sprite)
+        np.random.seed(123)
+        clean = np.random.randint(0, 255, (256, 256, 3), dtype=np.uint8)
+        wm_o, mk_o = orig.generate(clean, tpl_orig, random.Random(7))
+        wm_i, mk_i = m.generate(clean, tpl_inl, random.Random(7))
+        check(f"equivalence {tname}: generate() watermarked identical",
+              np.array_equal(wm_o, wm_i))
+        check(f"equivalence {tname}: generate() mask identical",
+              np.array_equal(mk_o, mk_i))
+        frames = np.random.randint(0, 255, (2, 256, 256, 3), dtype=np.uint8)
+        wmc_o, mkc_o = orig.generate_clip(frames, tpl_orig, random.Random(7))
+        wmc_i, mkc_i = m.ts_generate_clip(frames, tpl_inl, random.Random(7))
+        check(f"equivalence {tname}: generate_clip() watermarked identical",
+              np.array_equal(wmc_o, wmc_i))
+        check(f"equivalence {tname}: generate_clip() mask identical",
+              np.array_equal(mkc_o, mkc_i))
+
+    print("== inlined ts_generate_clip contract (v19.1) ==")
     for tname in ("dreamstime_b", "dreamstime_z", "depositphotos"):
         r5 = random.Random(11)
         fr = np.random.randint(0, 255, (2, 256, 256, 3), dtype=np.uint8)
-        wm3, mk3 = m.template_synth.generate_clip(fr, m.TEMPLATES[tname], r5)
+        wm3, mk3 = m.ts_generate_clip(fr, m.TEMPLATES[tname], r5)
         check(f"{tname}: watermarked shape [2,256,256,3] uint8",
               wm3.shape == (2, 256, 256, 3) and wm3.dtype == np.uint8,
               f"got {wm3.shape} {wm3.dtype}")
@@ -426,7 +491,17 @@ def main():
         calls = {"tpl_tiled": 0, "gen_tiled": 0, "tpl_diag": 0,
                  "gen_diag": 0, "pasted": 0}
         tpl_names = {"dreamstime_z": 0, "depositphotos": 0, "dreamstime_b": 0}
-        orig_gen_clip = m.template_synth.generate_clip
+        # v19.1: REALISTIC_BLEND is False in-process (no helper file on
+        # the path) — load the real module from data-fix/ explicitly so
+        # the generic 50% goes through apply_realistic_watermark.
+        rb_spec = importlib.util.spec_from_file_location(
+            "realistic_blend_real", HERE / "data-fix" / "realistic_blend.py")
+        rb_mod = importlib.util.module_from_spec(rb_spec)
+        rb_spec.loader.exec_module(rb_mod)
+        old_rb_flag, old_rb_fn = m.REALISTIC_BLEND, m.apply_realistic_watermark
+        m.apply_realistic_watermark = rb_mod.apply_realistic_watermark
+        m.REALISTIC_BLEND = True
+        orig_gen_clip = m.ts_generate_clip
         orig_blend = m.apply_realistic_watermark
         orig_logo = m.overlay_logo
 
@@ -446,7 +521,7 @@ def main():
             calls["pasted"] += 1
             return orig_logo(frames, logo, rng, static=static)
 
-        m.template_synth.generate_clip = rec_gen_clip
+        m.ts_generate_clip = rec_gen_clip
         m.apply_realistic_watermark = rec_blend
         m.overlay_logo = rec_logo
         counts = {"tiled": 0, "diag": 0, "pasted": 0, "clean": 0}
@@ -466,9 +541,10 @@ def main():
                 else:
                     counts["pasted"] += 1  # per-batch: pasted may call twice
         finally:
-            m.template_synth.generate_clip = orig_gen_clip
-            m.apply_realistic_watermark = orig_blend
+            m.ts_generate_clip = orig_gen_clip
             m.overlay_logo = orig_logo
+            m.apply_realistic_watermark = old_rb_fn
+            m.REALISTIC_BLEND = old_rb_flag
         for k, exp in (("tiled", 50), ("diag", 50), ("pasted", 40), ("clean", 60)):
             check(f"mix {k} in band {exp}±18", abs(counts[k] - exp) <= 18,
                   f"got {counts[k]}/200")
@@ -727,49 +803,33 @@ def main():
     except AssertionError:
         check("shape mismatch raises", True)
 
-    print("== dense-GT loader routes ==")
+    print("== dense-GT loader routes (v19.1: template placement PRIMARY) ==")
     check("local v2 mask exists",
           (REAL_V2_LOCAL / "masks" / "dreamstime_103752677.png").is_file())
-    # Route 1: push-dir file (monkeypatched to the local v2 mask).
-    old_gt_file = m.DENSE_GT_FILE
-    m.DENSE_GT_FILE = REAL_V2_LOCAL / "masks" / "dreamstime_103752677.png"
-    m.DENSE_GT = None
-    m.DENSE_GT_SOURCE = None
-    try:
-        gt_mask = m.load_dense_gt()
-        check("push-dir route: source push_dir",
-              m.DENSE_GT_SOURCE == "push_dir", f"got {m.DENSE_GT_SOURCE}")
-        check("push-dir route: shape (533, 800)",
-              gt_mask.shape == (533, 800), f"got {gt_mask.shape}")
-        check("push-dir route: frac ~0.0722 (v2 tight)",
-              abs(float(gt_mask.mean()) - 0.0722) < 0.002,
-              f"got {float(gt_mask.mean()):.4f}")
-        check("push-dir route: binary 0.0/1.0 float32",
-              set(np.unique(gt_mask)) <= {0.0, 1.0} and gt_mask.dtype == np.float32)
-    finally:
-        m.DENSE_GT_FILE = old_gt_file
-    # Route 3: template placement (route 1 missing, route 2 forced to
-    # fail by patching urlopen — the real GitHub fetch is expected to
-    # fail anyway, the repo is private).
-    old_gt_url = m.DENSE_GT_URL
-    m.DENSE_GT_FILE = Path("/nonexistent/dense_gt_mask.png")
-    m.DENSE_GT_URL = "http://127.0.0.1:9/x.png"
+    # TEMPLATES must hold the REAL templates (re-populate explicitly —
+    # earlier sections may have cleared/refilled them with fixtures).
+    populate_templates(m)
     orig_urlopen = urllib.request.urlopen
 
     def _boom(*a, **k):
         raise urllib.error.URLError("test-forced failure")
 
+    old_gt_file = m.DENSE_GT_FILE
+    # Route 1 (PRIMARY): template placement wins EVEN when the push-dir
+    # file exists. urlopen is patched to raise, proving GitHub is never
+    # even attempted on this path.
     urllib.request.urlopen = _boom
+    m.DENSE_GT_FILE = REAL_V2_LOCAL / "masks" / "dreamstime_103752677.png"
     m.DENSE_GT = None
     m.DENSE_GT_SOURCE = None
     try:
         gt_tpl = m.load_dense_gt(REAL_LOCAL)
-        check("template-placement route: source template_placement",
+        check("template-placement PRIMARY: source template_placement",
               m.DENSE_GT_SOURCE == "template_placement",
               f"got {m.DENSE_GT_SOURCE}")
-        check("template-placement route: shape (533, 800)",
+        check("template-placement PRIMARY: shape (533, 800)",
               gt_tpl.shape == (533, 800), f"got {gt_tpl.shape}")
-        check("template-placement route: non-empty and tight (frac < 0.05)",
+        check("template-placement PRIMARY: non-empty and tight (frac < 0.05)",
               0.001 < float(gt_tpl.mean()) < 0.05,
               f"got {float(gt_tpl.mean()):.4f}")
         # centroid near the v1 loose stripe's centroid (footer excluded)
@@ -781,16 +841,56 @@ def main():
         tys, txs = np.where(gt_tpl > 0.5)
         tcy, tcx = float(tys.mean()), float(txs.mean())
         dist = math.hypot(tcy - cy, tcx - cx)
-        check("template-placement route: centroid within 100px of the stripe centroid",
+        check("template-placement PRIMARY: centroid within 100px of the stripe centroid",
               dist < 100, f"stripe=({cy:.0f},{cx:.0f}) placed=({tcy:.0f},{tcx:.0f}) dist={dist:.0f}px")
     finally:
         urllib.request.urlopen = orig_urlopen
         m.DENSE_GT_FILE = old_gt_file
-        m.DENSE_GT_URL = old_gt_url
+        m.DENSE_GT = None
+        m.DENSE_GT_SOURCE = None
+    # Route 2 (fallback): TEMPLATES empty -> the push-dir file is used.
+    saved_templates = dict(m.TEMPLATES)
+    m.TEMPLATES.clear()
+    m.DENSE_GT_FILE = REAL_V2_LOCAL / "masks" / "dreamstime_103752677.png"
+    m.DENSE_GT = None
+    m.DENSE_GT_SOURCE = None
+    try:
+        gt_mask = m.load_dense_gt()
+        check("push-dir fallback: source push_dir",
+              m.DENSE_GT_SOURCE == "push_dir", f"got {m.DENSE_GT_SOURCE}")
+        check("push-dir fallback: shape (533, 800)",
+              gt_mask.shape == (533, 800), f"got {gt_mask.shape}")
+        check("push-dir fallback: frac ~0.0722 (v2 tight)",
+              abs(float(gt_mask.mean()) - 0.0722) < 0.002,
+              f"got {float(gt_mask.mean()):.4f}")
+        check("push-dir fallback: binary 0.0/1.0 float32",
+              set(np.unique(gt_mask)) <= {0.0, 1.0} and gt_mask.dtype == np.float32)
+    finally:
+        m.TEMPLATES.update(saved_templates)
+        m.DENSE_GT_FILE = old_gt_file
+        m.DENSE_GT = None
+        m.DENSE_GT_SOURCE = None
+    # All routes fail: TEMPLATES empty + no push-dir file + GitHub
+    # forced to fail -> fail fast (AssertionError).
+    m.TEMPLATES.clear()
+    m.DENSE_GT_FILE = Path("/nonexistent/dense_gt_mask.png")
+    urllib.request.urlopen = _boom
+    m.DENSE_GT = None
+    m.DENSE_GT_SOURCE = None
+    try:
+        m.load_dense_gt(REAL_LOCAL)
+        check("all-routes-fail: raises AssertionError", False, "no error raised")
+    except AssertionError as e:
+        check("all-routes-fail: raises AssertionError",
+              "FAIL FAST" in str(e), str(e)[:100])
+    finally:
+        urllib.request.urlopen = orig_urlopen
+        m.TEMPLATES.update(saved_templates)
+        m.DENSE_GT_FILE = old_gt_file
         m.DENSE_GT = None
         m.DENSE_GT_SOURCE = None
 
-    print("== push dir (5 files) ==")
+    print("== push dir (5 files — extras are reference only, they do NOT upload) ==")
     check("push dir exists", PUSH.is_dir(), str(PUSH))
     expected_push = ["kaggle_train_v19_gpu.py", "template_synth.py",
                      "realistic_blend.py", "dense_gt_mask.png",
@@ -811,27 +911,37 @@ def main():
     check("push metadata == built metadata",
           (PUSH / "kernel-metadata.json").read_bytes() == META.read_bytes())
 
-    print("== template import REQUIRED (subprocess) ==")
-    probe_req = '''
+    print("== self-contained import (subprocess, v19.1) ==")
+    # v19.1: the script must import with NO helper file on the path
+    # (the template generator is inlined — the old fail-fast import
+    # of template_synth is gone). (a) no PYTHONPATH, no push dir:
+    # import succeeds, REALISTIC_BLEND is False (graceful fallback),
+    # the inlined names exist, and there is NO template_synth
+    # attribute. (b) push dir on the path: REALISTIC_BLEND turns True
+    # (the graceful import still picks the file up when present).
+    probe_self = '''
 import sys, json
 import torch
 torch.cuda.is_available = lambda: True
 import importlib.util
-out = {"failed_fast": False, "msg": ""}
+out = {"imported": False, "msg": ""}
 try:
     spec = importlib.util.spec_from_file_location("v19p", "kaggle_train_v19_gpu.py")
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    out["imported"] = True
     out["realistic_blend"] = mod.REALISTIC_BLEND
-    out["has_template_synth"] = mod.template_synth is not None
+    out["has_ts_generate_clip"] = callable(getattr(mod, "ts_generate_clip", None))
+    out["has_generate"] = callable(getattr(mod, "generate", None))
+    out["has_load_template"] = callable(getattr(mod, "load_template", None))
+    out["has_template_synth_attr"] = hasattr(mod, "template_synth")
 except AssertionError as e:
-    out["failed_fast"] = True
     out["msg"] = str(e)[:200]
 print(json.dumps(out))
 '''
     with tempfile.TemporaryDirectory() as td:
-        probe_path = Path(td) / "probe_req.py"
-        probe_path.write_text(probe_req)
-        # (a) WITHOUT template_synth on the path: must fail fast.
+        probe_path = Path(td) / "probe_self.py"
+        probe_path.write_text(probe_self)
+        # (a) NO helper file on the path.
         env_a = dict(os.environ)
         env_a.pop("PYTHONPATH", None)
         r_a = subprocess.run([sys.executable, str(probe_path)], cwd=HERE,
@@ -839,13 +949,22 @@ print(json.dumps(out))
                              env=env_a)
         ok_a = r_a.returncode == 0
         d_a = json.loads(r_a.stdout.strip().splitlines()[-1]) if ok_a else {}
-        check("template-required (a): probe runs", ok_a,
+        check("self-contained (a): probe runs", ok_a,
               r_a.stderr.strip().splitlines()[-1][:120] if not ok_a else "")
-        check("template-required (a): import FAILS FAST without template_synth",
-              d_a.get("failed_fast") is True, f"got {d_a}")
-        check("template-required (a): message says FAIL FAST",
-              "FAIL FAST" in d_a.get("msg", ""), d_a.get("msg", "")[:100])
-        # (b) WITH the push dir on PYTHONPATH: import succeeds.
+        check("self-contained (a): import succeeds with no helper file",
+              d_a.get("imported") is True, f"got {d_a}")
+        check("self-contained (a): REALISTIC_BLEND False",
+              d_a.get("realistic_blend") is False,
+              f"got {d_a.get('realistic_blend')}")
+        check("self-contained (a): ts_generate_clip present",
+              d_a.get("has_ts_generate_clip") is True)
+        check("self-contained (a): generate present",
+              d_a.get("has_generate") is True)
+        check("self-contained (a): load_template present",
+              d_a.get("has_load_template") is True)
+        check("self-contained (a): NO template_synth attribute",
+              d_a.get("has_template_synth_attr") is False)
+        # (b) WITH the push dir on PYTHONPATH: realistic_blend is picked up.
         env_b = dict(os.environ)
         env_b["PYTHONPATH"] = str(PUSH)
         r_b = subprocess.run([sys.executable, str(probe_path)], cwd=HERE,
@@ -853,14 +972,14 @@ print(json.dumps(out))
                              env=env_b)
         ok_b = r_b.returncode == 0
         d_b = json.loads(r_b.stdout.strip().splitlines()[-1]) if ok_b else {}
-        check("template-required (b): probe runs with push dir", ok_b,
+        check("self-contained (b): probe runs with push dir", ok_b,
               r_b.stderr.strip().splitlines()[-1][:120] if not ok_b else "")
-        check("template-required (b): import succeeds with template_synth",
-              d_b.get("failed_fast") is False, f"got {d_b}")
-        check("template-required (b): template_synth present",
-              d_b.get("has_template_synth") is True)
-        check("template-required (b): REALISTIC_BLEND True (push dir ships it)",
+        check("self-contained (b): import succeeds with push dir",
+              d_b.get("imported") is True, f"got {d_b}")
+        check("self-contained (b): REALISTIC_BLEND True (push dir ships it)",
               d_b.get("realistic_blend") is True)
+        check("self-contained (b): NO template_synth attribute even with push dir",
+              d_b.get("has_template_synth_attr") is False)
 
     print("== realistic_blend fallback (subprocess, both ways) ==")
     probe = '''
@@ -882,12 +1001,12 @@ rng = random.Random(3)
 frames = np.random.randint(0, 255, (2, 256, 256, 3), dtype=np.uint8)
 out = {"realistic_blend": mod.REALISTIC_BLEND,
        "templates": sorted(mod.TEMPLATES)}
-orig_gen_clip = mod.template_synth.generate_clip
+orig_gen_clip = mod.ts_generate_clip
 counts = {"tiled": 0, "diagonal": 0}
 def rec_gen_clip(fr, tpl, r, **kw):
     counts["diagonal" if tpl.name == "dreamstime_b" else "tiled"] += 1
     return orig_gen_clip(fr, tpl, r, **kw)
-mod.template_synth.generate_clip = rec_gen_clip
+mod.ts_generate_clip = rec_gen_clip
 for style in ("tiled", "diagonal"):
     tot_pos = 0
     shapes_ok = True
@@ -907,19 +1026,21 @@ print(json.dumps(out))
     with tempfile.TemporaryDirectory() as td:
         probe_path = Path(td) / "probe.py"
         probe_path.write_text(probe)
-        # (a) template_synth ONLY (no realistic_blend): the v16
-        # generators serve the generic 50%.
-        tpl_only = Path(td) / "tpl_only"
-        tpl_only.mkdir()
-        shutil.copy(PUSH / "template_synth.py", tpl_only / "template_synth.py")
+        # (a) NO helper file at all (empty dir on the path): the v16
+        # generators serve the generic 50%; the INLINED templates
+        # serve the template 50%. (v19.1: template_synth.py is no
+        # longer needed anywhere — the old "template_synth only" case
+        # is obsolete.)
+        empty_dir = Path(td) / "empty"
+        empty_dir.mkdir()
         env_a = dict(os.environ)
-        env_a["PYTHONPATH"] = str(tpl_only)
+        env_a["PYTHONPATH"] = str(empty_dir)
         r_a = subprocess.run([sys.executable, str(probe_path)], cwd=HERE,
                              capture_output=True, text=True, timeout=300,
                              env=env_a)
         ok_a = r_a.returncode == 0
         d_a = json.loads(r_a.stdout.strip().splitlines()[-1]) if ok_a else {}
-        check("fallback (a): runs with template_synth only", ok_a,
+        check("fallback (a): runs with no helper file", ok_a,
               r_a.stderr.strip().splitlines()[-1][:120] if not ok_a else "")
         check("fallback (a): REALISTIC_BLEND False",
               d_a.get("realistic_blend") is False, f"got {d_a.get('realistic_blend')}")
@@ -959,6 +1080,64 @@ print(json.dumps(out))
             check(f"fallback (b): {style} template calls in [3, 17] of 20",
                   3 <= d_b.get(style, {}).get("template_calls", -1) <= 17,
                   f"template_calls={d_b.get(style, {}).get('template_calls')}")
+
+    print("== local-module import audit (check d, v19.1) ==")
+    # Every import statement in the script, classified. The script
+    # must be self-contained apart from stdlib / torch / numpy / PIL /
+    # the mounted Kaggle datasets: local modules are either INLINED
+    # (template_synth — gone) or a graceful try/except fallback
+    # (realistic_blend) or a try/except + pip-install fallback
+    # (imageio, used only for the demo video at the end of main()).
+    stdlib_mods = set(getattr(sys, "stdlib_module_names", set()))
+    if not stdlib_mods:  # Python < 3.10 fallback
+        stdlib_mods = {"io", "json", "math", "random", "shutil",
+                       "subprocess", "sys", "time", "urllib", "xml",
+                       "pathlib", "os", "re", "tempfile", "importlib"}
+    third_party = {"numpy", "torch", "PIL"}
+    # AST-based collection: a regex would also match "from ..." prose
+    # inside docstrings (the v19_losses docstring has a line starting
+    # with "from real clips."). Only real Import/ImportFrom nodes count.
+    import ast
+    _tree = ast.parse(src)
+    import_lines = []
+    for _node in ast.walk(_tree):
+        if isinstance(_node, ast.Import):
+            for _alias in _node.names:
+                import_lines.append((_node.lineno, _alias.name.split(".")[0]))
+        elif isinstance(_node, ast.ImportFrom):
+            if _node.module:
+                import_lines.append((_node.lineno, _node.module.split(".")[0]))
+    audit = {}
+    for ln_no, root in import_lines:
+        if root in stdlib_mods:
+            cls = "stdlib"
+        elif root in third_party:
+            cls = "third-party (Kaggle env)"
+        elif root == "realistic_blend":
+            cls = "local, graceful try/except"
+        elif root == "imageio":
+            cls = "third-party, try/except + pip fallback"
+        elif root == "template_synth":
+            cls = "LOCAL — MUST BE GONE (inlined)"
+        else:
+            cls = "UNKNOWN"
+        audit.setdefault(root, []).append((ln_no, cls))
+        print(f"    {root} (line {ln_no}): {cls}")
+    check("audit: no template_synth import statement",
+          "template_synth" not in audit)
+    check("audit: realistic_blend import is inside try/except",
+          "try:\n    from realistic_blend import apply_realistic_watermark" in src)
+    check("audit: imageio imports are inside try/except (demo video only)",
+          src.count("import imageio") == 2 and
+          "    try:\n        import imageio" in src)
+    check("audit: no UNKNOWN imports",
+          all(c != "UNKNOWN" for _, cl in audit.items() for _, c in cl),
+          f"unknown={[r for r, cl in audit.items() for _, c in cl if c == 'UNKNOWN']}")
+    check("audit: every local module is inlined or graceful",
+          all(c in ("stdlib", "third-party (Kaggle env)",
+                    "local, graceful try/except",
+                    "third-party, try/except + pip fallback")
+              for _, cl in audit.items() for _, c in cl))
 
     print("== kernel metadata ==")
     meta = json.loads(META.read_text())
