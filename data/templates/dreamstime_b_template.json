@@ -1,0 +1,17 @@
+{
+  "source": "dreamstime",
+  "style": "/b/ big wordmark (assembled from /z/ sprites)",
+  "method": "text + swirl cropped from the /z/ average (137 images); text rotated +14deg (flattened to the /b/ angle ~-14deg) and upscaled 3x; swirl 1.1x; swirl placed above the word at 72% along, per the real /b/ comps",
+  "n_images": 137,
+  "template_size": [
+    324,
+    166
+  ],
+  "alpha_peak": 0.3294,
+  "alpha_mean_over_positive": 0.0879,
+  "alpha_frac_positive": 0.126,
+  "exclusion_verified": true,
+  "footer": null,
+  "quality": "GOOD",
+  "quality_note": "assembled from /z/ sprites (real font + real swirl); minor lattice fragments remain at the edges"
+}

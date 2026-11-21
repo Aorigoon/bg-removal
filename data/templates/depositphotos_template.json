@@ -1,0 +1,63 @@
+{
+  "source": "depositphotos",
+  "style": "all",
+  "orientation": "landscape",
+  "align": "resize",
+  "n_images": 31,
+  "image_ids": [
+    "depositphotos_518769180",
+    "depositphotos_518777268",
+    "depositphotos_518796090",
+    "depositphotos_518800508",
+    "depositphotos_518805216",
+    "depositphotos_518809826",
+    "depositphotos_518811552",
+    "depositphotos_523910940",
+    "depositphotos_523911150",
+    "depositphotos_523911894",
+    "depositphotos_523912908",
+    "depositphotos_523913434",
+    "depositphotos_523914452",
+    "depositphotos_523916608",
+    "depositphotos_523920492",
+    "depositphotos_525768128",
+    "depositphotos_525768594",
+    "depositphotos_525768962",
+    "depositphotos_525769560",
+    "depositphotos_525771206",
+    "depositphotos_525773078",
+    "depositphotos_525773270",
+    "depositphotos_525773316",
+    "depositphotos_533379880",
+    "depositphotos_533380686",
+    "depositphotos_533380706",
+    "depositphotos_533387582",
+    "depositphotos_533388596",
+    "depositphotos_533399564",
+    "depositphotos_28998953",
+    "depositphotos_88565868"
+  ],
+  "template_size": [
+    800,
+    584
+  ],
+  "content_bbox": null,
+  "blur_sigma": 25.0,
+  "alpha_thresh": 0.08,
+  "alpha_peak": 0.871,
+  "alpha_mean_over_positive": 0.161,
+  "alpha_frac_positive": 0.0344,
+  "n_excluded": 31,
+  "exclusion_verified": true,
+  "footer": {
+    "color": [
+      48,
+      49,
+      48
+    ],
+    "height_frac": 0.051,
+    "note": "near-black bar, measured from the 31-image average"
+  },
+  "quality": "GOOD",
+  "cc_cleanup": "dropped 1567 components < 10px (speckle noise)"
+}
