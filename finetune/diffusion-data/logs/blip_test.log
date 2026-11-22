@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 222/473 [00:00<00:00, 2163.25it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 3960.43it/s]
+loaded via Blip classes
+load took 421s
+caption (28.7s): a woman walking down a sidewalk in a city
+batch-of-4 (63.0s): a woman walking down a sidewalk in a city
+BLIP TEST OK

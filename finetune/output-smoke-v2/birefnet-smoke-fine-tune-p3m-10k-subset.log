@@ -1,0 +1,56 @@
+[{"stream_name":"stdout","time":0.822215764,"data":"[11:12:22] === BiRefNet smoke fine-tune ===\n"}
+,{"stream_name":"stdout","time":0.822258454,"data":"[11:12:22] python 3.13.16 | cwd=/kaggle/working\n"}
+,{"stream_name":"stdout","time":7.595834503,"data":"[11:12:29] torch 2.11.0+cu130 | cuda available=True\n"}
+,{"stream_name":"stdout","time":7.628680684,"data":"[11:12:29] GPU: Tesla T4 | 15.6 GB\n"}
+,{"stream_name":"stdout","time":7.628706743,"data":"[11:12:29] $ /usr/bin/python3 -m pip install -q timm kornia einops safetensors datasets huggingface_hub scikit-image opencv-python\n"}
+,{"stream_name":"stdout","time":10.204221876,"data":"[11:12:32] $ git clone --depth 1 https://github.com/ZhengPeng7/BiRefNet.git /kaggle/working/BiRefNet\n"}
+,{"stream_name":"stderr","time":10.220780932,"data":"Cloning into '/kaggle/working/BiRefNet'...\n"}
+,{"stream_name":"stdout","time":10.623961495,"data":"[11:12:32] repo at /kaggle/working/BiRefNet\n"}
+,{"stream_name":"stdout","time":10.62422696,"data":"[11:12:32] config.py patched: task=General, size=512, batch=2, compile=False\n"}
+,{"stream_name":"stdout","time":10.62457419,"data":"[11:12:32] streaming 500 rows from nobg/P3M-10K (train split)...\n"}
+,{"stream_name":"stderr","time":14.31594698,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":72.428519878,"data":"[11:13:34]   ...100/500 images saved (58s)\n"}
+,{"stream_name":"stdout","time":126.195546471,"data":"[11:14:28]   ...200/500 images saved (111s)\n"}
+,{"stream_name":"stdout","time":177.946981582,"data":"[11:15:19]   ...300/500 images saved (163s)\n"}
+,{"stream_name":"stdout","time":228.846828915,"data":"[11:16:10]   ...400/500 images saved (214s)\n"}
+,{"stream_name":"stdout","time":281.061072562,"data":"[11:17:03]   ...500/500 images saved (266s)\n"}
+,{"stream_name":"stdout","time":281.112500465,"data":"[11:17:03] data ready: 500 images in /kaggle/working/datasets/dis/General/TR-P3M-SMOKE (266s)\n"}
+,{"stream_name":"stdout","time":281.125052392,"data":"[11:17:03] downloading weights ZhengPeng7/BiRefNet/model.safetensors ...\n"}
+,{"stream_name":"stdout","time":284.774932115,"data":"[11:17:06] weights at /root/.cache/huggingface/hub/models--ZhengPeng7--BiRefNet/snapshots/e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4/model.safetensors (444 MB)\n"}
+,{"stream_name":"stdout","time":294.632648681,"data":"[11:17:16] config: task=General training_set=TR-P3M-SMOKE size=(512, 512) batch=2 lambdas={'bce': 30, 'iou': 0.5, 'iou_patch': 0.0, 'mae': 100, 'mse': 0, 'triplet': 0, 'reg': 0, 'ssim': 10, 'cnt': 0, 'structure': 0}\n"}
+,{"stream_name":"stdout","time":296.58146029,"data":"[11:17:18] weights loaded: 754 tensors | missing=0 unexpected=0\n"}
+,{"stream_name":"stdout","time":297.043022167,"data":"[11:17:19] dataloader: 500 images, 250 batches/epoch\n"}
+,{"stream_name":"stdout","time":297.056880712,"data":"[11:17:19] starting smoke training: 80 steps, lr=1e-05, amp=True\n"}
+,{"stream_name":"stderr","time":299.578500761,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":299.579858123,"data":"  File \"/kaggle/src/script.py\", line 262, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":299.579874488,"data":"    loss_gdt = loss_gdt + criterion_gdt(_gdt_pred,\n"}
+,{"stream_name":"stderr","time":299.579880052,"data":"                          ~~~~~~~~~~~~~^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":299.579884413,"data":"                                        _gdt_label.sigmoid())\n"}
+,{"stream_name":"stderr","time":299.579888656,"data":"                                        ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":299.579897984,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":299.579916886,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":299.579921249,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":299.579968649,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":299.579975386,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":299.580039388,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/loss.py\", line 710, in forward\n"}
+,{"stream_name":"stderr","time":299.580055669,"data":"    return F.binary_cross_entropy(\n"}
+,{"stream_name":"stderr","time":299.580060191,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":299.580064003,"data":"        input, target, weight=self.weight, reduction=self.reduction\n"}
+,{"stream_name":"stderr","time":299.580067912,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":299.58007189,"data":"    )\n"}
+,{"stream_name":"stderr","time":299.580075116,"data":"    ^\n"}
+,{"stream_name":"stderr","time":299.580078453,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py\", line 3574, in binary_cross_entropy\n"}
+,{"stream_name":"stderr","time":299.580082834,"data":"    return torch._C._nn.binary_cross_entropy(input, target, weight, reduction_enum)\n"}
+,{"stream_name":"stderr","time":299.580086682,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":299.580126396,"data":"RuntimeError: torch.nn.functional.binary_cross_entropy and torch.nn.BCELoss are unsafe to autocast.\n"}
+,{"stream_name":"stderr","time":299.580141733,"data":"Many models use a sigmoid layer right before the binary cross entropy layer.\n"}
+,{"stream_name":"stderr","time":299.580145258,"data":"In this case, combine the two layers using torch.nn.functional.binary_cross_entropy_with_logits\n"}
+,{"stream_name":"stderr","time":299.580149376,"data":"or torch.nn.BCEWithLogitsLoss.  binary_cross_entropy_with_logits and BCEWithLogits are\n"}
+,{"stream_name":"stderr","time":299.580153503,"data":"safe to autocast.\n"}
+,{"stream_name":"stderr","time":305.014693351,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":305.014720976,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":305.220679443,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":305.220705221,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":305.968690932,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":306.872170261,"data":"[NbConvertApp] Writing 330869 bytes to __results__.html\n"}
+]

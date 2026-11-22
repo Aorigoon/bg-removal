@@ -1,0 +1,16 @@
+[2026-11-22 05:25:32 UTC] === TPU smoke driver started (slot held by QUEUED zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla) ===
+[2026-11-22 05:25:32 UTC] push attempt 1/12 ...
+Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 05:25:43 UTC] slot still busy (TS1: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED") — waiting 10 min
+[2026-11-22 05:35:43 UTC] push attempt 2/12 ...
+Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 05:35:50 UTC] slot still busy (TS1: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED") — waiting 10 min
+[2026-11-22 05:45:50 UTC] push attempt 3/12 ...
+Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 05:45:54 UTC] slot still busy (TS1: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED") — waiting 10 min
+[2026-11-22 05:55:54 UTC] push attempt 4/12 ...
+Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 05:55:56 UTC] slot still busy (TS1: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED") — waiting 10 min
+[2026-11-22 06:05:56 UTC] push attempt 5/12 ...
+Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 06:06:00 UTC] slot still busy (TS1: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED") — waiting 10 min

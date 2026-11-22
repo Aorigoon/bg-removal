@@ -1,0 +1,5 @@
+[14:53:10] SAM masks: 464 to do (36 already done)
+[14:53:10] loading SAM vit-b...
+[14:53:27] SAM loaded.
+[15:05:43]   sam 10/464 ok=10 fallback=0 (12.3m elapsed, ~557m left)
+[15:16:07]   sam 20/464 ok=20 fallback=0 (22.7m elapsed, ~503m left)

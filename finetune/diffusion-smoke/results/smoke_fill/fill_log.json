@@ -1,0 +1,9 @@
+{
+  "pipeline_load_s": 81.2,
+  "offload": "sequential",
+  "adapter_load_s": 0.4,
+  "fill_base_s": 15.9,
+  "fill_lora_s": 15.1,
+  "peak_vram_gb_fill": 1.04,
+  "adapter_transfer_ok": true
+}

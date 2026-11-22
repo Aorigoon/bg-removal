@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":9.654655672,"data":"[probe] torch 2.8.0+cpu\n"}
+,{"stream_name":"stderr","time":15.119688203,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.119742883,"data":"  * **h_n**: tensor of shape :math:`(D * \\text{num\\_layers}, H_{out})` or\n"}
+,{"stream_name":"stderr","time":20.704254618,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow \u0026\u0026 pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.\n"}
+,{"stream_name":"stderr","time":20.704285038,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":22.503455393,"data":"/kaggle/src/script.py:35: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stdout","time":22.503479563,"data":"[probe] torch_xla preinstalled\n"}
+,{"stream_name":"stderr","time":22.503500513,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":26.009432073,"data":"WARNING: Logging before InitGoogle() is written to STDERR\n"}
+,{"stream_name":"stderr","time":26.009474723,"data":"E0000 00:00:1795313693.447768       7 common_lib.cc:648] Could not set metric server port: INVALID_ARGUMENT: Could not find SliceBuilder port 8471 in any of the 0 ports provided in `tpu_process_addresses`=\"local\"\n"}
+,{"stream_name":"stderr","time":26.009481173,"data":"=== Source Location Trace: ===\n"}
+,{"stream_name":"stderr","time":26.009485213,"data":"learning/45eac/tfrc/runtime/common_lib.cc:238\n"}
+,{"stream_name":"stdout","time":35.840376327,"data":"[probe] xla device: xla:0\n"}
+,{"stream_name":"stderr","time":35.843161901,"data":"/kaggle/src/script.py:41: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":35.843177851,"data":"  xm.mark_step()\n"}
+,{"stream_name":"stdout","time":36.238434332,"data":"[probe] matmul sum: -2.728224277496338\n"}
+,{"stream_name":"stdout","time":36.238610022,"data":"[probe] TPU_PROBE_OK written: {'torch': '2.8.0+cpu', 'device': 'xla:0', 'matmul_sum': -2.728224277496338, 'elapsed_s': 35.5}\n"}
+,{"stream_name":"stderr","time":48.713646618,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":49.403964961,"data":"[NbConvertApp] Writing 281222 bytes to __results__.html\n"}
+]

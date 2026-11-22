@@ -1,0 +1,287 @@
+{
+  "ai_toolkit_pin": "73c84b091dd0f5647fc6a4b59122a2efc1c8147b",
+  "design": "A (domain LoRA, image+caption)",
+  "status": "ok",
+  "train_returncode": 0,
+  "train_wall_s": 240.5,
+  "peak_vram_mb_train": 14232,
+  "peak_vram_gb_train": 13.9,
+  "loss_guard_tripped": null,
+  "loss_lines_parsed": 51,
+  "loss_first": 0.7711,
+  "loss_last": 0.6587,
+  "loss_min": 0.3985,
+  "loss_max": 1.089,
+  "loss_history": [
+    {
+      "t": 171.3,
+      "step": 0,
+      "loss": 0.7711
+    },
+    {
+      "t": 172.6,
+      "step": 1,
+      "loss": 0.7711
+    },
+    {
+      "t": 173.8,
+      "step": 2,
+      "loss": 1.011
+    },
+    {
+      "t": 175.2,
+      "step": 3,
+      "loss": 0.4078
+    },
+    {
+      "t": 176.5,
+      "step": 4,
+      "loss": 0.7728
+    },
+    {
+      "t": 177.8,
+      "step": 5,
+      "loss": 0.9823
+    },
+    {
+      "t": 179.0,
+      "step": 6,
+      "loss": 0.9145
+    },
+    {
+      "t": 180.3,
+      "step": 7,
+      "loss": 0.8424
+    },
+    {
+      "t": 181.6,
+      "step": 8,
+      "loss": 0.871
+    },
+    {
+      "t": 182.9,
+      "step": 9,
+      "loss": 0.6509
+    },
+    {
+      "t": 184.1,
+      "step": 10,
+      "loss": 0.6944
+    },
+    {
+      "t": 185.4,
+      "step": 11,
+      "loss": 1.005
+    },
+    {
+      "t": 187.0,
+      "step": 12,
+      "loss": 0.9974
+    },
+    {
+      "t": 188.4,
+      "step": 13,
+      "loss": 0.5124
+    },
+    {
+      "t": 189.4,
+      "step": 14,
+      "loss": 0.7309
+    },
+    {
+      "t": 190.8,
+      "step": 15,
+      "loss": 0.5372
+    },
+    {
+      "t": 192.1,
+      "step": 16,
+      "loss": 0.6004
+    },
+    {
+      "t": 193.3,
+      "step": 17,
+      "loss": 0.5138
+    },
+    {
+      "t": 194.6,
+      "step": 18,
+      "loss": 0.5677
+    },
+    {
+      "t": 195.9,
+      "step": 19,
+      "loss": 1.011
+    },
+    {
+      "t": 197.1,
+      "step": 20,
+      "loss": 0.7739
+    },
+    {
+      "t": 198.4,
+      "step": 21,
+      "loss": 0.5592
+    },
+    {
+      "t": 199.7,
+      "step": 22,
+      "loss": 0.7504
+    },
+    {
+      "t": 201.0,
+      "step": 23,
+      "loss": 0.8444
+    },
+    {
+      "t": 202.3,
+      "step": 24,
+      "loss": 0.4907
+    },
+    {
+      "t": 203.6,
+      "step": 25,
+      "loss": 0.7221
+    },
+    {
+      "t": 204.9,
+      "step": 26,
+      "loss": 0.5647
+    },
+    {
+      "t": 206.2,
+      "step": 27,
+      "loss": 0.5253
+    },
+    {
+      "t": 207.5,
+      "step": 28,
+      "loss": 0.705
+    },
+    {
+      "t": 209.1,
+      "step": 29,
+      "loss": 0.8483
+    },
+    {
+      "t": 210.4,
+      "step": 30,
+      "loss": 1.089
+    },
+    {
+      "t": 211.7,
+      "step": 31,
+      "loss": 0.8144
+    },
+    {
+      "t": 213.0,
+      "step": 32,
+      "loss": 0.5751
+    },
+    {
+      "t": 214.3,
+      "step": 33,
+      "loss": 0.9288
+    },
+    {
+      "t": 215.6,
+      "step": 34,
+      "loss": 0.7134
+    },
+    {
+      "t": 217.1,
+      "step": 35,
+      "loss": 0.6448
+    },
+    {
+      "t": 218.5,
+      "step": 36,
+      "loss": 0.5407
+    },
+    {
+      "t": 219.9,
+      "step": 37,
+      "loss": 0.5915
+    },
+    {
+      "t": 221.3,
+      "step": 38,
+      "loss": 0.6577
+    },
+    {
+      "t": 222.7,
+      "step": 39,
+      "loss": 0.5861
+    },
+    {
+      "t": 224.0,
+      "step": 40,
+      "loss": 0.8
+    },
+    {
+      "t": 225.4,
+      "step": 41,
+      "loss": 0.4239
+    },
+    {
+      "t": 226.6,
+      "step": 42,
+      "loss": 0.71
+    },
+    {
+      "t": 228.0,
+      "step": 43,
+      "loss": 0.3985
+    },
+    {
+      "t": 229.3,
+      "step": 44,
+      "loss": 0.7805
+    },
+    {
+      "t": 230.6,
+      "step": 45,
+      "loss": 0.8393
+    },
+    {
+      "t": 232.0,
+      "step": 46,
+      "loss": 0.7924
+    },
+    {
+      "t": 233.5,
+      "step": 47,
+      "loss": 0.8598
+    },
+    {
+      "t": 234.8,
+      "step": 48,
+      "loss": 0.9185
+    },
+    {
+      "t": 236.8,
+      "step": 49,
+      "loss": 0.5832
+    },
+    {
+      "t": 236.8,
+      "step": 50,
+      "loss": 0.6587
+    }
+  ],
+  "sec_per_step": 1.312,
+  "adapters_found": [
+    "bgfill_klein4b_smoke_v1.safetensors"
+  ],
+  "adapter_path": "/data/output/bgfill_klein4b_smoke_v1/bgfill_klein4b_smoke_v1.safetensors",
+  "adapter_bytes": 46223776,
+  "fill": {
+    "pipeline_load_s": 81.2,
+    "offload": "sequential",
+    "adapter_load_s": 0.4,
+    "fill_base_s": 15.9,
+    "fill_lora_s": 15.1,
+    "peak_vram_gb_fill": 1.04,
+    "adapter_transfer_ok": true
+  }
+}

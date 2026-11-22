@@ -1,0 +1,5 @@
+load_sam: 13.2s
+05_person_street.jpg click=(300,530) [bag] scores=[0.598, 0.854, 0.864] {'coverage': 0.0146, 'bbox': [263, 424, 371, 608]} embed=46.3s decode=0.29s -> 05_bag_highlight.png
+05_person_street.jpg click=(440,400) [person] scores=[0.947, 0.938, 0.993] {'coverage': 0.0518, 'bbox': [287, 286, 535, 587]} embed=34.2s decode=0.22s -> 05_person_highlight.png
+01_hair_light_bg.jpg click=(600,800) [person] scores=[0.974, 0.965, 0.933] {'coverage': 0.5727, 'bbox': [97, 84, 957, 1000]} embed=34.6s decode=0.38s -> 01_person_highlight.png
+EXIT:0

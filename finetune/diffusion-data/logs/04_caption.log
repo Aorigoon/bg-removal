@@ -1,0 +1,9 @@
+[14:21:58] loading BLIP...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5313.31it/s]
+[14:23:08] BLIP loaded.
+[14:37:08]   captions 80/1000 (14.0m)
+[14:41:01]   captions 120/1000 (17.9m)
+[14:45:23]   captions 160/1000 (22.2m)
+[14:47:57]   captions 200/1000 (24.8m)
+[14:50:32]   captions 240/1000 (27.4m)

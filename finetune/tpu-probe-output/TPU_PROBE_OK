@@ -1,0 +1,7 @@
+TPU_PROBE_OK
+{
+  "torch": "2.8.0+cpu",
+  "device": "xla:0",
+  "matmul_sum": -2.728224277496338,
+  "elapsed_s": 35.5
+}

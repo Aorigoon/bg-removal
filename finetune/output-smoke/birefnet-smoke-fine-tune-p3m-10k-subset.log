@@ -1,0 +1,70 @@
+[{"stream_name":"stdout","time":1.652896884,"data":"[08:38:48] === BiRefNet smoke fine-tune ===\n"}
+,{"stream_name":"stdout","time":1.6529399649999998,"data":"[08:38:48] python 3.13.16 | cwd=/kaggle/working\n"}
+,{"stream_name":"stdout","time":10.258360974,"data":"[08:38:57] torch 2.11.0+cu130 | cuda available=True\n"}
+,{"stream_name":"stdout","time":10.294775542,"data":"[08:38:57] GPU: Tesla T4 | 15.6 GB\n"}
+,{"stream_name":"stdout","time":10.294803088,"data":"[08:38:57] $ /usr/bin/python3 -m pip install -q timm kornia einops safetensors datasets huggingface_hub scikit-image opencv-python numpy\u003c2\n"}
+,{"stream_name":"stderr","time":220.187094508,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":220.187120538,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":220.18712508,"data":"bayesian-optimization 3.4.0 requires numpy\u003e=2.1.3; python_full_version == \"3.13.*\", but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187128571,"data":"opencv-python-headless 4.14.0.94 requires numpy\u003e=2; python_version \u003e= \"3.9\", but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187131834,"data":"mne 1.13.2 requires numpy\u003c3,\u003e=2.1, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.18713491,"data":"kaggle-environments 1.32.2 requires numpy\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.18713794,"data":"cesium 0.12.4 requires numpy\u003c3.0,\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187140894,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187143814,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187146751,"data":"ml-dtypes 0.6.0 requires numpy\u003e=2.0.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187149745,"data":"ml-dtypes 0.6.0 requires numpy\u003e=2.1.0; python_version \u003e= \"3.13\", but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187152763,"data":"shap 0.54.1 requires numpy\u003e=2, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187155616,"data":"tobler 0.14.0 requires numpy\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187158712,"data":"geopandas 1.2.0 requires numpy\u003e=2, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187161652,"data":"jax 0.11.1 requires numpy\u003e=2.1, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187164505,"data":"cupy-cuda13x 14.0.1 requires numpy\u003c2.6,\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187167491,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187170429,"data":"rasterio 1.5.2 requires numpy\u003e=2, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187173375,"data":"opencv-contrib-python 4.14.0.94 requires numpy\u003e=2; python_version \u003e= \"3.9\", but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187176551,"data":"dm-tree 0.1.10 requires numpy\u003e=2.1.0; python_version \u003e= \"3.13\", but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187188833,"data":"jaxlib 0.11.1 requires numpy\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.18719155,"data":"xarray-einstats 0.11.0 requires numpy\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187193915,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187196316,"data":"pytensor 2.38.3 requires numpy\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stderr","time":220.187198674,"data":"contourpy 1.4.0 requires numpy\u003e=2.0, but you have numpy 1.26.4 which is incompatible.\n"}
+,{"stream_name":"stdout","time":220.719550467,"data":"[08:42:27] $ git clone --depth 1 https://github.com/ZhengPeng7/BiRefNet.git /kaggle/working/BiRefNet\n"}
+,{"stream_name":"stderr","time":220.725121818,"data":"Cloning into '/kaggle/working/BiRefNet'...\n"}
+,{"stream_name":"stdout","time":221.411070966,"data":"[08:42:28] repo at /kaggle/working/BiRefNet\n"}
+,{"stream_name":"stdout","time":221.411327444,"data":"[08:42:28] config.py patched: task=General, size=512, batch=2, compile=False\n"}
+,{"stream_name":"stdout","time":221.411694686,"data":"[08:42:28] streaming 500 rows from nobg/P3M-10K (train split)...\n"}
+,{"stream_name":"stderr","time":222.093323517,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":222.094203598,"data":"  File \"/kaggle/src/script.py\", line 147, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094217055,"data":"    from datasets import load_dataset\n"}
+,{"stream_name":"stderr","time":222.094220849,"data":"  File \"/usr/local/lib/python3.13/dist-packages/datasets/__init__.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094224723,"data":"    from .arrow_dataset import Column, Dataset\n"}
+,{"stream_name":"stderr","time":222.09422833,"data":"  File \"/usr/local/lib/python3.13/dist-packages/datasets/arrow_dataset.py\", line 58, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094232281,"data":"    import pandas as pd\n"}
+,{"stream_name":"stderr","time":222.094235631,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/__init__.py\", line 37, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094239537,"data":"    from pandas._config import (\n"}
+,{"stream_name":"stderr","time":222.094242953,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":222.094264319,"data":"    )\n"}
+,{"stream_name":"stderr","time":222.094279504,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/_config/__init__.py\", line 20, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094283696,"data":"    from pandas._config import config\n"}
+,{"stream_name":"stderr","time":222.094287174,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/_config/config.py\", line 68, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094290807,"data":"    from pandas._typing import (\n"}
+,{"stream_name":"stderr","time":222.094294228,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":222.094297939,"data":"    )\n"}
+,{"stream_name":"stderr","time":222.094301373,"data":"  File \"/usr/local/lib/python3.13/dist-packages/pandas/_typing.py\", line 198, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094305903,"data":"    np.random.Generator,\n"}
+,{"stream_name":"stderr","time":222.094309275,"data":"    ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":222.094324892,"data":"  File \"/usr/local/lib/python3.13/dist-packages/numpy/__init__.py\", line 340, in __getattr__\n"}
+,{"stream_name":"stderr","time":222.094328564,"data":"    # These were moved in 1.25 and may be deprecated eventually:\n"}
+,{"stream_name":"stderr","time":222.094332154,"data":"  File \"/usr/local/lib/python3.13/dist-packages/numpy/random/__init__.py\", line 180, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.094336113,"data":"    from . import _pickle\n"}
+,{"stream_name":"stderr","time":222.094339651,"data":"  File \"/usr/local/lib/python3.13/dist-packages/numpy/random/_pickle.py\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":222.09434352,"data":"    from .mtrand import RandomState\n"}
+,{"stream_name":"stderr","time":222.094347158,"data":"  File \"numpy/random/mtrand.pyx\", line 1, in init numpy.random.mtrand\n"}
+,{"stream_name":"stderr","time":222.094362828,"data":"ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject\n"}
+,{"stream_name":"stderr","time":227.540437825,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":227.540471065,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":227.845526082,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":227.845551815,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":228.653727876,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":229.782227115,"data":"[NbConvertApp] Writing 330538 bytes to __results__.html\n"}
+]

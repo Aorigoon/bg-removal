@@ -1,0 +1,71 @@
+# Diffusion LoRA SMOKE — Design A (domain LoRA), klein-base-4B, 50 steps, 100 images.
+# ai-toolkit config. Pin: ostris/ai-toolkit @ 73c84b091dd0f5647fc6a4b59122a2efc1c8147b
+# Plan: FULL_TRAINING_PLAN.md §2.5 (rank 16 / alpha 32, LR 1e-4, batch 1 + accum 4,
+# 512px, bf16, gradient checkpointing, 8-bit Adam).
+# Deviations from the plan (documented, smoke-only):
+#  - EMA OFF: 50 steps is too short for EMA decay 0.99 to be meaningful.
+#  - lr_scheduler cosine WITHOUT warmup: ai-toolkit's cosine path has no warmup
+#    option (warmup exists only for constant_with_warmup/linear). Immaterial at 50 steps.
+#  - max_loss 100: ai-toolkit clips losses above it (built-in guard vs explosion).
+#    The NaN/inf loss guard lives in the Modal wrapper (modal_smoke.py), which
+#    parses the trainer's stdout and kills the run on NaN/inf in the first 10 steps.
+---
+job: extension
+config:
+  name: "bgfill_klein4b_smoke_v1"
+  process:
+    - type: 'sd_trainer'
+      training_folder: "/data/output"
+      device: cuda:0
+      network:
+        type: "lora"
+        linear: 16
+        linear_alpha: 32
+      save:
+        dtype: bf16
+        save_every: 50
+        max_step_saves_to_keep: 2
+      datasets:
+        - folder_path: "/data/smoke_data"
+          caption_ext: "txt"
+          caption_dropout_rate: 0.05
+          shuffle_tokens: false
+          cache_latents_to_disk: true
+          resolution: [512]
+      train:
+        batch_size: 1
+        steps: 50
+        gradient_accumulation_steps: 4
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: "flowmatch"
+        optimizer: "adamw8bit"
+        lr: 1e-4
+        lr_scheduler: "cosine"
+        dtype: bf16
+        disable_sampling: true
+        max_loss: 100
+        ema_config:
+          use_ema: false
+      model:
+        name_or_path: "black-forest-labs/FLUX.2-klein-base-4B"
+        arch: "flux2_klein_4b"
+        quantize: false
+        quantize_te: true
+      sample:
+        sampler: "flowmatch"
+        sample_every: 250
+        sample_start_step: 0
+        width: 512
+        height: 512
+        prompts:
+          - "a woman in a navy suit walking down a street"
+        neg: ""
+        seed: 42
+        walk_seed: true
+        guidance_scale: 1.0
+        sample_steps: 4
+meta:
+  name: "[name]"
+  version: '1.0'
