@@ -1,0 +1,106 @@
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-PdaVSjfOZAp6GrDR38FUWA
+✓ Created objects.
+├── ✓ Uploaded 
+│   /home/hatch/workspace/bg-removal-agentic/finetune/modal_retest_seq.py
+├── ✓ Uploaded config_full.yaml
+└── ✓ Created Function run_retest_seq.
+/usr/local/lib/python3.12/site-packages/huggingface_hub/constants.py:298: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1ALoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  20%|██        | 1/5 [00:00<00:02,  1.36it/s]
+
+[1ALoading weights:   0%|          | 0/398 [00:00<?, ?it/s][A
+
+[1ALoading weights:   6%|▌         | 22/398 [00:00<00:01, 209.89it/s][A
+
+[1A
+[1ALoading weights:  15%|█▌        | 60/398 [00:00<00:01, 296.21it/s][A
+
+[1A
+[1ALoading weights:  23%|██▎       | 90/398 [00:00<00:01, 216.49it/s][A
+
+[1A
+[1ALoading weights:  29%|██▊       | 114/398 [00:00<00:01, 190.18it/s][A
+
+[1A
+[1ALoading weights:  35%|███▍      | 138/398 [00:00<00:01, 202.92it/s][A
+
+[1ALoading weights:  40%|████      | 160/398 [00:00<00:01, 193.94it/s][A
+
+[1A
+[1ALoading weights:  45%|████▌     | 181/398 [00:00<00:01, 183.00it/s][A
+
+[1ALoading weights:  50%|█████     | 200/398 [00:01<00:01, 162.07it/s][A
+
+[1A
+[1ALoading weights:  59%|█████▉    | 235/398 [00:01<00:00, 208.47it/s][A
+
+[1A
+[1ALoading weights:  65%|██████▍   | 258/398 [00:01<00:00, 214.04it/s][A
+
+[1ALoading weights:  71%|███████   | 283/398 [00:01<00:00, 211.99it/s][A
+
+[1A
+[1ALoading weights:  77%|███████▋  | 306/398 [00:01<00:00, 136.68it/s][A
+
+[1ALoading weights:  83%|████████▎ | 329/398 [00:01<00:00, 150.48it/s][A
+
+[1ALoading weights:  92%|█████████▏| 367/398 [00:01<00:00, 177.14it/s][A
+[1ALoading weights: 100%|██████████| 398/398 [00:02<00:00, 195.05it/s]
+
+[1ALoading pipeline components...:  40%|████      | 2/5 [00:05<00:09,  3.19s/it]
+[1ALoading pipeline components...:  60%|██████    | 3/5 [00:06<00:04,  2.00s/it]
+[1ALoading pipeline components...:  80%|████████  | 4/5 [00:09<00:02,  2.53s/it]
+[1ALoading pipeline components...: 100%|██████████| 5/5 [00:09<00:00,  1.92s/it]
+[08:01:15] note: enable_vae_slicing unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_slicing')
+[08:01:15] note: enable_vae_tiling unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_tiling')
+[08:01:15] pipeline loaded in 9.8s (sequential (forced))
+[08:01:15] retest 1: 05 handbag, PLAIN SAM mask (bag body only)
+[08:01:15] 05 image 816x1024, plain-mask hole 12200 px (1.46%)
+
+[1A  0%|          | 0/4 [00:00<?, ?it/s]
+[1A 25%|██▌       | 1/4 [00:03<00:09,  3.18s/it]
+[1A 50%|█████     | 2/4 [00:04<00:04,  2.10s/it]
+[1A 75%|███████▌  | 3/4 [00:05<00:01,  1.70s/it]
+[1A100%|██████████| 4/4 [00:06<00:00,  1.51s/it]
+[1A100%|██████████| 4/4 [00:06<00:00,  1.74s/it]
+[08:01:28] fill 05_plain_base: 12.2s
+[08:01:28] adapter loaded in 0.4s
+
+[1A  0%|          | 0/4 [00:00<?, ?it/s]
+[1A 25%|██▌       | 1/4 [00:01<00:04,  1.57s/it]
+[1A 50%|█████     | 2/4 [00:03<00:03,  1.55s/it]
+[1A 75%|███████▌  | 3/4 [00:04<00:01,  1.59s/it]
+[1A100%|██████████| 4/4 [00:06<00:00,  1.58s/it]
+[1A100%|██████████| 4/4 [00:06<00:00,  1.58s/it]
+[08:01:36] fill 05_plain_lora: 7.9s
+[08:01:37] 05 plain-mask metrics: {'hole_px': 12200, 'fill_base_s': 12.2, 'fill_lora_s': 7.9, 'mean_abs_diff_inside_hole': {'orig_vs_base': 20.914, 'orig_vs_lora': 21.999, 'base_vs_lora': 2.127}, 'mean_abs_diff_outside_hole': {'orig_vs_base': 0.011}}
+[08:01:37] eye cases SKIPPED in this run (05 only)
+[08:01:39] volume committed; retest complete
+{
+  "offload": "sequential (forced)",
+  "adapter": "/data/output/bgfill_klein4b_full_v1/bgfill_klein4b_full_v1.safetensors",
+  "case_05_plain": {
+    "hole_px": 12200,
+    "fill_base_s": 12.2,
+    "fill_lora_s": 7.9,
+    "mean_abs_diff_inside_hole": {
+      "orig_vs_base": 20.914,
+      "orig_vs_lora": 21.999,
+      "base_vs_lora": 2.127
+    },
+    "mean_abs_diff_outside_hole": {
+      "orig_vs_base": 0.011
+    }
+  },
+  "peak_vram_gb_eval": 1.04,
+  "status": "ok"
+}
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-PdaVSjfOZAp6GrDR38FUWA

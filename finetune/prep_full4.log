@@ -1,0 +1,25 @@
+[05:55:22] full_data staged: 1000 jpg + 1000 txt (expected 1000+1000)
+[05:55:22] eval_images already present (55 jpg) — skipping fetch
+[05:55:22] heldout captions already present (60) — skipping BLIP
+patched SAM Attention.forward (chunked, exact)
+[05:56:09] SAM chunked-attention patch applied (low-memory embed)
+[05:56:24] SAM vit-b loaded
+[05:56:24] 05 fixed DETAIL mask already present: 15912 px (1.90%) — reusing
+[05:56:24] eye eye_01_person: mask already present (573096 px) — reusing
+[05:56:24] eye eye_02_portrait: mask already present (349800 px) — reusing
+[05:56:24] eye eye_03_perfume: mask already present (67744 px) — reusing
+[05:56:25] eye eye_04_dog: mask already present (307246 px) — reusing
+[05:56:25] eye eye_05_person: mask already present (99354 px) — reusing
+[05:56:25] eye eye_pic_00: mask already present (67126 px) — reusing
+[05:56:25] eye eye_pic_01: mask already present (77294 px) — reusing
+[05:56:25] eye eye_pic_02: mask already present (95077 px) — reusing
+[05:56:25] eye eye_pic_03: mask already present (97028 px) — reusing
+[05:56:25] eye eye_pic_04: mask already present (102659 px) — reusing
+[06:03:17] synth 10/50 done
+[06:09:48] synth 20/50 done
+[06:16:43] synth 30/50 done
+[06:21:25] synth 40/50 done
+[06:27:32] synth 50/50 done
+[06:27:32] eval_manifest written: 10 eye + 50 synth cases
+[06:27:33] PREP DONE in 32.2 min
+EXIT=0

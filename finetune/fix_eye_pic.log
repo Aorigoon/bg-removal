@@ -1,0 +1,7 @@
+patched SAM Attention.forward (chunked, exact)
+[fix] SAM chunked-attention patch applied
+[fix] SAM vit-b loaded
+[fix] eye_pic_00: click (220,300) -> mask 37798 px (14.4%)
+[fix] eye_pic_02: click (310,240) -> mask 63828 px (24.3%)
+[fix] manifest updated
+EXIT=0

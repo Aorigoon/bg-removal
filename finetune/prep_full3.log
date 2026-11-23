@@ -1,0 +1,16 @@
+[05:51:17] full_data staged: 1000 jpg + 1000 txt (expected 1000+1000)
+[05:51:17] eval_images already present (55 jpg) — skipping fetch
+[05:51:17] heldout captions already present (60) — skipping BLIP
+[05:52:17] SAM vit-b loaded
+[05:52:17] 05 fixed DETAIL mask already present: 15912 px (1.90%) — reusing
+[05:52:18] eye eye_01_person: mask already present (573096 px) — reusing
+[05:52:18] eye eye_02_portrait: mask already present (349800 px) — reusing
+[05:52:18] eye eye_03_perfume: mask already present (67744 px) — reusing
+[05:52:19] eye eye_04_dog: mask already present (307246 px) — reusing
+[05:52:19] eye eye_05_person: mask already present (99354 px) — reusing
+[05:52:19] eye eye_pic_00: mask already present (67126 px) — reusing
+[05:52:19] eye eye_pic_01: mask already present (77294 px) — reusing
+[05:52:19] eye eye_pic_02: mask already present (95077 px) — reusing
+[05:52:19] eye eye_pic_03: mask already present (97028 px) — reusing
+[05:52:19] eye eye_pic_04: mask already present (102659 px) — reusing
+EXIT=137

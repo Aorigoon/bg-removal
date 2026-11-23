@@ -1,0 +1,27 @@
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-PH9f5YMroUOwq9wMVolt6j
+✓ Created objects.
+├── ✓ Uploaded config_full.yaml
+├── ✓ Uploaded /home/hatch/workspace/bg-removal-agentic/finetune/modal_full.py
+└── ✓ Created Function run_full.
+[06:38:30] Phase 1: ai-toolkit training, 2000 steps, klein-base-4B, 1000 images
+[06:39:22] training done rc=1 wall=52.4s peak_vram=12.15GB loss_lines=0 guard=None
+[06:39:22] note: no step-1000 adapter found (mid-training compare skipped)
+[06:39:23] volume committed after training
+{
+  "ai_toolkit_pin": "73c84b091dd0f5647fc6a4b59122a2efc1c8147b",
+  "design": "A (domain LoRA, image+caption)",
+  "status": "train_failed",
+  "run": "bgfill_klein4b_full_v1",
+  "train_returncode": 1,
+  "train_wall_s": 52.4,
+  "peak_vram_mb_train": 12443,
+  "peak_vram_gb_train": 12.15,
+  "loss_guard_tripped": null,
+  "loss_lines_parsed": 0,
+  "adapters_found": []
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-PH9f5YMroUOwq9wMVolt6j
+EXIT=0
