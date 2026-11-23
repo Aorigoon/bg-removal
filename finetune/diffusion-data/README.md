@@ -7,10 +7,10 @@ mask-conditioned inpainting LoRA.
 
 ## Status
 
-- **Complete triples: 111 / 1000**
-- By source: {'p3m': 59, 'uns': 52}
-- By mask type: {'sam_detail': 39, 'random': 50, 'sam': 22}
-- Images present: 1000, masks present: 584, captions present: 111
+- **Complete triples: 1000 / 1000**
+- By source: {'p3m': 500, 'uns': 500}
+- By mask type: {'sam_detail': 231, 'random': 500, 'sam': 266, 'random_fallback': 3}
+- Images present: 1000, masks present: 1000, captions present: 1000
 
 ## Layout
 

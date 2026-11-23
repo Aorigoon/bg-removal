@@ -1,0 +1,42 @@
+[07:55:48] full-GPU fill path OK (probe fill succeeded)
+[07:55:48] note: enable_vae_slicing unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_slicing')
+[07:55:48] note: enable_vae_tiling unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_tiling')
+[07:55:48] pipeline loaded in 14.8s (none (full GPU))
+[07:55:48] retest 1: 05 handbag, PLAIN SAM mask (bag body only)
+[07:55:48] 05 image 816x1024, plain-mask hole 12200 px (1.46%)
+[07:55:50] fill 05_plain_base: 1.6s
+[07:55:50] adapter loaded in 0.8s
+[07:55:52] fill 05_plain_lora: 1.9s
+[07:55:53] 05 plain-mask metrics: {'hole_px': 12200, 'fill_base_s': 1.6, 'fill_lora_s': 1.9, 'mean_abs_diff_inside_hole': {'orig_vs_base': 20.914, 'orig_vs_lora': 21.999, 'base_vs_lora': 2.127}, 'mean_abs_diff_outside_hole': {'orig_vs_base': 0.011}}
+[07:55:53] retest 2: 10 eye cases with object-free prompts
+[07:55:56] fill eye_01_person_base: 1.9s
+[07:55:58] fill eye_01_person_lora: 2.3s
+[07:55:59] eye eye_01_person done (base-vs-lora inside hole 0.859)
+[07:56:00] fill eye_02_portrait_base: 1.5s
+[07:56:02] fill eye_02_portrait_lora: 1.7s
+[07:56:03] eye eye_02_portrait done (base-vs-lora inside hole 0.188)
+[07:56:05] fill eye_03_perfume_base: 1.6s
+[07:56:07] fill eye_03_perfume_lora: 2.0s
+[07:56:07] eye eye_03_perfume done (base-vs-lora inside hole 1.116)
+[07:56:09] fill eye_04_dog_base: 1.9s
+[07:56:11] fill eye_04_dog_lora: 2.2s
+[07:56:12] eye eye_04_dog done (base-vs-lora inside hole 1.344)
+[07:56:13] fill eye_05_person_base: 1.2s
+[07:56:15] fill eye_05_person_lora: 1.4s
+[07:56:15] eye eye_05_person done (base-vs-lora inside hole 4.489)
+[07:56:17] fill eye_pic_00_base: 1.8s
+[07:56:20] fill eye_pic_00_lora: 2.1s
+[07:56:20] eye eye_pic_00 done (base-vs-lora inside hole 1.237)
+[07:56:21] fill eye_pic_01_base: 1.4s
+[07:56:23] fill eye_pic_01_lora: 1.6s
+[07:56:23] eye eye_pic_01 done (base-vs-lora inside hole 1.167)
+[07:56:25] fill eye_pic_02_base: 1.9s
+[07:56:28] fill eye_pic_02_lora: 2.3s
+[07:56:28] eye eye_pic_02 done (base-vs-lora inside hole 2.387)
+[07:56:29] fill eye_pic_03_base: 1.3s
+[07:56:31] fill eye_pic_03_lora: 1.5s
+[07:56:31] eye eye_pic_03 done (base-vs-lora inside hole 3.291)
+[07:56:33] fill eye_pic_04_base: 1.9s
+[07:56:35] fill eye_pic_04_lora: 2.3s
+[07:56:36] eye eye_pic_04 done (base-vs-lora inside hole 1.46)
+[07:56:38] volume committed; retest complete

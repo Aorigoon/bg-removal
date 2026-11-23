@@ -1,0 +1,7 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-Dc0t6kQKOlRbIPqdYVht5C
+✓ Created objects.
+├── ✓ Uploaded 
+│   /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py
+└── ✓ Created Function run_designb.

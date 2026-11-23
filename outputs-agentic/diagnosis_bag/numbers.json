@@ -1,0 +1,34 @@
+{
+  "click": [
+    300,
+    530
+  ],
+  "image": [
+    816,
+    1024
+  ],
+  "sam_scores": [
+    0.598,
+    0.854,
+    0.864
+  ],
+  "sam_areas": [
+    25917,
+    14450,
+    12200
+  ],
+  "used_mask_area": 12285,
+  "used_mask_bbox": [
+    263,
+    424,
+    371,
+    608
+  ],
+  "hand_box_inside_mask_frac": 0.053,
+  "forearm_box_inside_mask_frac": 0.194,
+  "strap_points_inside_mask": "4/12",
+  "ring_outside_hole_mean_diff": 2.896,
+  "hole_interior_mean_diff": 57.1,
+  "hole_grad_energy_filled": 106.1,
+  "hole_grad_energy_original": 76.1
+}

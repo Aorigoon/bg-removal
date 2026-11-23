@@ -1,0 +1,20 @@
+{
+  "objects": [
+    {
+      "id": 1,
+      "name": "person",
+      "click": [
+        600,
+        800
+      ],
+      "bbox": [
+        97,
+        84,
+        957,
+        1000
+      ],
+      "status": "done",
+      "attempts": 1
+    }
+  ]
+}

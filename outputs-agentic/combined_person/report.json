@@ -1,0 +1,39 @@
+{
+  "removed": [
+    {
+      "name": "person",
+      "click": [
+        440,
+        400
+      ],
+      "bbox": [
+        240,
+        192,
+        535,
+        966
+      ],
+      "coverage": 0.1189,
+      "verified": true,
+      "fill": "migan",
+      "fill_report": {
+        "tried": [
+          "migan"
+        ],
+        "checks": {
+          "migan": {
+            "ring_damage": 0.0,
+            "flat_ratio": 1.001,
+            "seam": 0.0,
+            "penalty": 0.0,
+            "ok": true
+          }
+        },
+        "kept": "migan",
+        "reason": "migan passed the check"
+      }
+    }
+  ],
+  "detail": true,
+  "fill": "verified",
+  "all_verified": true
+}

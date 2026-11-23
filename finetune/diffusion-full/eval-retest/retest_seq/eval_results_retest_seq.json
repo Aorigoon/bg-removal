@@ -1,0 +1,19 @@
+{
+  "offload": "sequential (forced)",
+  "adapter": "/data/output/bgfill_klein4b_full_v1/bgfill_klein4b_full_v1.safetensors",
+  "case_05_plain": {
+    "hole_px": 12200,
+    "fill_base_s": 12.2,
+    "fill_lora_s": 7.9,
+    "mean_abs_diff_inside_hole": {
+      "orig_vs_base": 20.914,
+      "orig_vs_lora": 21.999,
+      "base_vs_lora": 2.127
+    },
+    "mean_abs_diff_outside_hole": {
+      "orig_vs_base": 0.011
+    }
+  },
+  "peak_vram_gb_eval": 1.04,
+  "status": "ok"
+}

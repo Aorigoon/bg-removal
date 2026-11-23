@@ -1,0 +1,45 @@
+{
+  "look": {
+    "width": 1024,
+    "height": 1024,
+    "fg_coverage": 0.6168327331542969,
+    "n_regions": 1,
+    "largest_bbox": [
+      145,
+      27,
+      1024,
+      1024
+    ],
+    "regions": [
+      {
+        "bbox": [
+          145,
+          27,
+          1024,
+          1024
+        ],
+        "area": 646796
+      }
+    ]
+  },
+  "removed": [],
+  "problems": [
+    {
+      "kind": "leftover",
+      "tile": [
+        512,
+        0,
+        768,
+        256
+      ],
+      "bbox": [
+        729,
+        56,
+        730,
+        57
+      ],
+      "score": 0.002
+    }
+  ],
+  "all_verified": true
+}

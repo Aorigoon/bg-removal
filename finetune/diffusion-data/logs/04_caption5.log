@@ -1,0 +1,31 @@
+[00:10:10] loading BLIP...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:  75%|███████▌  | 355/473 [00:00<00:00, 3547.36it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4191.65it/s]
+[00:11:15] BLIP loaded.
+[00:21:16]   captions 503/1000 (10.0m)
+[00:33:07]   captions 583/1000 (21.9m)
+[00:44:24]   captions 663/1000 (33.1m)
+[00:55:13]   captions 743/1000 (44.0m)
+[01:05:58]   captions 823/1000 (54.7m)
+[01:16:45]   captions 903/1000 (65.5m)
+[01:28:23]   captions 983/1000 (77.1m)
+[01:33:14]   captions 1033/1000 (82.0m)
+[01:36:48]   captions 1047/1000 (85.5m)
+[01:39:06]   captions 1053/1000 (87.8m)
+[01:41:58]   captions 1057/1000 (90.7m)
+[01:44:06]   captions 1061/1000 (92.8m)
+[01:45:32]   captions 1064/1000 (94.3m)
+[01:47:04]   captions 1066/1000 (95.8m)
+[01:49:35]   captions 1069/1000 (98.3m)
+[01:51:44]   captions 1073/1000 (100.5m)
+[01:52:54]   captions 1076/1000 (101.6m)
+[01:54:14]   captions 1078/1000 (103.0m)
+[01:55:37]   captions 1080/1000 (104.4m)
+[01:58:22]   captions 1083/1000 (107.1m)
+[02:00:41]   captions 1087/1000 (109.4m)
+[02:02:03]   captions 1090/1000 (110.8m)
+[02:03:30]   captions 1093/1000 (112.2m)
+[02:04:44]   captions 1096/1000 (113.5m)
+[02:06:01]   captions 1098/1000 (114.8m)
+[02:07:29]   captions 1100/1000 (116.2m)
+[02:09:23]   captions 1103/1000 (118.1m)

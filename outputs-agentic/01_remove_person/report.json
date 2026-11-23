@@ -1,0 +1,21 @@
+{
+  "removed": [
+    {
+      "name": "person",
+      "click": [
+        600,
+        800
+      ],
+      "bbox": [
+        97,
+        84,
+        957,
+        1000
+      ],
+      "coverage": 0.5727,
+      "verified": true
+    }
+  ],
+  "fill": "migan",
+  "all_verified": true
+}

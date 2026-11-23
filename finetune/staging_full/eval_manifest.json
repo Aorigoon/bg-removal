@@ -1,0 +1,492 @@
+{
+  "test_case_full": {
+    "image": "05_person_street.jpg",
+    "mask_px": 15912,
+    "mask_frac": 0.019,
+    "prompt": "a woman walking down a sidewalk in a city"
+  },
+  "eval_eye": [
+    {
+      "name": "eye_01_person",
+      "source": "01_hair_light_bg.jpg",
+      "mask_type": "sam_detail",
+      "mask_px": 573096,
+      "mask_frac": 0.5731,
+      "prompt": "a woman with long hair standing in front of a wall"
+    },
+    {
+      "name": "eye_02_portrait",
+      "source": "02_portrait_dark_bg.jpg",
+      "mask_type": "sam_detail",
+      "mask_px": 349800,
+      "mask_frac": 0.3336,
+      "prompt": "a woman with long hair looking down at her phone"
+    },
+    {
+      "name": "eye_03_perfume",
+      "source": "03_product_perfume.jpg",
+      "mask_type": "sam_detail",
+      "mask_px": 67744,
+      "mask_frac": 0.098,
+      "prompt": "chan chan chan chan chan chan chan chan chan chan chan chan chan chan chan chan chan chan chan chan chan"
+    },
+    {
+      "name": "eye_04_dog",
+      "source": "04_animal_dog_fur.jpg",
+      "mask_type": "sam_detail",
+      "mask_px": 307246,
+      "mask_frac": 0.3028,
+      "prompt": "a black dog with a long tongue and a pink tongue"
+    },
+    {
+      "name": "eye_05_person",
+      "source": "05_person_street.jpg",
+      "mask_type": "sam_detail",
+      "mask_px": 99354,
+      "mask_frac": 0.1189,
+      "prompt": "a woman walking down a sidewalk in a city"
+    },
+    {
+      "name": "eye_pic_00",
+      "source": "eye_pic_00.jpg",
+      "mask_type": "sam_detail_manual_click",
+      "mask_px": 37798,
+      "mask_frac": 0.1442,
+      "prompt": "a woman in a canoe paddling on a lake"
+    },
+    {
+      "name": "eye_pic_01",
+      "source": "eye_pic_01.jpg",
+      "mask_type": "sam",
+      "mask_px": 77294,
+      "mask_frac": 0.2949,
+      "prompt": "a mountain range with snow capped peaks"
+    },
+    {
+      "name": "eye_pic_02",
+      "source": "eye_pic_02.jpg",
+      "mask_type": "sam_detail_manual_click",
+      "mask_px": 63828,
+      "mask_frac": 0.2435,
+      "prompt": "a bunch of old cameras"
+    },
+    {
+      "name": "eye_pic_03",
+      "source": "eye_pic_03.jpg",
+      "mask_type": "sam",
+      "mask_px": 97028,
+      "mask_frac": 0.3701,
+      "prompt": "a close up of a metal plate with a blur of buildings in the background"
+    },
+    {
+      "name": "eye_pic_04",
+      "source": "eye_pic_04.jpg",
+      "mask_type": "sam",
+      "mask_px": 102659,
+      "mask_frac": 0.3916,
+      "prompt": "a road with a tunnel in the middle"
+    }
+  ],
+  "eval_synth": [
+    {
+      "name": "synth_pic_00",
+      "source": "synth_pic_00.jpg",
+      "mask_type": "random_fallback",
+      "mask_px": 24891,
+      "mask_frac": 0.095,
+      "prompt": "a forest with trees and rocks in the fore"
+    },
+    {
+      "name": "synth_pic_01",
+      "source": "synth_pic_01.jpg",
+      "mask_type": "random",
+      "mask_px": 54247,
+      "mask_frac": 0.2069,
+      "prompt": "a canoe on the water"
+    },
+    {
+      "name": "synth_pic_02",
+      "source": "synth_pic_02.jpg",
+      "mask_type": "random",
+      "mask_px": 79875,
+      "mask_frac": 0.3047,
+      "prompt": "a desktop computer, mouse, keyboard, mouse pad, mouse pad, mouse pad, mouse pad, mouse pad, mouse pad, mouse pad"
+    },
+    {
+      "name": "synth_pic_03",
+      "source": "synth_pic_03.jpg",
+      "mask_type": "random",
+      "mask_px": 43382,
+      "mask_frac": 0.1655,
+      "prompt": "a black and white photo of the sun shining through clouds"
+    },
+    {
+      "name": "synth_pic_04",
+      "source": "synth_pic_04.jpg",
+      "mask_type": "random",
+      "mask_px": 84662,
+      "mask_frac": 0.323,
+      "prompt": "a field with a barn in the background"
+    },
+    {
+      "name": "synth_pic_05",
+      "source": "synth_pic_05.jpg",
+      "mask_type": "sam",
+      "mask_px": 29710,
+      "mask_frac": 0.1133,
+      "prompt": "the milky over the mountains"
+    },
+    {
+      "name": "synth_pic_06",
+      "source": "synth_pic_06.jpg",
+      "mask_type": "random",
+      "mask_px": 39811,
+      "mask_frac": 0.1519,
+      "prompt": "a barn at night"
+    },
+    {
+      "name": "synth_pic_07",
+      "source": "synth_pic_07.jpg",
+      "mask_type": "random",
+      "mask_px": 36161,
+      "mask_frac": 0.1379,
+      "prompt": "palm trees on the beach"
+    },
+    {
+      "name": "synth_pic_08",
+      "source": "synth_pic_08.jpg",
+      "mask_type": "random",
+      "mask_px": 56783,
+      "mask_frac": 0.2166,
+      "prompt": "a moose is standing in the water near a stream"
+    },
+    {
+      "name": "synth_pic_09",
+      "source": "synth_pic_09.jpg",
+      "mask_type": "random",
+      "mask_px": 57130,
+      "mask_frac": 0.2179,
+      "prompt": "a bird flying over the ocean with its wings spread"
+    },
+    {
+      "name": "synth_pic_10",
+      "source": "synth_pic_10.jpg",
+      "mask_type": "sam",
+      "mask_px": 25291,
+      "mask_frac": 0.0965,
+      "prompt": "a field with rows of crops"
+    },
+    {
+      "name": "synth_pic_11",
+      "source": "synth_pic_11.jpg",
+      "mask_type": "random",
+      "mask_px": 48734,
+      "mask_frac": 0.1859,
+      "prompt": "a person standing on a hill looking at the fog"
+    },
+    {
+      "name": "synth_pic_12",
+      "source": "synth_pic_12.jpg",
+      "mask_type": "random",
+      "mask_px": 63264,
+      "mask_frac": 0.2413,
+      "prompt": "shells on the beach"
+    },
+    {
+      "name": "synth_pic_13",
+      "source": "synth_pic_13.jpg",
+      "mask_type": "random",
+      "mask_px": 77679,
+      "mask_frac": 0.2963,
+      "prompt": "a small boat floating in the ocean"
+    },
+    {
+      "name": "synth_pic_14",
+      "source": "synth_pic_14.jpg",
+      "mask_type": "random",
+      "mask_px": 64448,
+      "mask_frac": 0.2458,
+      "prompt": "a river with rocks and trees in the background"
+    },
+    {
+      "name": "synth_pic_15",
+      "source": "synth_pic_15.jpg",
+      "mask_type": "sam",
+      "mask_px": 58592,
+      "mask_frac": 0.2235,
+      "prompt": "a person ' s feet in the grass"
+    },
+    {
+      "name": "synth_pic_16",
+      "source": "synth_pic_16.jpg",
+      "mask_type": "random",
+      "mask_px": 80030,
+      "mask_frac": 0.3053,
+      "prompt": "a road with snow on it and a yellow sign"
+    },
+    {
+      "name": "synth_pic_17",
+      "source": "synth_pic_17.jpg",
+      "mask_type": "random",
+      "mask_px": 78026,
+      "mask_frac": 0.2976,
+      "prompt": "a lake with trees and fog in the background"
+    },
+    {
+      "name": "synth_pic_18",
+      "source": "synth_pic_18.jpg",
+      "mask_type": "random",
+      "mask_px": 39915,
+      "mask_frac": 0.1523,
+      "prompt": "a hot air balloon is flying in the sky"
+    },
+    {
+      "name": "synth_pic_19",
+      "source": "synth_pic_19.jpg",
+      "mask_type": "random",
+      "mask_px": 38447,
+      "mask_frac": 0.1467,
+      "prompt": "a mushroom sitting on top of a moss covered ground"
+    },
+    {
+      "name": "synth_pic_20",
+      "source": "synth_pic_20.jpg",
+      "mask_type": "sam",
+      "mask_px": 96902,
+      "mask_frac": 0.3697,
+      "prompt": "a train track with a blue sky in the background"
+    },
+    {
+      "name": "synth_pic_21",
+      "source": "synth_pic_21.jpg",
+      "mask_type": "random",
+      "mask_px": 38567,
+      "mask_frac": 0.1471,
+      "prompt": "a boat is sailing in the water near a rocky cliff"
+    },
+    {
+      "name": "synth_pic_22",
+      "source": "synth_pic_22.jpg",
+      "mask_type": "random",
+      "mask_px": 87736,
+      "mask_frac": 0.3347,
+      "prompt": "a woman riding a bike on the road"
+    },
+    {
+      "name": "synth_pic_23",
+      "source": "synth_pic_23.jpg",
+      "mask_type": "random",
+      "mask_px": 70451,
+      "mask_frac": 0.2687,
+      "prompt": "a fireworks is lit up the sky above a city"
+    },
+    {
+      "name": "synth_pic_24",
+      "source": "synth_pic_24.jpg",
+      "mask_type": "random",
+      "mask_px": 39997,
+      "mask_frac": 0.1526,
+      "prompt": "a small dog wrapped in a blanket on a bed"
+    },
+    {
+      "name": "synth_pic_25",
+      "source": "synth_pic_25.jpg",
+      "mask_type": "sam",
+      "mask_px": 73265,
+      "mask_frac": 0.2795,
+      "prompt": "a man driving a car with a view of the countryside"
+    },
+    {
+      "name": "synth_pic_26",
+      "source": "synth_pic_26.jpg",
+      "mask_type": "random",
+      "mask_px": 56545,
+      "mask_frac": 0.2157,
+      "prompt": "a man walking down the sidewalk with his shoes on"
+    },
+    {
+      "name": "synth_pic_27",
+      "source": "synth_pic_27.jpg",
+      "mask_type": "random",
+      "mask_px": 30623,
+      "mask_frac": 0.1168,
+      "prompt": "a field with trees and mountains in the background"
+    },
+    {
+      "name": "synth_pic_28",
+      "source": "synth_pic_28.jpg",
+      "mask_type": "random",
+      "mask_px": 36411,
+      "mask_frac": 0.1389,
+      "prompt": "a person standing on the beach looking at the ocean"
+    },
+    {
+      "name": "synth_pic_29",
+      "source": "synth_pic_29.jpg",
+      "mask_type": "random",
+      "mask_px": 28126,
+      "mask_frac": 0.1073,
+      "prompt": "a beach with a sandy shoreline and a sandy shoreline"
+    },
+    {
+      "name": "synth_pic_30",
+      "source": "synth_pic_30.jpg",
+      "mask_type": "sam",
+      "mask_px": 91792,
+      "mask_frac": 0.3502,
+      "prompt": "a train car with snow on the windows"
+    },
+    {
+      "name": "synth_pic_31",
+      "source": "synth_pic_31.jpg",
+      "mask_type": "random",
+      "mask_px": 61030,
+      "mask_frac": 0.2328,
+      "prompt": "a wave crashes on rocks at the beach"
+    },
+    {
+      "name": "synth_pic_32",
+      "source": "synth_pic_32.jpg",
+      "mask_type": "random",
+      "mask_px": 52505,
+      "mask_frac": 0.2003,
+      "prompt": "a person sitting on a bench overlooking the water"
+    },
+    {
+      "name": "synth_pic_33",
+      "source": "synth_pic_33.jpg",
+      "mask_type": "random",
+      "mask_px": 51835,
+      "mask_frac": 0.1977,
+      "prompt": "a cup of coffee on a table"
+    },
+    {
+      "name": "synth_pic_34",
+      "source": "synth_pic_34.jpg",
+      "mask_type": "random",
+      "mask_px": 40319,
+      "mask_frac": 0.1538,
+      "prompt": "a beach with waves crashing on the sand"
+    },
+    {
+      "name": "synth_pic_35",
+      "source": "synth_pic_35.jpg",
+      "mask_type": "sam",
+      "mask_px": 91028,
+      "mask_frac": 0.3472,
+      "prompt": "a field with a dirt road in the middle"
+    },
+    {
+      "name": "synth_pic_36",
+      "source": "synth_pic_36.jpg",
+      "mask_type": "random",
+      "mask_px": 36545,
+      "mask_frac": 0.1394,
+      "prompt": "a man sitting in the grass with his dog"
+    },
+    {
+      "name": "synth_pic_37",
+      "source": "synth_pic_37.jpg",
+      "mask_type": "random",
+      "mask_px": 44051,
+      "mask_frac": 0.168,
+      "prompt": "a woman holding a camera"
+    },
+    {
+      "name": "synth_pic_38",
+      "source": "synth_pic_38.jpg",
+      "mask_type": "random",
+      "mask_px": 95538,
+      "mask_frac": 0.3644,
+      "prompt": "a woman standing in front of a fire"
+    },
+    {
+      "name": "synth_pic_39",
+      "source": "synth_pic_39.jpg",
+      "mask_type": "random",
+      "mask_px": 57399,
+      "mask_frac": 0.219,
+      "prompt": "a coffee mug with a red and white design on it"
+    },
+    {
+      "name": "synth_pic_40",
+      "source": "synth_pic_40.jpg",
+      "mask_type": "sam",
+      "mask_px": 77603,
+      "mask_frac": 0.296,
+      "prompt": "a rocky beach at sunset with a pink sky"
+    },
+    {
+      "name": "synth_pic_41",
+      "source": "synth_pic_41.jpg",
+      "mask_type": "random",
+      "mask_px": 55712,
+      "mask_frac": 0.2125,
+      "prompt": "a close up of a green plant"
+    },
+    {
+      "name": "synth_pic_42",
+      "source": "synth_pic_42.jpg",
+      "mask_type": "random",
+      "mask_px": 94441,
+      "mask_frac": 0.3603,
+      "prompt": "dead trees in the flinders valley"
+    },
+    {
+      "name": "synth_pic_43",
+      "source": "synth_pic_43.jpg",
+      "mask_type": "random",
+      "mask_px": 92935,
+      "mask_frac": 0.3545,
+      "prompt": "a group of fish swimming in the water"
+    },
+    {
+      "name": "synth_pic_44",
+      "source": "synth_pic_44.jpg",
+      "mask_type": "random",
+      "mask_px": 25211,
+      "mask_frac": 0.0962,
+      "prompt": "a busy street with cars and buildings"
+    },
+    {
+      "name": "synth_pic_45",
+      "source": "synth_pic_45.jpg",
+      "mask_type": "sam",
+      "mask_px": 57414,
+      "mask_frac": 0.219,
+      "prompt": "a dirt road in the middle of a field"
+    },
+    {
+      "name": "synth_pic_46",
+      "source": "synth_pic_46.jpg",
+      "mask_type": "random",
+      "mask_px": 86451,
+      "mask_frac": 0.3298,
+      "prompt": "a scenic view of the columbia river and the columbia mountains"
+    },
+    {
+      "name": "synth_pic_47",
+      "source": "synth_pic_47.jpg",
+      "mask_type": "random",
+      "mask_px": 34547,
+      "mask_frac": 0.1318,
+      "prompt": "a street at night with a bicycle parked on the side"
+    },
+    {
+      "name": "synth_pic_48",
+      "source": "synth_pic_48.jpg",
+      "mask_type": "random",
+      "mask_px": 84385,
+      "mask_frac": 0.3219,
+      "prompt": "a church with a steeple and a steeple in the background"
+    },
+    {
+      "name": "synth_pic_49",
+      "source": "synth_pic_49.jpg",
+      "mask_type": "random",
+      "mask_px": 91080,
+      "mask_frac": 0.3474,
+      "prompt": "a road with trees on both sides"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-fpxwrddCvBQKP2XklTbw1Q
+✓ Created objects.
+├── ✓ Uploaded 
+│   /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py
+└── ✓ Created Function run_designb.
+/usr/local/lib/python3.12/site-packages/huggingface_hub/constants.py:298: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+[12:24:47] mode=full: 1000 training triples from manifest (1000 total)
+[12:24:47] Phase 0: pre-encode — 1000/1000 already cached
+[12:24:47] Phase 0 done: cache already complete (1000/1000), skipped
+[12:24:47] Phase 1: train 2000 steps on 1000 triples (batch 1 + accum 4, LR 1e-4 cosine + 100 warmup, EMA 0.99, masked-region-only loss)
+/usr/local/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[12:24:53] resume: loading checkpoint 1000 from /data/output/designb/bgfill_klein4b_designb_v1/checkpoint-1000/pytorch_lora_weights.safetensors
+[12:24:53] resume: loaded 0/120 LoRA tensors (unexpected 120)
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_designb.py", line 342, in run_designb
+    assert n_loaded == len(mapped) and not res.unexpected_keys, \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: resume adapter did not load cleanly — unexpected keys: ['transformer_blocks.0.attn.to_q.lora_A.weight', 'transformer_blocks.0.attn.to_q.lora_B.weight', 'transformer_blocks.0.attn.to_k.lora_A.weight', 'transformer_blocks.0.attn.to_k.lora_B.weight', 'transformer_blocks.0.attn.to_v.lora_A.weight']
+Runner terminated.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py:876 in    │
+│ main                                                                         │
+│                                                                              │
+│   875 def main(mode: str = "smoke", resume_step: int = 0):                   │
+│ ❱ 876 │   result = run_designb.remote(mode, resume_step)                     │
+│   877 │   print(json.dumps(result, indent=2))                                │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_object.py:49 in wrapped                                    │
+│                                                                              │
+│    48 │   │   await self.hydrate()                                           │
+│ ❱  49 │   │   return await method(self, *args, **kwargs)                     │
+│    50                                                                        │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:2115 in remote                                │
+│                                                                              │
+│   2114 │   │                                                                 │
+│ ❱ 2115 │   │   return await self._call_function(args, kwargs)                │
+│   2116                                                                       │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:2050 in _call_function                        │
+│                                                                              │
+│   2049 │   │                                                                 │
+│ ❱ 2050 │   │   return await invocation.run_function()                        │
+│   2051                                                                       │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:527 in run_function                           │
+│                                                                              │
+│    526 │   │   │   # No more retries left.                                   │
+│ ❱  527 │   │   │   return await _process_result(                             │
+│    528 │   │   │   │   await_response.output.result, await_response.output.d │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_utils/function_utils.py:572 in _process_result             │
+│                                                                              │
+│   571 │   │   │                                                              │
+│ ❱ 572 │   │   │   raise exc_with_hints(exc)                                  │
+│   573                                                                        │
+│                                                                              │
+│     ...Remote call to Modal Function (ta-01M845TMR98Y1SVC9C954FSATR)...      │
+│                                                                              │
+│ /root/modal_designb.py:342 in run_designb                                    │
+│                                                                              │
+│ ❱ 342 assert n_loaded == len(mapped) and not res.unexpected_keys, \          │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+AssertionError: resume adapter did not load cleanly — unexpected keys: 
+['transformer_blocks.0.attn.to_q.lora_A.weight', 
+'transformer_blocks.0.attn.to_q.lora_B.weight', 
+'transformer_blocks.0.attn.to_k.lora_A.weight', 
+'transformer_blocks.0.attn.to_k.lora_B.weight', 
+'transformer_blocks.0.attn.to_v.lora_A.weight']

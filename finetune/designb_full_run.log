@@ -1,0 +1,22 @@
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-4x9QRScm1dHyh14zzFLx4t
+✓ Created objects.
+├── ✓ Uploaded 
+│   /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py
+└── ✓ Created Function run_designb.
+/usr/local/lib/python3.12/site-packages/huggingface_hub/constants.py:298: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+[10:09:35] mode=full: 1000 training triples from manifest (1000 total)
+[10:09:35] Phase 0: pre-encode — 1000/1000 already cached
+[10:09:35] Phase 0 done: cache already complete (1000/1000), skipped
+[10:09:35] Phase 1: train 2000 steps on 1000 triples (batch 1 + accum 4, LR 1e-4 cosine + 100 warmup, EMA 0.99, masked-region-only loss)
+/usr/local/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[10:09:42] note: enable_input_require_grads unavailable ('Flux2Transformer2DModel' object has no attribute 'enable_input_require_grads')
+[10:09:42] LoRA trainable params: 16.7M (120 tensors)
+[10:09:50] grad check step 0: LoRA grad norm 1.2109 (>0 — gradients flow)
+[10:09:50] step 1/2000 loss 0.0721 grad 1.211 lr 2.00e-06 (8.35s/step)
+[10:10:56] step 10/2000 loss 0.2983 grad 1.039 lr 1.10e-05 (7.44s/step)
+[10:12:10] step 20/2000 loss 0.0475 grad 0.209 lr 2.10e-05 (7.42s/step)

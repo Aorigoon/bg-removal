@@ -1,0 +1,27 @@
+{
+  "offload": "none (full GPU)",
+  "pipeline_load_s": 16.8,
+  "case_05": [
+    {
+      "mask": "detail",
+      "seed": 0,
+      "hole_px": 15912,
+      "base_vs_lora_mean_abs_diff_in_hole": 13.856,
+      "base": {
+        "hole_mean_intensity": 51.56,
+        "orig_hole_mean_intensity": 82.8,
+        "mean_abs_diff_vs_orig_in_hole": 37.347,
+        "mean_abs_diff_vs_orig_out_hole": 0.026
+      },
+      "lora": {
+        "hole_mean_intensity": 58.96,
+        "orig_hole_mean_intensity": 82.8,
+        "mean_abs_diff_vs_orig_in_hole": 26.856,
+        "mean_abs_diff_vs_orig_out_hole": 0.017
+      },
+      "fill_base_s": 1.6,
+      "fill_lora_s": 1.8
+    }
+  ],
+  "peak_vram_gb_eval": 16.65
+}

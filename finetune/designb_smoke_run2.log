@@ -1,0 +1,192 @@
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-8VKbEDgokL4B0otbUGQFWE
+✓ Created objects.
+├── ✓ Uploaded 
+│   /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py
+└── ✓ Created Function run_designb.
+/usr/local/lib/python3.12/site-packages/huggingface_hub/constants.py:298: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+[09:53:12] mode=smoke: 100 training triples from manifest (1000 total)
+[09:53:12] Phase 0: pre-encode — 1000/1000 already cached
+[09:53:12] Phase 0 done: cache already complete (1000/1000), skipped
+[09:53:12] Phase 1: train 50 steps on 100 triples (batch 1 + accum 4, LR 1e-4 cosine + 3 warmup, EMA 0.99, masked-region-only loss)
+/usr/local/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[09:53:17] note: enable_input_require_grads unavailable ('Flux2Transformer2DModel' object has no attribute 'enable_input_require_grads')
+[09:53:17] LoRA trainable params: 16.7M (120 tensors)
+[09:53:23] grad check step 0: LoRA grad norm 0.8750 (>0 — gradients flow)
+[09:53:23] step 1/50 loss 0.0488 grad 0.875 lr 6.67e-05 (5.56s/step)
+[09:54:07] step 10/50 loss 1.0048 grad 0.273 lr 9.46e-05 (4.91s/step)
+[09:54:58] step 20/50 loss 0.0403 grad 0.297 lr 7.10e-05 (5.03s/step)
+[09:55:48] step 30/50 loss 0.0694 grad 0.500 lr 3.84e-05 (5.03s/step)
+[09:56:35] step 40/50 loss 0.0290 grad 0.127 lr 1.08e-05 (4.93s/step)
+[09:57:22] step 50/50 loss 0.0762 grad 0.116 lr 0.00e+00 (4.90s/step)
+[09:57:22] training done: 50/50 steps, wall 245.0s, peak VRAM 8.75GB, guard=None
+[09:57:23] adapters saved: raw 33.4 MB, EMA 33.4 MB
+[09:57:25] Phase 2: eval — load distilled inpaint pipeline
+
+[1ALoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  20%|██        | 1/5 [00:02<00:10,  2.70s/it]
+[1ALoading pipeline components...:  40%|████      | 2/5 [00:03<00:04,  1.52s/it]
+
+[1A
+[1ALoading weights:   0%|          | 0/398 [00:00<?, ?it/s][A
+
+[1A
+[1ALoading weights:   4%|▍         | 15/398 [00:00<00:02, 143.85it/s][A
+
+[1A
+[1ALoading weights:   8%|▊         | 30/398 [00:00<00:03, 110.64it/s][A
+
+[1A
+[1ALoading weights:  11%|█         | 42/398 [00:00<00:03, 100.75it/s][A
+
+[1A
+[1ALoading weights:  16%|█▌        | 64/398 [00:00<00:02, 129.21it/s][A
+
+[1A
+[1ALoading weights:  20%|█▉        | 78/398 [00:00<00:02, 120.97it/s][A
+
+[1A
+[1ALoading weights:  27%|██▋       | 107/398 [00:00<00:01, 167.94it/s][A
+
+[1A
+[1ALoading weights:  31%|███▏      | 125/398 [00:00<00:01, 166.32it/s][A
+
+[1A
+[1ALoading weights:  37%|███▋      | 147/398 [00:00<00:01, 175.80it/s][A
+
+[1ALoading weights:  42%|████▏     | 166/398 [00:01<00:01, 172.83it/s][A
+
+[1ALoading weights:  46%|████▌     | 184/398 [00:01<00:01, 166.11it/s][A
+
+[1ALoading weights:  51%|█████     | 201/398 [00:01<00:01, 143.28it/s][A
+
+[1A
+[1ALoading weights:  57%|█████▋    | 226/398 [00:01<00:01, 164.41it/s][A
+
+[1ALoading weights:  61%|██████▏   | 244/398 [00:01<00:01, 153.24it/s][A
+
+[1ALoading weights:  65%|██████▌   | 260/398 [00:01<00:00, 145.36it/s][A
+
+[1A
+[1ALoading weights:  70%|███████   | 279/398 [00:01<00:00, 150.30it/s][A
+
+[1A
+[1ALoading weights:  74%|███████▍  | 295/398 [00:01<00:00, 140.81it/s][A
+
+[1A
+[1ALoading weights:  78%|███████▊  | 310/398 [00:02<00:00, 130.52it/s][A
+
+[1A
+[1ALoading weights:  83%|████████▎ | 331/398 [00:02<00:00, 144.00it/s][A
+
+[1A
+[1ALoading weights:  88%|████████▊ | 351/398 [00:02<00:00, 144.41it/s][A
+
+[1A
+[1ALoading weights:  93%|█████████▎| 371/398 [00:02<00:00, 150.43it/s][A
+
+[1A
+[1ALoading weights:  98%|█████████▊| 389/398 [00:02<00:00, 157.82it/s][ALoading weights: 100%|██████████| 398/398 [00:02<00:00, 151.84it/s]
+
+[1ALoading pipeline components...:  60%|██████    | 3/5 [00:06<00:04,  2.16s/it]
+[1ALoading pipeline components...: 100%|██████████| 5/5 [00:06<00:00,  1.03it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:06<00:00,  1.29s/it]
+
+[1A  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 34.73it/s]
+[09:57:40] full-GPU fill path OK (probe fill succeeded)
+[09:57:40] note: enable_vae_slicing unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_slicing')
+[09:57:40] note: enable_vae_tiling unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_tiling')
+[09:57:40] distilled inpaint pipeline loaded in 13.9s (none (full GPU))
+[09:57:40] 05 image 816x1024, detail hole 15912 px, plain hole 12200 px
+[09:57:40] adapter loaded onto distilled inpaint pipeline in 0.1s
+
+[1A  0%|          | 0/4 [00:00<?, ?it/s]
+[1A 25%|██▌       | 1/4 [00:00<00:00,  3.25it/s]
+[1A 50%|█████     | 2/4 [00:00<00:00,  3.20it/s]
+[1A 75%|███████▌  | 3/4 [00:00<00:00,  3.11it/s]100%|██████████| 4/4 [00:00<00:00,  4.06it/s]
+[09:57:42] fill 05_detail_base (seed 0): 1.5s
+
+[1A  0%|          | 0/4 [00:00<?, ?it/s]
+[1A 25%|██▌       | 1/4 [00:00<00:01,  2.67it/s]
+[1A 50%|█████     | 2/4 [00:00<00:00,  2.65it/s]
+[1A 75%|███████▌  | 3/4 [00:01<00:00,  2.62it/s]100%|██████████| 4/4 [00:01<00:00,  3.37it/s]
+[09:57:44] fill 05_detail_lora (seed 0): 1.8s
+[09:57:44] 05 detail seed 0: base-vs-LoRA |d| in hole 28.941, hole mean base 51.56 vs LoRA 74.76 (orig 82.8)
+[09:57:44] SMOKE CHECK 3: base-vs-LoRA |d| in hole = 28.941 (gate > 0.5): PASS
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_designb.py", line 527, in run_designb
+    return eval_phase(
+           ^^^^^^^^^^^
+  File "/root/modal_designb.py", line 825, in eval_phase
+    with open(os.path.join(out_dir, "designb_summary.json"), "w") as f:
+                           ^^^^^^^
+NameError: name 'out_dir' is not defined
+Stopping app - uncaught exception raised locally: NameError("name 'out_dir' is not defined").
+Runner terminated.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py:834 in    │
+│ main                                                                         │
+│                                                                              │
+│   833 def main(mode: str = "smoke"):                                         │
+│ ❱ 834 │   result = run_designb.remote(mode)                                  │
+│   835 │   print(json.dumps(result, indent=2))                                │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_object.py:49 in wrapped                                    │
+│                                                                              │
+│    48 │   │   await self.hydrate()                                           │
+│ ❱  49 │   │   return await method(self, *args, **kwargs)                     │
+│    50                                                                        │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:2115 in remote                                │
+│                                                                              │
+│   2114 │   │                                                                 │
+│ ❱ 2115 │   │   return await self._call_function(args, kwargs)                │
+│   2116                                                                       │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:2050 in _call_function                        │
+│                                                                              │
+│   2049 │   │                                                                 │
+│ ❱ 2050 │   │   return await invocation.run_function()                        │
+│   2051                                                                       │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:527 in run_function                           │
+│                                                                              │
+│    526 │   │   │   # No more retries left.                                   │
+│ ❱  527 │   │   │   return await _process_result(                             │
+│    528 │   │   │   │   await_response.output.result, await_response.output.d │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_utils/function_utils.py:572 in _process_result             │
+│                                                                              │
+│   571 │   │   │                                                              │
+│ ❱ 572 │   │   │   raise exc_with_hints(exc)                                  │
+│   573                                                                        │
+│                                                                              │
+│     ...Remote call to Modal Function (ta-01M83X593KAWYTVV84MRYM23WR)...      │
+│                                                                              │
+│ /root/modal_designb.py:527 in run_designb                                    │
+│                                                                              │
+│ ❱ 527 return eval_phase(                                                     │
+│                                                                              │
+│                                                                              │
+│ /root/modal_designb.py:825 in eval_phase                                     │
+│                                                                              │
+│ ❱ 825 with open(os.path.join(out_dir, "designb_summary.json"), "w") as f:    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'out_dir' is not defined

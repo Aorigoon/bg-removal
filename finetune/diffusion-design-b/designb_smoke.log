@@ -1,0 +1,69 @@
+[09:39:03] mode=smoke: 100 training triples from manifest (1000 total)
+[09:39:03] Phase 0: pre-encode — 0/1000 already cached
+[09:40:51] pre-encode 100 new triples (100/1000, 109s)
+[09:41:48] pre-encode 200 new triples (200/1000, 166s)
+[09:42:45] pre-encode 300 new triples (300/1000, 222s)
+[09:43:41] pre-encode 400 new triples (400/1000, 278s)
+[09:44:35] pre-encode 500 new triples (500/1000, 333s)
+[09:45:32] pre-encode 600 new triples (600/1000, 389s)
+[09:46:31] pre-encode 700 new triples (700/1000, 448s)
+[09:47:26] pre-encode 800 new triples (800/1000, 503s)
+[09:48:22] pre-encode 900 new triples (900/1000, 560s)
+[09:49:18] pre-encode 1000 new triples (1000/1000, 616s)
+[09:49:18] Phase 0 done: pre-encoded 1000 triples in 615.6s (cache now 1000/1000)
+[09:49:21] Phase 1: train 50 steps on 100 triples (batch 1 + accum 4, LR 1e-4 cosine + 3 warmup, EMA 0.99, masked-region-only loss)
+[09:50:08] note: enable_input_require_grads unavailable ('Flux2Transformer2DModel' object has no attribute 'enable_input_require_grads')
+[09:50:08] LoRA trainable params: 16.7M (120 tensors)
+[09:53:12] mode=smoke: 100 training triples from manifest (1000 total)
+[09:53:12] Phase 0: pre-encode — 1000/1000 already cached
+[09:53:12] Phase 0 done: cache already complete (1000/1000), skipped
+[09:53:12] Phase 1: train 50 steps on 100 triples (batch 1 + accum 4, LR 1e-4 cosine + 3 warmup, EMA 0.99, masked-region-only loss)
+[09:53:17] note: enable_input_require_grads unavailable ('Flux2Transformer2DModel' object has no attribute 'enable_input_require_grads')
+[09:53:17] LoRA trainable params: 16.7M (120 tensors)
+[09:53:23] grad check step 0: LoRA grad norm 0.8750 (>0 — gradients flow)
+[09:53:23] step 1/50 loss 0.0488 grad 0.875 lr 6.67e-05 (5.56s/step)
+[09:54:07] step 10/50 loss 1.0048 grad 0.273 lr 9.46e-05 (4.91s/step)
+[09:54:58] step 20/50 loss 0.0403 grad 0.297 lr 7.10e-05 (5.03s/step)
+[09:55:48] step 30/50 loss 0.0694 grad 0.500 lr 3.84e-05 (5.03s/step)
+[09:56:35] step 40/50 loss 0.0290 grad 0.127 lr 1.08e-05 (4.93s/step)
+[09:57:22] step 50/50 loss 0.0762 grad 0.116 lr 0.00e+00 (4.90s/step)
+[09:57:22] training done: 50/50 steps, wall 245.0s, peak VRAM 8.75GB, guard=None
+[09:57:23] adapters saved: raw 33.4 MB, EMA 33.4 MB
+[09:57:25] Phase 2: eval — load distilled inpaint pipeline
+[09:57:40] full-GPU fill path OK (probe fill succeeded)
+[09:57:40] note: enable_vae_slicing unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_slicing')
+[09:57:40] note: enable_vae_tiling unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_tiling')
+[09:57:40] distilled inpaint pipeline loaded in 13.9s (none (full GPU))
+[09:57:40] 05 image 816x1024, detail hole 15912 px, plain hole 12200 px
+[09:57:40] adapter loaded onto distilled inpaint pipeline in 0.1s
+[09:57:42] fill 05_detail_base (seed 0): 1.5s
+[09:57:44] fill 05_detail_lora (seed 0): 1.8s
+[09:57:44] 05 detail seed 0: base-vs-LoRA |d| in hole 28.941, hole mean base 51.56 vs LoRA 74.76 (orig 82.8)
+[09:57:44] SMOKE CHECK 3: base-vs-LoRA |d| in hole = 28.941 (gate > 0.5): PASS
+[10:00:20] mode=smoke: 100 training triples from manifest (1000 total)
+[10:00:20] Phase 0: pre-encode — 1000/1000 already cached
+[10:00:20] Phase 0 done: cache already complete (1000/1000), skipped
+[10:00:20] Phase 1: train 50 steps on 100 triples (batch 1 + accum 4, LR 1e-4 cosine + 3 warmup, EMA 0.99, masked-region-only loss)
+[10:00:26] note: enable_input_require_grads unavailable ('Flux2Transformer2DModel' object has no attribute 'enable_input_require_grads')
+[10:00:26] LoRA trainable params: 16.7M (120 tensors)
+[10:00:32] grad check step 0: LoRA grad norm 1.3047 (>0 — gradients flow)
+[10:00:32] step 1/50 loss 0.0354 grad 1.305 lr 6.67e-05 (5.43s/step)
+[10:01:15] step 10/50 loss 0.0316 grad 0.258 lr 9.46e-05 (4.80s/step)
+[10:02:03] step 20/50 loss 0.0226 grad 0.232 lr 7.10e-05 (4.81s/step)
+[10:02:52] step 30/50 loss 0.0670 grad 0.305 lr 3.84e-05 (4.86s/step)
+[10:03:40] step 40/50 loss 0.0306 grad 0.461 lr 1.08e-05 (4.84s/step)
+[10:04:30] step 50/50 loss 0.0983 grad 0.206 lr 0.00e+00 (4.87s/step)
+[10:04:30] training done: 50/50 steps, wall 243.4s, peak VRAM 8.75GB, guard=None
+[10:04:30] adapters saved: raw 33.4 MB, EMA 33.4 MB
+[10:04:32] Phase 2: eval — load distilled inpaint pipeline
+[10:04:49] full-GPU fill path OK (probe fill succeeded)
+[10:04:49] note: enable_vae_slicing unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_slicing')
+[10:04:49] note: enable_vae_tiling unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_tiling')
+[10:04:49] distilled inpaint pipeline loaded in 16.8s (none (full GPU))
+[10:04:49] 05 image 816x1024, detail hole 15912 px, plain hole 12200 px
+[10:04:49] adapter loaded onto distilled inpaint pipeline in 0.2s
+[10:04:51] fill 05_detail_base (seed 0): 1.6s
+[10:04:53] fill 05_detail_lora (seed 0): 1.8s
+[10:04:53] 05 detail seed 0: base-vs-LoRA |d| in hole 13.856, hole mean base 51.56 vs LoRA 58.96 (orig 82.8)
+[10:04:53] SMOKE CHECK 3: base-vs-LoRA |d| in hole = 13.856 (gate > 0.5): PASS
+[10:04:55] volume committed; run complete

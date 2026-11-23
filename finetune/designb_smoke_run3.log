@@ -1,0 +1,23 @@
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-sIa97rfKBKNtCz8SERVgKZ
+✓ Created objects.
+├── ✓ Uploaded 
+│   /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py
+└── ✓ Created Function run_designb.
+/usr/local/lib/python3.12/site-packages/huggingface_hub/constants.py:298: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+[10:00:20] mode=smoke: 100 training triples from manifest (1000 total)
+[10:00:20] Phase 0: pre-encode — 1000/1000 already cached
+[10:00:20] Phase 0 done: cache already complete (1000/1000), skipped
+[10:00:20] Phase 1: train 50 steps on 100 triples (batch 1 + accum 4, LR 1e-4 cosine + 3 warmup, EMA 0.99, masked-region-only loss)
+/usr/local/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[10:00:26] note: enable_input_require_grads unavailable ('Flux2Transformer2DModel' object has no attribute 'enable_input_require_grads')
+[10:00:26] LoRA trainable params: 16.7M (120 tensors)
+[10:00:32] grad check step 0: LoRA grad norm 1.3047 (>0 — gradients flow)
+[10:00:32] step 1/50 loss 0.0354 grad 1.305 lr 6.67e-05 (5.43s/step)
+[10:01:15] step 10/50 loss 0.0316 grad 0.258 lr 9.46e-05 (4.80s/step)
+[10:02:03] step 20/50 loss 0.0226 grad 0.232 lr 7.10e-05 (4.81s/step)
+[10:02:52] step 30/50 loss 0.0670 grad 0.305 lr 3.84e-05 (4.86s/step)

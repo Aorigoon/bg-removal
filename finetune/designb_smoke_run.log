@@ -1,0 +1,234 @@
+✓ Initialized. View run at 
+https://modal.com/apps/zainislamicstudio/main/ap-uuMOfrqXANrRF8FD0qlf3m
+Building image im-FCOKMyFV4ooOZpg4unRjPE
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HOME=/data/hf_cache
+
+=> Step 2: ENV HF_HUB_ENABLE_HF_TRANSFER=1
+
+=> Step 3: ENV DISABLE_TELEMETRY=YES
+Saving image...
+Image saved, took 841.91ms
+
+Built image im-FCOKMyFV4ooOZpg4unRjPE in 2.14s
+
+
+✓ Created objects.
+├── ✓ Uploaded 
+│   /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py
+└── ✓ Created Function run_designb.
+/usr/local/lib/python3.12/site-packages/huggingface_hub/constants.py:298: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+[09:39:03] mode=smoke: 100 training triples from manifest (1000 total)
+[09:39:03] Phase 0: pre-encode — 0/1000 already cached
+/usr/local/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files:  50%|█████     | 1/2 [00:41<00:41, 41.24s/it]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:42<00:00, 21.33s/it]Fetching 2 files: 100%|██████████| 2/2 [00:42<00:00, 21.33s/it]
+
+[1ALoading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 4369.66it/s]
+[09:40:51] pre-encode 100 new triples (100/1000, 109s)
+[09:41:48] pre-encode 200 new triples (200/1000, 166s)
+[09:42:45] pre-encode 300 new triples (300/1000, 222s)
+[09:43:41] pre-encode 400 new triples (400/1000, 278s)
+[09:44:35] pre-encode 500 new triples (500/1000, 333s)
+[09:45:32] pre-encode 600 new triples (600/1000, 389s)
+[09:46:31] pre-encode 700 new triples (700/1000, 448s)
+[09:47:26] pre-encode 800 new triples (800/1000, 503s)
+[09:48:22] pre-encode 900 new triples (900/1000, 560s)
+[09:49:18] pre-encode 1000 new triples (1000/1000, 616s)
+[09:49:18] Phase 0 done: pre-encoded 1000 triples in 615.6s (cache now 1000/1000)
+[09:49:21] Phase 1: train 50 steps on 100 triples (batch 1 + accum 4, LR 1e-4 cosine + 3 warmup, EMA 0.99, masked-region-only loss)
+/usr/local/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[09:50:08] note: enable_input_require_grads unavailable ('Flux2Transformer2DModel' object has no attribute 'enable_input_require_grads')
+[09:50:08] LoRA trainable params: 16.7M (120 tensors)
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_designb.py", line 409, in run_designb
+    model_pred = transformer(
+                 ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/diffusers/utils/peft_utils.py", line 315, in wrapper
+    result = forward_fn(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/diffusers/models/transformers/transformer_flux2.py", line 1242, in forward
+    temb = self.time_guidance_embed(timestep, guidance)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/diffusers/models/transformers/transformer_flux2.py", line 1006, in forward
+    timesteps_emb = self.timestep_embedder(timesteps_proj.to(timestep.dtype))  # (N, D)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/diffusers/models/embeddings.py", line 1297, in forward
+    sample = self.linear_1(sample)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: expected mat1 and mat2 to have the same dtype, but got: float != c10::BFloat16
+Stopping app - uncaught exception raised locally: RuntimeError('expected mat1 and mat2 to have the same dtype, but got: float != c10::BFloat16').
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/hatch/workspace/bg-removal-agentic/finetune/modal_designb.py:829 in    │
+│ main                                                                         │
+│                                                                              │
+│   828 def main(mode: str = "smoke"):                                         │
+│ ❱ 829 │   result = run_designb.remote(mode)                                  │
+│   830 │   print(json.dumps(result, indent=2))                                │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_object.py:49 in wrapped                                    │
+│                                                                              │
+│    48 │   │   await self.hydrate()                                           │
+│ ❱  49 │   │   return await method(self, *args, **kwargs)                     │
+│    50                                                                        │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:2115 in remote                                │
+│                                                                              │
+│   2114 │   │                                                                 │
+│ ❱ 2115 │   │   return await self._call_function(args, kwargs)                │
+│   2116                                                                       │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:2050 in _call_function                        │
+│                                                                              │
+│   2049 │   │                                                                 │
+│ ❱ 2050 │   │   return await invocation.run_function()                        │
+│   2051                                                                       │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_functions.py:527 in run_function                           │
+│                                                                              │
+│    526 │   │   │   # No more retries left.                                   │
+│ ❱  527 │   │   │   return await _process_result(                             │
+│    528 │   │   │   │   await_response.output.result, await_response.output.d │
+│                                                                              │
+│ /home/hatch/workspace/custom-connectors/custom.modal/venv/lib/python3.12/sit │
+│ e-packages/modal/_utils/function_utils.py:572 in _process_result             │
+│                                                                              │
+│   571 │   │   │                                                              │
+│ ❱ 572 │   │   │   raise exc_with_hints(exc)                                  │
+│   573                                                                        │
+│                                                                              │
+│     ...Remote call to Modal Function (ta-01M83WBAE2AJW1M2NHS3EGZCGR)...      │
+│                                                                              │
+│ /root/modal_designb.py:409 in run_designb                                    │
+│                                                                              │
+│ ❱ 409 model_pred = transformer(                                              │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1778 in   │
+│ _wrapped_call_impl                                                           │
+│                                                                              │
+│ ❱ 1778 return self._call_impl(*args, **kwargs)                               │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1789 in   │
+│ _call_impl                                                                   │
+│                                                                              │
+│ ❱ 1789 return forward_call(*args, **kwargs)                                  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/diffusers/utils/peft_utils.py:315 in │
+│ wrapper                                                                      │
+│                                                                              │
+│ ❱ 315 result = forward_fn(self, *args, **kwargs)                             │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/diffusers/models/transformers/transf │
+│ ormer_flux2.py:1242 in forward                                               │
+│                                                                              │
+│ ❱ 1242 temb = self.time_guidance_embed(timestep, guidance)                   │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1778 in   │
+│ _wrapped_call_impl                                                           │
+│                                                                              │
+│ ❱ 1778 return self._call_impl(*args, **kwargs)                               │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1789 in   │
+│ _call_impl                                                                   │
+│                                                                              │
+│ ❱ 1789 return forward_call(*args, **kwargs)                                  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/diffusers/models/transformers/transf │
+│ ormer_flux2.py:1006 in forward                                               │
+│                                                                              │
+│ ❱ 1006 timesteps_emb = self.timestep_embedder(timesteps_proj.to(timestep.dty │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1778 in   │
+│ _wrapped_call_impl                                                           │
+│                                                                              │
+│ ❱ 1778 return self._call_impl(*args, **kwargs)                               │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1789 in   │
+│ _call_impl                                                                   │
+│                                                                              │
+│ ❱ 1789 return forward_call(*args, **kwargs)                                  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/diffusers/models/embeddings.py:1297  │
+│ in forward                                                                   │
+│                                                                              │
+│ ❱ 1297 sample = self.linear_1(sample)                                        │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1778 in   │
+│ _wrapped_call_impl                                                           │
+│                                                                              │
+│ ❱ 1778 return self._call_impl(*args, **kwargs)                               │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1789 in   │
+│ _call_impl                                                                   │
+│                                                                              │
+│ ❱ 1789 return forward_call(*args, **kwargs)                                  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.12/site-packages/torch/nn/modules/linear.py:134 in    │
+│ forward                                                                      │
+│                                                                              │
+│ ❱ 134 return F.linear(input, self.weight, self.bias)                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RuntimeError: expected mat1 and mat2 to have the same dtype, but got: float != 
+c10::BFloat16

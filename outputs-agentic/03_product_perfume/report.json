@@ -1,0 +1,45 @@
+{
+  "look": {
+    "width": 960,
+    "height": 720,
+    "fg_coverage": 0.12016203703703704,
+    "n_regions": 1,
+    "largest_bbox": [
+      429,
+      91,
+      774,
+      536
+    ],
+    "regions": [
+      {
+        "bbox": [
+          429,
+          91,
+          774,
+          536
+        ],
+        "area": 83056
+      }
+    ]
+  },
+  "removed": [],
+  "problems": [
+    {
+      "kind": "edge",
+      "tile": [
+        768,
+        0,
+        960,
+        256
+      ],
+      "bbox": [
+        768,
+        0,
+        960,
+        256
+      ],
+      "score": 0.383
+    }
+  ],
+  "all_verified": true
+}

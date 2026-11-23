@@ -1,0 +1,30 @@
+{
+  "look": {
+    "width": 816,
+    "height": 1024,
+    "fg_coverage": 0.14037008846507354,
+    "n_regions": 1,
+    "largest_bbox": [
+      217,
+      190,
+      535,
+      968
+    ],
+    "regions": [
+      {
+        "bbox": [
+          217,
+          190,
+          535,
+          968
+        ],
+        "area": 117291
+      }
+    ]
+  },
+  "removed": [
+    "handbag"
+  ],
+  "problems": [],
+  "all_verified": true
+}

@@ -1,0 +1,24 @@
+{
+  "tried": [
+    "migan"
+  ],
+  "checks": {
+    "migan": {
+      "ring_damage": 0.0,
+      "flat_ratio": 1.747,
+      "seam": 0.0,
+      "penalty": 0.0,
+      "ok": true
+    }
+  },
+  "kept": "migan",
+  "reason": "migan passed the check",
+  "timings": {
+    "sam_detect_s": 68.1,
+    "fill_verified_s": 4.0
+  },
+  "click": [
+    300,
+    530
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "removed": [
+    {
+      "name": "handbag",
+      "click": [
+        300,
+        530
+      ],
+      "bbox": [
+        225,
+        5,
+        408,
+        707
+      ],
+      "coverage": 0.031,
+      "verified": true
+    }
+  ],
+  "fill": "migan",
+  "all_verified": true
+}

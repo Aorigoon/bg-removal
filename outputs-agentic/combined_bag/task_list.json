@@ -1,0 +1,36 @@
+{
+  "objects": [
+    {
+      "id": 1,
+      "name": "handbag",
+      "click": [
+        300,
+        530
+      ],
+      "bbox": [
+        263,
+        299,
+        409,
+        608
+      ],
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": 2,
+      "name": "handbag",
+      "click": [
+        300,
+        530
+      ],
+      "bbox": [
+        218,
+        299,
+        409,
+        609
+      ],
+      "status": "done",
+      "attempts": 1
+    }
+  ]
+}

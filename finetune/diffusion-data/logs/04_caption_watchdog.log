@@ -1,0 +1,280 @@
+[21:29:33] loading BLIP...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 14176.73it/s]
+[21:30:42] BLIP loaded.
+[21:32:21]   captions 786/1000 (1.7m)
+[21:34:33]   captions 790/1000 (3.9m)
+[21:36:17]   captions 794/1000 (5.6m)
+[21:37:34]   captions 797/1000 (6.9m)
+[21:39:30]   captions 800/1000 (8.8m)
+[21:40:47]   captions 803/1000 (10.1m)
+[21:42:02]   captions 805/1000 (11.3m)
+[21:43:13]   captions 807/1000 (12.5m)
+[21:44:31]   captions 809/1000 (13.8m)
+[21:46:08]   captions 812/1000 (15.4m)
+[21:47:15]   captions 815/1000 (16.5m)
+[21:48:26]   captions 817/1000 (17.7m)
+[21:49:59]   captions 819/1000 (19.3m)
+[21:51:17]   captions 821/1000 (20.6m)
+[21:52:47]   captions 824/1000 (22.1m)
+[21:54:03]   captions 827/1000 (23.3m)
+[21:55:24]   captions 829/1000 (24.7m)
+[21:57:19]   captions 832/1000 (26.6m)
+[21:58:30]   captions 835/1000 (27.8m)
+[22:00:11]   captions 837/1000 (29.5m)
+[22:01:32]   captions 839/1000 (30.8m)
+[22:03:32]   captions 842/1000 (32.8m)
+[22:04:57]   captions 845/1000 (34.2m)
+[22:07:00]   captions 848/1000 (36.3m)
+[22:08:23]   captions 851/1000 (37.7m)
+[22:10:00]   captions 853/1000 (39.3m)
+[22:11:53]   captions 856/1000 (41.2m)
+[22:13:30]   captions 859/1000 (42.8m)
+[22:15:08]   captions 861/1000 (44.4m)
+[22:17:38]   captions 864/1000 (46.9m)
+[22:18:58]   captions 867/1000 (48.3m)
+[22:20:32]   captions 869/1000 (49.8m)
+[22:22:00]   captions 871/1000 (51.3m)
+[22:24:08]   captions 874/1000 (53.4m)
+[22:25:28]   captions 877/1000 (54.8m)
+[22:27:31]   captions 879/1000 (56.8m)
+[22:30:04]   captions 881/1000 (59.4m)
+[22:32:37]   captions 883/1000 (61.9m)
+[22:33:58]   captions 885/1000 (63.3m)
+[22:34:28] waiting for masks: 835/1000 captioned
+[22:34:58] waiting for masks: 835/1000 captioned
+[22:36:49]   captions 887/1000 (66.1m)
+[22:37:20] waiting for masks: 836/1000 captioned
+[22:39:19]   captions 889/1000 (68.6m)
+[22:41:16]   captions 891/1000 (70.6m)
+[22:41:46] waiting for masks: 838/1000 captioned
+[22:43:37]   captions 893/1000 (72.9m)
+[22:45:29]   captions 895/1000 (74.8m)
+[22:45:59] waiting for masks: 840/1000 captioned
+[22:48:21]   captions 897/1000 (77.6m)
+[22:50:04]   captions 899/1000 (79.4m)
+[22:52:01]   captions 901/1000 (81.3m)
+[22:52:31] waiting for masks: 843/1000 captioned
+[22:54:25]   captions 903/1000 (83.7m)
+[22:55:39]   captions 905/1000 (84.9m)
+[22:57:04]   captions 907/1000 (86.4m)
+[22:58:30]   captions 909/1000 (87.8m)
+[22:59:42]   captions 911/1000 (89.0m)
+[23:01:12]   captions 913/1000 (90.5m)
+[23:03:03]   captions 915/1000 (92.4m)
+[23:29:39] loading BLIP...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 6260.87it/s]
+[23:30:47] BLIP loaded.
+[23:33:11]   captions 852/1000 (2.4m)
+[23:35:24]   captions 856/1000 (4.6m)
+[23:36:45]   captions 859/1000 (6.0m)
+[23:38:04]   captions 861/1000 (7.3m)
+[23:39:24]   captions 863/1000 (8.6m)
+[23:40:50]   captions 865/1000 (10.1m)
+[23:41:20] waiting for masks: 858/1000 captioned
+[23:42:46]   captions 867/1000 (12.0m)
+[23:43:58]   captions 869/1000 (13.2m)
+[23:45:24]   captions 871/1000 (14.6m)
+[23:46:41]   captions 873/1000 (15.9m)
+[23:47:12] waiting for masks: 862/1000 captioned
+[23:48:38]   captions 875/1000 (17.9m)
+[23:49:58]   captions 877/1000 (19.2m)
+[23:51:27]   captions 879/1000 (20.7m)
+[23:52:56]   captions 881/1000 (22.2m)
+[23:54:21]   captions 883/1000 (23.6m)
+[23:56:06]   captions 885/1000 (25.3m)
+[23:57:40]   captions 887/1000 (26.9m)
+[23:59:04]   captions 889/1000 (28.3m)
+[23:59:34] waiting for masks: 870/1000 captioned
+[00:01:10]   captions 891/1000 (30.4m)
+[00:02:43]   captions 893/1000 (31.9m)
+[00:04:11]   captions 895/1000 (33.4m)
+[00:04:42] waiting for masks: 873/1000 captioned
+[00:06:21]   captions 897/1000 (35.6m)
+[00:08:05]   captions 899/1000 (37.3m)
+[00:08:36] waiting for masks: 875/1000 captioned
+[00:10:14]   captions 901/1000 (39.5m)
+[00:11:45]   captions 903/1000 (41.0m)
+[00:12:15] waiting for masks: 877/1000 captioned
+[00:14:00]   captions 905/1000 (43.2m)
+[00:14:31] waiting for masks: 878/1000 captioned
+[00:16:27]   captions 907/1000 (45.7m)
+[00:16:58] waiting for masks: 879/1000 captioned
+[00:17:28] waiting for masks: 879/1000 captioned
+[00:19:18]   captions 909/1000 (48.5m)
+[00:19:48] waiting for masks: 880/1000 captioned
+[00:21:16]   captions 911/1000 (50.5m)
+[00:21:47] waiting for masks: 881/1000 captioned
+[00:23:20]   captions 913/1000 (52.6m)
+[00:24:59]   captions 915/1000 (54.2m)
+[00:25:30] waiting for masks: 883/1000 captioned
+[00:27:02]   captions 917/1000 (56.2m)
+[00:27:32] waiting for masks: 884/1000 captioned
+[00:29:32]   captions 919/1000 (58.8m)
+[00:30:03] waiting for masks: 885/1000 captioned
+[00:32:06]   captions 921/1000 (61.3m)
+[00:32:36] waiting for masks: 886/1000 captioned
+[00:33:07] waiting for masks: 886/1000 captioned
+[00:35:18]   captions 923/1000 (64.5m)
+[00:35:48] waiting for masks: 887/1000 captioned
+[00:36:18] waiting for masks: 887/1000 captioned
+[00:37:56]   captions 925/1000 (67.1m)
+[00:38:26] waiting for masks: 888/1000 captioned
+[00:40:16]   captions 927/1000 (69.5m)
+[00:40:46] waiting for masks: 889/1000 captioned
+[00:42:55]   captions 929/1000 (72.1m)
+[00:43:26] waiting for masks: 890/1000 captioned
+[00:45:16]   captions 931/1000 (74.5m)
+[00:45:47] waiting for masks: 891/1000 captioned
+[00:47:35]   captions 933/1000 (76.8m)
+[00:48:06] waiting for masks: 892/1000 captioned
+[00:50:06]   captions 935/1000 (79.3m)
+[00:51:30]   captions 937/1000 (80.7m)
+[00:52:00] waiting for masks: 894/1000 captioned
+[00:53:42]   captions 939/1000 (82.9m)
+[00:54:12] waiting for masks: 895/1000 captioned
+[00:55:12]   captions 941/1000 (84.4m)
+[00:55:42] waiting for masks: 896/1000 captioned
+[00:57:22]   captions 943/1000 (86.6m)
+[00:59:27]   captions 945/1000 (88.7m)
+[00:59:57] waiting for masks: 898/1000 captioned
+[01:01:42]   captions 947/1000 (90.9m)
+[01:02:12] waiting for masks: 899/1000 captioned
+[01:02:42] waiting for masks: 899/1000 captioned
+[01:04:42]   captions 949/1000 (93.9m)
+[01:05:12] waiting for masks: 900/1000 captioned
+[01:29:39] loading BLIP...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 369/473 [00:00<00:00, 3689.56it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4360.81it/s]
+[01:31:06] BLIP loaded.
+[01:32:47]   captions 901/1000 (1.7m)
+[01:34:34]   captions 903/1000 (3.5m)
+[01:36:29]   captions 905/1000 (5.4m)
+[01:36:59] waiting for masks: 903/1000 captioned
+[01:38:56]   captions 907/1000 (7.8m)
+[01:39:27] waiting for masks: 904/1000 captioned
+[01:41:06]   captions 909/1000 (10.0m)
+[01:41:37] waiting for masks: 905/1000 captioned
+[01:43:16]   captions 911/1000 (12.2m)
+[01:43:46] waiting for masks: 906/1000 captioned
+[01:45:56]   captions 913/1000 (14.8m)
+[01:47:51]   captions 915/1000 (16.7m)
+[01:49:51]   captions 917/1000 (18.8m)
+[01:51:17]   captions 919/1000 (20.2m)
+[01:51:48] waiting for masks: 910/1000 captioned
+[01:53:09]   captions 921/1000 (22.1m)
+[01:53:40] waiting for masks: 911/1000 captioned
+[01:55:02]   captions 923/1000 (23.9m)
+[01:56:22]   captions 925/1000 (25.3m)
+[01:57:56]   captions 927/1000 (26.8m)
+[01:58:26] waiting for masks: 914/1000 captioned
+[02:00:20]   captions 929/1000 (29.2m)
+[02:00:50] waiting for masks: 915/1000 captioned
+[02:02:23]   captions 931/1000 (31.3m)
+[02:02:54] waiting for masks: 916/1000 captioned
+[02:04:28]   captions 933/1000 (33.4m)
+[02:04:59] waiting for masks: 917/1000 captioned
+[02:06:55]   captions 935/1000 (35.8m)
+[02:07:25] waiting for masks: 918/1000 captioned
+[02:09:12]   captions 937/1000 (38.1m)
+[02:09:43] waiting for masks: 919/1000 captioned
+[02:11:18]   captions 939/1000 (40.2m)
+[02:13:05]   captions 941/1000 (42.0m)
+[02:13:36] waiting for masks: 921/1000 captioned
+[02:15:34]   captions 943/1000 (44.5m)
+[02:16:04] waiting for masks: 922/1000 captioned
+[02:17:53]   captions 945/1000 (46.8m)
+[02:18:23] waiting for masks: 923/1000 captioned
+[02:20:12]   captions 947/1000 (49.1m)
+[02:20:43] waiting for masks: 924/1000 captioned
+[02:22:59]   captions 949/1000 (51.9m)
+[02:25:02]   captions 951/1000 (53.9m)
+[02:25:33] waiting for masks: 926/1000 captioned
+[02:27:16]   captions 953/1000 (56.2m)
+[02:27:46] waiting for masks: 927/1000 captioned
+[02:29:33]   captions 955/1000 (58.5m)
+[02:30:03] waiting for masks: 928/1000 captioned
+[02:31:44]   captions 957/1000 (60.6m)
+[02:33:31]   captions 959/1000 (62.4m)
+[02:34:02] waiting for masks: 930/1000 captioned
+[02:36:12]   captions 961/1000 (65.1m)
+[02:37:51]   captions 963/1000 (66.8m)
+[02:38:22] waiting for masks: 932/1000 captioned
+[02:40:28]   captions 965/1000 (69.4m)
+[02:40:59] waiting for masks: 933/1000 captioned
+[02:42:36]   captions 967/1000 (71.5m)
+[02:43:07] waiting for masks: 934/1000 captioned
+[02:46:27]   captions 969/1000 (75.4m)
+[02:48:09]   captions 971/1000 (77.1m)
+[02:49:53]   captions 973/1000 (78.8m)
+[02:51:25]   captions 975/1000 (80.3m)
+[02:53:02]   captions 977/1000 (81.9m)
+[02:54:25]   captions 979/1000 (83.3m)
+[02:55:43]   captions 981/1000 (84.6m)
+[02:57:04]   captions 983/1000 (86.0m)
+[02:58:33]   captions 985/1000 (87.5m)
+[03:00:04]   captions 987/1000 (89.0m)
+[03:01:31]   captions 989/1000 (90.4m)
+[03:02:54]   captions 991/1000 (91.8m)
+[03:03:24] waiting for masks: 946/1000 captioned
+[03:04:53]   captions 993/1000 (93.8m)
+[03:06:24]   captions 995/1000 (95.3m)
+[03:07:51]   captions 997/1000 (96.8m)
+[03:09:12]   captions 999/1000 (98.1m)
+[03:10:39]   captions 1001/1000 (99.5m)
+[03:12:07]   captions 1003/1000 (101.0m)
+[03:13:29]   captions 1005/1000 (102.4m)
+[03:14:59]   captions 1007/1000 (103.9m)
+[03:16:17]   captions 1009/1000 (105.2m)
+[03:16:47] waiting for masks: 955/1000 captioned
+[03:18:01]   captions 1011/1000 (106.9m)
+[03:19:29]   captions 1013/1000 (108.4m)
+[03:20:45]   captions 1015/1000 (109.6m)
+[03:22:14]   captions 1017/1000 (111.1m)
+[03:23:49]   captions 1019/1000 (112.7m)
+[03:25:08]   captions 1021/1000 (114.0m)
+[03:25:39] waiting for masks: 961/1000 captioned
+[03:27:05]   captions 1023/1000 (116.0m)
+[03:28:27]   captions 1025/1000 (117.4m)
+[03:29:54]   captions 1027/1000 (118.8m)
+[03:31:07]   captions 1029/1000 (120.0m)
+[03:32:26]   captions 1031/1000 (121.3m)
+[03:32:56] waiting for masks: 966/1000 captioned
+[03:34:18]   captions 1033/1000 (123.2m)
+[03:35:41]   captions 1035/1000 (124.6m)
+[03:37:03]   captions 1037/1000 (125.9m)
+[03:38:34]   captions 1039/1000 (127.5m)
+[03:40:04]   captions 1041/1000 (129.0m)
+[03:40:34] waiting for masks: 971/1000 captioned
+[03:41:59]   captions 1043/1000 (130.9m)
+[03:59:34] loading BLIP...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 26344.24it/s]
+[04:00:40] BLIP loaded.
+[04:01:25]   captions 973/1000 (0.8m)
+[04:02:41]   captions 975/1000 (2.0m)
+[04:05:02]   captions 978/1000 (4.4m)
+[04:06:27]   captions 981/1000 (5.8m)
+[04:07:39]   captions 983/1000 (7.0m)
+[04:09:01]   captions 985/1000 (8.3m)
+[04:10:11]   captions 987/1000 (9.5m)
+[04:12:07]   captions 990/1000 (11.5m)
+[04:14:03]   captions 993/1000 (13.4m)
+[04:16:16]   captions 995/1000 (15.6m)
+[04:16:46] waiting for masks: 984/1000 captioned
+[04:18:40]   captions 997/1000 (18.0m)
+[04:19:10] waiting for masks: 985/1000 captioned
+[04:21:05]   captions 999/1000 (20.4m)
+[04:22:16]   captions 1001/1000 (21.6m)
+[04:23:31]   captions 1003/1000 (22.9m)
+[04:25:19]   captions 1005/1000 (24.7m)
+[04:26:44]   captions 1007/1000 (26.1m)
+[04:28:43]   captions 1010/1000 (28.0m)
+[04:30:06]   captions 1013/1000 (29.4m)
+[04:31:33]   captions 1015/1000 (30.9m)
+[04:32:52]   captions 1017/1000 (32.2m)
+[04:36:14]   captions 1020/1000 (35.6m)
+[04:38:56]   captions 1024/1000 (38.3m)
+[04:39:43]   captions 1027/1000 (39.0m)
+[04:39:43] CAPTIONS DONE: 1000/1000 (39.0m)

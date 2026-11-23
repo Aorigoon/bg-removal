@@ -1,0 +1,20 @@
+{
+  "objects": [
+    {
+      "id": 1,
+      "name": "handbag",
+      "click": [
+        300,
+        530
+      ],
+      "bbox": [
+        225,
+        5,
+        408,
+        707
+      ],
+      "status": "done",
+      "attempts": 1
+    }
+  ]
+}

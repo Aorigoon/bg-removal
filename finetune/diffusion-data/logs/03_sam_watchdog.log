@@ -1,0 +1,33 @@
+[21:29:27] SAM masks: 214 to do (286 already done)
+[21:29:27] loading SAM vit-b...
+[21:29:41] SAM loaded.
+[21:41:53]   sam 10/214 ok=10 fallback=0 (12.2m elapsed, ~249m left)
+[21:52:51]   sam 20/214 ok=20 fallback=0 (23.2m elapsed, ~225m left)
+[22:04:33]   sam 30/214 ok=30 fallback=0 (34.9m elapsed, ~214m left)
+[22:17:38]   sam 40/214 ok=39 fallback=1 (48.0m elapsed, ~209m left)
+[22:35:00]   sam 50/214 ok=49 fallback=1 (65.3m elapsed, ~214m left)
+[22:55:44]   sam 60/214 ok=59 fallback=1 (86.1m elapsed, ~221m left)
+[23:29:32] SAM masks: 148 to do (352 already done)
+[23:29:32] loading SAM vit-b...
+[23:29:49] SAM loaded.
+[23:45:47]   sam 10/148 ok=10 fallback=0 (16.0m elapsed, ~220m left)
+[00:01:16]   sam 20/148 ok=20 fallback=0 (31.4m elapsed, ~201m left)
+[00:21:49]   sam 30/148 ok=30 fallback=0 (52.0m elapsed, ~205m left)
+[00:46:00]   sam 40/148 ok=40 fallback=0 (76.2m elapsed, ~206m left)
+[01:29:32] SAM masks: 99 to do (401 already done)
+[01:29:32] loading SAM vit-b...
+[01:29:53] SAM loaded.
+[01:52:15]   sam 10/99 ok=10 fallback=0 (22.4m elapsed, ~199m left)
+[02:11:48]   sam 20/99 ok=20 fallback=0 (41.9m elapsed, ~166m left)
+[02:34:26]   sam 30/99 ok=30 fallback=0 (64.6m elapsed, ~148m left)
+[02:54:38]   sam 40/99 ok=40 fallback=0 (84.7m elapsed, ~125m left)
+[03:09:27]   sam 50/99 ok=50 fallback=0 (99.6m elapsed, ~98m left)
+[03:24:11]   sam 60/99 ok=60 fallback=0 (114.3m elapsed, ~74m left)
+[03:39:04]   sam 70/99 ok=70 fallback=0 (129.2m elapsed, ~54m left)
+[03:59:27] SAM masks: 27 to do (473 already done)
+[03:59:27] loading SAM vit-b...
+[03:59:44] SAM loaded.
+[04:12:10]   sam 10/27 ok=10 fallback=0 (12.4m elapsed, ~21m left)
+[04:28:37]   sam 20/27 ok=20 fallback=0 (28.9m elapsed, ~10m left)
+[04:38:29]   sam 27/27 ok=27 fallback=0 (38.7m elapsed, ~0m left)
+[04:38:29] SAM MASKS DONE: 27 sam + 0 fallback (38.7m)

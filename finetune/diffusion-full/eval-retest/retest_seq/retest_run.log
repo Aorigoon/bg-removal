@@ -1,0 +1,11 @@
+[08:01:15] note: enable_vae_slicing unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_slicing')
+[08:01:15] note: enable_vae_tiling unavailable ('Flux2KleinInpaintPipeline' object has no attribute 'enable_vae_tiling')
+[08:01:15] pipeline loaded in 9.8s (sequential (forced))
+[08:01:15] retest 1: 05 handbag, PLAIN SAM mask (bag body only)
+[08:01:15] 05 image 816x1024, plain-mask hole 12200 px (1.46%)
+[08:01:28] fill 05_plain_base: 12.2s
+[08:01:28] adapter loaded in 0.4s
+[08:01:36] fill 05_plain_lora: 7.9s
+[08:01:37] 05 plain-mask metrics: {'hole_px': 12200, 'fill_base_s': 12.2, 'fill_lora_s': 7.9, 'mean_abs_diff_inside_hole': {'orig_vs_base': 20.914, 'orig_vs_lora': 21.999, 'base_vs_lora': 2.127}, 'mean_abs_diff_outside_hole': {'orig_vs_base': 0.011}}
+[08:01:37] eye cases SKIPPED in this run (05 only)
+[08:01:39] volume committed; retest complete

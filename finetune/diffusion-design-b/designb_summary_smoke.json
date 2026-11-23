@@ -1,0 +1,57 @@
+{
+  "design": "B (mask-conditioned inpainting LoRA, custom diffusers+PEFT)",
+  "mode": "smoke",
+  "base": "black-forest-labs/FLUX.2-klein-base-4B",
+  "status": "ok",
+  "run": "bgfill_klein4b_designb_v1",
+  "correction": "condition image is the FULL clean image (pipeline-verified); hole taught via noise-blend + masked-region-only loss",
+  "train_wall_s": 243.4,
+  "steps_done": 50,
+  "peak_vram_gb_train": 8.75,
+  "peak_vram_gb_nvidia_smi": 9.04,
+  "loss_guard_tripped": null,
+  "loss_first": 0.24205465614795685,
+  "loss_last": 0.0983157679438591,
+  "loss_min": 0.007060475647449493,
+  "loss_max": 1.1686631441116333,
+  "loss_ema_first": 0.2421,
+  "loss_ema_last": 0.0841,
+  "loss_first100_mean": 0.095,
+  "loss_last100_mean": 0.0831,
+  "sec_per_opt_step": 4.869,
+  "grad_norm_first": 1.3046875,
+  "grad_norm_mean": 0.3406,
+  "adapter_raw": "/data/output/designb/bgfill_klein4b_designb_v1_raw/pytorch_lora_weights.safetensors",
+  "adapter_raw_bytes": 33440016,
+  "adapter_ema": "/data/output/designb/bgfill_klein4b_designb_v1/pytorch_lora_weights.safetensors",
+  "adapter_ema_bytes": 33440016,
+  "smoke_check3_base_vs_lora_mean_abs_diff": 13.856,
+  "smoke_check3_pass": true,
+  "eval": {
+    "offload": "none (full GPU)",
+    "pipeline_load_s": 16.8,
+    "case_05": [
+      {
+        "mask": "detail",
+        "seed": 0,
+        "hole_px": 15912,
+        "base_vs_lora_mean_abs_diff_in_hole": 13.856,
+        "base": {
+          "hole_mean_intensity": 51.56,
+          "orig_hole_mean_intensity": 82.8,
+          "mean_abs_diff_vs_orig_in_hole": 37.347,
+          "mean_abs_diff_vs_orig_out_hole": 0.026
+        },
+        "lora": {
+          "hole_mean_intensity": 58.96,
+          "orig_hole_mean_intensity": 82.8,
+          "mean_abs_diff_vs_orig_in_hole": 26.856,
+          "mean_abs_diff_vs_orig_out_hole": 0.017
+        },
+        "fill_base_s": 1.6,
+        "fill_lora_s": 1.8
+      }
+    ],
+    "peak_vram_gb_eval": 16.65
+  }
+}

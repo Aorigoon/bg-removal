@@ -1,0 +1,39 @@
+{
+  "removed": [
+    {
+      "name": "handbag",
+      "click": [
+        300,
+        530
+      ],
+      "bbox": [
+        218,
+        299,
+        409,
+        609
+      ],
+      "coverage": 0.0191,
+      "verified": true,
+      "fill": "migan",
+      "fill_report": {
+        "tried": [
+          "migan"
+        ],
+        "checks": {
+          "migan": {
+            "ring_damage": 0.0,
+            "flat_ratio": 1.076,
+            "seam": 0.0,
+            "penalty": 0.0,
+            "ok": true
+          }
+        },
+        "kept": "migan",
+        "reason": "migan passed the check"
+      }
+    }
+  ],
+  "detail": true,
+  "fill": "verified",
+  "all_verified": true
+}
